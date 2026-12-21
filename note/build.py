@@ -8,6 +8,7 @@ from pathlib import Path
 import matplotlib
 from pypdf import PdfReader
 from reportlab.lib.colors import HexColor
+from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics as fm
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
@@ -268,8 +269,10 @@ def cover():
         bottom=186,
     )
     h = 520 * 1116 / 1440
+    # ImageReader makes ReportLab identify the figure by its pixels, so moving
+    # the checkout does not change the PDF's internal resource name.
     c.drawImage(
-        str(BASE / "desk/comparison.png"),
+        ImageReader(io.BytesIO((BASE / "desk/comparison.png").read_bytes())),
         L,
         H - 199 - h,
         width=520,
