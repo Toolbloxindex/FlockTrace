@@ -1,0 +1,75 @@
+{
+  "lock": {
+    "forecasts": "8c519edde1d013e6d9c3b585a50d74691fc6bf0049b6a565f6f505f79c75a39f",
+    "manifest": "f1bdfa6e84953dc27bda19928f003ae7e322a14ca1ea4fcdf00e04bf8bc83542",
+    "scores": "c37d5e740e30621a7ed70ac3737f9300aca1dfa3b2861c07e0c7e5a540d824d7"
+  },
+  "metadata": {
+    "pilot": {
+      "by_slot": [
+        71,
+        16,
+        79,
+        164
+      ],
+      "differing_sets": 10,
+      "global_positive": 285,
+      "listed_positive": 285,
+      "missing_coverage": 0,
+      "n": 330,
+      "no_distinct": 15,
+      "repeat_accelerometer_path": 0,
+      "repeat_audio_path": 0,
+      "repeat_id": 0,
+      "repeat_video_path": 0,
+      "repeated_in_list": 0,
+      "repeated_target": 0,
+      "restricted_positive": 283,
+      "stems": 29
+    },
+    "train": {
+      "by_slot": [
+        270,
+        117,
+        406,
+        791
+      ],
+      "differing_sets": 64,
+      "global_positive": 1349,
+      "listed_positive": 1349,
+      "missing_coverage": 0,
+      "n": 1584,
+      "no_distinct": 106,
+      "repeat_accelerometer_path": 0,
+      "repeat_audio_path": 0,
+      "repeat_id": 0,
+      "repeat_video_path": 0,
+      "repeated_in_list": 0,
+      "repeated_target": 0,
+      "restricted_positive": 1342,
+      "stems": 109
+    },
+    "tune": {
+      "by_slot": [
+        63,
+        27,
+        36,
+        44
+      ],
+      "differing_sets": 16,
+      "global_positive": 131,
+      "listed_positive": 131,
+      "missing_coverage": 0,
+      "n": 170,
+      "no_distinct": 19,
+      "repeat_accelerometer_path": 0,
+      "repeat_audio_path": 0,
+      "repeat_id": 0,
+      "repeat_video_path": 0,
+      "repeated_in_list": 0,
+      "repeated_target": 0,
+      "restricted_positive": 131,
+      "stems": 19
+    }
+  }
+}

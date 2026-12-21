@@ -1,0 +1,39 @@
+{
+  "arrival": {
+    "disagree": 0,
+    "max_abs": 1.430511474609375e-06
+  },
+  "direct": {
+    "disagree": 0,
+    "max_abs": 3.4570693969726562e-06
+  },
+  "first": {
+    "disagree": 0,
+    "max_abs": 2.0265579223632812e-06
+  },
+  "fitted": {
+    "disagree": 0,
+    "max_abs": 2.9802322387695312e-08
+  },
+  "joint": {
+    "error_bound": 4.384185790719565e-06,
+    "min_winning_gap": 0.02044844627380371,
+    "unresolved": 0
+  },
+  "latency": {
+    "disagree": 0,
+    "max_abs": 3.3527612686157227e-08
+  },
+  "phat": {
+    "disagree": 0,
+    "max_abs": 6.705522537231445e-08
+  },
+  "replica": {
+    "disagree": 0,
+    "max_abs": 1.9669532775878906e-06
+  },
+  "soft": {
+    "disagree": 0,
+    "max_abs": 9.313225746154785e-09
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "bodies": {
+    "edge_full": [
+      [
+        15,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        5,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        9,
+        1
+      ],
+      [
+        0,
+        1,
+        2,
+        43
+      ]
+    ],
+    "edge_full_right": 72,
+    "edge_right": 294,
+    "full_n": 77,
+    "inactive_n": [
+      251,
+      254,
+      76,
+      91
+    ],
+    "pickup": {
+      "full": {
+        "cluster_flip_p": 0.327,
+        "maximum": 0.013845348615992866,
+        "peak_lag": 20,
+        "zero": 0.006818643768089024
+      },
+      "high": {
+        "cluster_flip_p": 0.8815,
+        "maximum": 0.01801579693464773,
+        "peak_lag": 38,
+        "zero": 0.00849583860262159
+      }
+    },
+    "raw_full_right": 40,
+    "registered": [
+      [
+        48,
+        2,
+        16,
+        5
+      ],
+      [
+        1,
+        5,
+        5,
+        5
+      ],
+      [
+        1,
+        1,
+        67,
+        10
+      ],
+      [
+        3,
+        1,
+        43,
+        117
+      ]
+    ],
+    "registered_matches": 237,
+    "solo": [
+      [
+        42,
+        1,
+        0,
+        3
+      ],
+      [
+        1,
+        6,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        50,
+        1
+      ],
+      [
+        2,
+        0,
+        5,
+        84
+      ]
+    ],
+    "solo_errors": 21,
+    "solo_n": 198,
+    "solo_right": 182,
+    "solo_rival_on_errors": 1,
+    "solo_target_on_errors": 18
+  },
+  "fingerprints": {
+    "clips_cross_split": {
+      "accelerometer": 0,
+      "audio": 0,
+      "keypoints_3d": 0
+    },
+    "pilot_segment_pairs": 20,
+    "pilot_segments_cross_split": 0,
+    "pose_frames_cross_split": 0,
+    "pose_frames_reused_pilot": 156,
+    "segment_cross_stem": 0
+  },
+  "shortcuts": {
+    "duration_frames": {
+      "accuracy": 0.5060606060606061,
+      "picks": [
+        0,
+        0,
+        6,
+        324
+      ]
+    },
+    "mic_spectrum": {
+      "accuracy": 0.7575757575757576,
+      "picks": [
+        60,
+        1,
+        72,
+        197
+      ]
+    },
+    "permutation": {
+      "correct_donor": 113,
+      "correct_original": 119,
+      "same_label": 129,
+      "same_stem": 29
+    }
+  },
+  "times": {
+    "aligned_body": 21,
+    "aligned_mic": 21,
+    "intersecting_1ms": 21,
+    "length_error_samples": 1.4077377319335938,
+    "max_alignment_error_samples": 1,
+    "n": 330,
+    "nonfinite_pose": 0
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "actual": {
+    "changes": 0,
+    "gains": 0,
+    "hits": 291,
+    "losses": 0,
+    "positive_hits": 251,
+    "replay": {
+      "east": {
+        "decisions_changed": 0,
+        "max_logit_change": 1.9073486328125e-06
+      },
+      "tile": {
+        "decisions_changed": 0,
+        "max_logit_change": 1.3113021850585938e-06
+      },
+      "west": {
+        "decisions_changed": 0,
+        "max_logit_change": 1.9073486328125e-06
+      }
+    }
+  },
+  "median_pose": {
+    "changes": 2,
+    "gains": 0,
+    "hits": 289,
+    "losses": 2,
+    "positive_hits": 249
+  },
+  "no_context": {
+    "changes": 39,
+    "gains": 6,
+    "hits": 267,
+    "losses": 30,
+    "positive_hits": 232
+  },
+  "permute_pose": {
+    "changes": 229,
+    "gains": 14,
+    "hits": 106,
+    "losses": 199,
+    "positive_hits": 94
+  },
+  "truncate": {
+    "changes": 16,
+    "gains": 5,
+    "hits": 286,
+    "losses": 10,
+    "positive_hits": 247
+  }
+}
