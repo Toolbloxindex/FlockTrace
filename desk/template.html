@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An offline experiment on location and identity in a calibrated zebra finch aviary.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; media-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>FlockTrace · Finding finches by radio</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<a href="#viewer" class="skip">Skip to replay</a>
+<header><div class="page mast">
+<a href="#top" class="brand" aria-label="FlockTrace home">
+<svg viewBox="0 0 48 36" width="46" height="35" aria-hidden="true">
+<path fill="currentColor" d="M1 33 14 19Q20 11 27 10C29 4 38 3 40 11L45 14 39 15C36 27 25 31 16 26L6 35 10 27Z"/>
+<path stroke="var(--paper)" stroke-width="1.7" fill="none" d="M16 20Q25 23 32 13"/>
+<circle cx="35" cy="10" r="1.35" fill="var(--paper)"/><circle cx="22" cy="14" r="2.8" fill="#dc6b31"/>
+<path d="M17 9a7 7 0 0 1 9-1M13 6a12 12 0 0 1 15-2" stroke="#ad4926" stroke-width="1.8" stroke-linecap="round" fill="none"/></svg>
+FlockTrace</a>
+<nav aria-label="Sections"><a href="#viewer">Replay</a><a href="#results">Results</a><a href="#method">Method</a></nav>
+<span class="offline"><i></i> Runs offline</span>
+</div></header>
+<main id="top" class="page">
+<div class="intro">
+<div><p class="eyebrow">Zebra finches &nbsp; / &nbsp; Radio localization</p>
+<h1>Finding finches by radio</h1></div>
+<p class="introtext">Each backpack sends a signal. Can four antennas tell us where the bird is? Compare the model’s estimate with two camera views, one frame at a time.</p>
+</div>
+<noscript>Enable JavaScript to run the local model and view the recordings. The main findings are also available below.</noscript>
+<section id="viewer" aria-label="Interactive radio and video replay">
+<div class="casebar">
+<div class="selectcase">
+<button id="prev" class="arrow" title="Previous recording" aria-label="Previous recording">‹</button>
+<label class="sel"><span id="counter">01 / 09</span><select id="example" aria-label="Choose a recording"></select></label>
+<button id="next" class="arrow" title="Next recording" aria-label="Next recording">›</button>
+</div>
+<div class="day" id="day"></div>
+<button id="veil" aria-pressed="false" class="mask"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 12Q12 -2 22 12Q12 26 2 12Z"/><circle cx="12" cy="12" r="3.3"/><path id="slash" d="M3 3L21 21"/></svg><span id="maskTitle">Cover camera</span></button>
+</div>
+<div class="instruments">
+<article class="instrument photo">
+<div class="panehead"><h2>Camera</h2><div class="switch" aria-label="Camera view" role="group">
+<button id="above" aria-pressed="true">Top</button><button id="behind" aria-pressed="false">Back</button>
+</div><button id="zoom" aria-pressed="false" title="Follow the selected bird on camera">Focus</button><button id="labels" aria-pressed="true">Markers</button></div>
+<div id="imageStage" class="stage">
+<svg id="imageView" class="full" role="img" aria-label="Recorded camera view and measured landmarks" viewBox="0 0 1982 1292" preserveAspectRatio="xMidYMid meet"><image id="video" x="0" y="-724" width="1982" height="2016"/><g id="overlay"></g></svg>
+<div id="curtain" hidden><div class="targetmark" aria-hidden="true"></div><strong>Camera covered</strong><span>Only receiver signals reach the model.</span><button id="reveal">Reveal the birds</button></div>
+</div>
+<div class="under"><span id="viewnote">Released visual tracks</span><span id="imageMeta">47.68 fps</span></div>
+</article>
+<article class="instrument plot">
+<div class="panehead"><h2>Radio map</h2><div class="switch" role="group" aria-label="Map projection"><button id="plan" aria-pressed="true">Plan</button><button id="side" aria-pressed="false">Height</button></div><button id="density" aria-pressed="true">Support</button></div>
+<div class="stage"><svg id="chart" class="full" role="img" viewBox="0 0 700 456" aria-label="Radio estimates, model support and reference coordinates"></svg></div>
+<div class="under legend"><span><i class="estimate"></i> Radio</span><span id="truthLegend"><i class="observed"></i> Camera</span><span id="massLegend"><i class="mass"></i> Model support</span></div>
+</article>
+</div>
+<div class="transport">
+<button id="play" class="play" aria-pressed="false"><span id="playIcon" aria-hidden="true">▶</span> <span id="playText">Play</span></button>
+<label><span class="sr">Playback speed</span><select id="speed"><option value="0.0625">1/16×</option><option value="0.125" selected>1/8×</option><option value="0.25">1/4×</option><option value="1">1×</option></select></label>
+<button id="back" class="step" title="Previous frame (left arrow)" aria-label="Previous frame">−</button>
+<div class="scrub"><div id="centerTick"></div><input id="frame" aria-label="Frame" type="range" min="0" max="15" value="8" step="1"></div>
+<button id="forward" class="step" title="Next frame (right arrow)" aria-label="Next frame">+</button>
+<span id="clock" class="number">09 / 16</span>
+<button id="middle">Center frame</button>
+</div>
+<div id="readout"><div class="keyline"><span>Choose a transmitter</span><span id="errorKind">3D distance to camera reference</span></div>
+<div id="taglist" role="group" aria-label="Select a transmitter"></div>
+<p id="annotation" aria-live="polite"></p></div>
+<div class="fine"><span>The map is a flat projection. Distances use all three dimensions.</span><span id="scored"></span></div>
+</section>
+<section class="signal" id="signals" aria-label="Inspect the instruments">
+<details id="signalDetail">
+<summary><span><b>Inside the recording</b><small>Inspect antenna readings, identity matches and five microphone channels.</small></span></summary>
+<div class="sigcontent">
+<div><h3 id="signalTitle">Receiver</h3><div id="aerial"></div><p class="sub">Rotated angles are circular. The network uses their pairwise differences together with all four powers.</p></div>
+<div><h3>Room microphones</h3><svg id="wave" role="img" aria-label="Five microphone traces" viewBox="0 0 500 158"></svg>
+<div class="audioctrl"><button id="listen">Listen</button><select id="mic" aria-label="Microphone"><option value="0">Mic 1</option><option value="1">Mic 2</option><option value="2">Mic 3</option><option value="3">Mic 4</option><option value="4">Mic 5</option></select><select id="soundRate" aria-label="Audio speed"><option value="0.25">1/4×</option><option value="1">1×</option></select><span id="duration" class="number"></span></div>
+<p class="sub">The audio covers the trimmed call. Play it separately at original pitch or slowed down. The receiver model never hears it.</p></div>
+<div><h3>Recovering identities</h3><div id="matching"></div><p class="sub">A separate model sees anonymous 3D poses and the radio signals. It assigns one track to each device at the center frame. X positions order the candidate tracks.</p></div>
+</div>
+<p class="meta" id="fileName"></p>
+</details>
+</section>
+<section id="results" class="essay">
+<div class="chapter"><p class="eyebrow">01 &nbsp; / &nbsp; Distance</p>
+<h2>Within five centimeters</h2><p>Each model learned from one day of paired video and radio in its own flock. On later dates, the neural model beat the strongest of ten conventional methods in all three groups. The comparison covers all 14,260 ordinary test scenes, including the misses.</p></div>
+<div class="figure">
+<div class="fighead"><h3>Hits by flock</h3><select aria-label="Baseline to compare" id="baseline"><option value="forest_peak">Best conventional model</option><option value="nearest">Nearest signal</option><option value="power">Power only</option><option value="phase">Phase only</option><option value="rolled">Shifted time</option></select></div>
+<div class="figlegend"><span><i class="mint"></i> Power + phase</span><span id="baselineLabel"></span></div>
+<div id="bars"></div>
+<p class="sub" id="compareNote"></p>
+</div>
+</section>
+<section class="essay">
+<div class="chapter"><p class="eyebrow">02 &nbsp; / &nbsp; Limits</p>
+<h2>Familiar ground matters</h2><p>Of 49,918 tag positions, 41,638 lay within two centimeters of the same tag’s calibration points. Beyond five centimeters from those examples, the model got just <strong>3 of 1,954</strong> positions right.</p><p>Even the strongest signals of model agreement can be misleading. A narrow cluster on the map tells you where the model concentrates its estimate. It can still be the wrong perch.</p></div>
+<div class="figure">
+<div class="fighead"><h3>Keep the most confident estimates</h3><output id="portion"></output></div>
+<input id="confidence" type="range" min="0" max="5" value="1" step="1" aria-label="Fraction retained by model support">
+<div class="ends"><span>Top 10%</span><span>All estimates</span></div>
+<div id="confidenceRows"></div>
+<p class="sub" id="confNote"></p>
+</div>
+</section>
+<section class="essay final" id="method">
+<div class="chapter"><p class="eyebrow">03 &nbsp; / &nbsp; Interpretation</p><h2>One sample at a time</h2>
+<p>A transmitter supplies four powers and four angles. Two small networks convert the reading into weights on 384 locations learned from paired measurements. A local average around the strongest cluster gives the estimate.</p><p>The replay computes this directly in your browser. Covering the camera hides the reference. It leaves the model’s inputs untouched.</p></div>
+<div class="notes">
+<h3>What is measured</h3><p>Each bird has five tracked points from beak to tail. The backpack center is the location reference. Tag letters denote radio channels in a flock. The colors on this page are display colors. The camera tracks and their mapping can contain errors.</p>
+<h3>What the comparison covers</h3><p>Nine short clips were chosen after scoring to show contrasting outcomes. Only the center frame of each event entered the main test. Other frames illustrate the same fitted model. The same birds, perches and recording equipment recur. Free flight, new enclosures and continuous tracking remain unverified.</p>
+<h3>A separate identity test</h3><p>Given anonymous visual poses and a radio sample, the matcher correctly assigned the entire scene in 91.53%, 98.43% and 90.84% of the three main groups. Simple boosted trees using radio did as well or better on the confirmation groups. A previous frame can be a strong clue when birds barely move.</p>
+</div>
+</section>
+<footer><div><strong>FlockTrace</strong> &nbsp; · &nbsp; Independent research replay</div>
+<p>Recordings and measurements from Maris Basha and coauthors, <a href="https://huggingface.co/datasets/songbirdini/v33da/tree/d8c4d256864474d1d58810c25ac9c9c4b01d8db2">V33DA</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Video planes are cropped and resized. Audio is centered and scaled. All overlays, derived predictions and comparisons are part of this study.</p>
+<div class="footlinks"><a href="https://github.com/Toolbloxindex/FlockTrace">Source and replay instructions ↗</a><a href="https://doi.org/10.7717/peerj.20203">BirdPark apparatus ↗</a><a href="#top">Back to top ↑</a></div></footer>
+</main>
+<script type="application/json" id="observations">@@PAYLOAD@@</script>
+<script>
+@@ENGINE@@
+@@APP@@
+</script>
+</body>
+</html>
