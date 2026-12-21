@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T14:52:39+00:00",
+  "sha256": "8dd406e09aba15a1279ddc1d85e85d6cc94f1092a5fc479385ef081aa1aa268f",
+  "snapshot": {
+    "run": "finch-location",
+    "created_utc": "2026-12-21T14:52:39+00:00",
+    "stage": "confirmation",
+    "parent_run": "finch-position",
+    "question": "Does the same advantage in 50 mm location accuracy recur independently in BP02 and BP05 after their own first-day calibration?",
+    "user_and_decision": "Evaluate whether a known tag can be located with the camera absent. Test all groups with the same rule and report tail errors.",
+    "closest_work_and_urls": "Rüttimann et al. https://doi.org/10.7717/peerj.20203 proposed phase localization. Earlier assignment work already exposed ordinary poses and radio. The old nearest-neighbor method used the central training frame. A separate local Aug 2 development fit gave a 28.7 mm median but a 292 mm p90. No claim of pristine data.",
+    "novel_difference": "Learn a distribution over an aviary from power and pairwise phases and decode a supported local mean using a single sample. Test against full first-day baselines and an overlap-call challenge. No camera, audio, prior track or flock context at inference.",
+    "data_version_access_and_rights": "V33DA d8c4d256864474d1d58810c25ac9c9c4b01d8db2 and V33DA++ bfbd233f0e83a1dbb7159f0b830f2e3bda16c3d7, Basha and coauthors CC BY 4.0. Frozen derived inputs and two preregistered neural fits per signal and group under finch-locate.",
+    "ground_truth_and_limitations": "Middle visual backpack point in the triangulated coordinate system, in mm. Fixed transmitter order from co-movement. Familiar hardware, perches and call windows. Reuse of ordinary data and tracker errors limit generalization.",
+    "independent_unit_and_split": "BP02 May 25–26 2022, 7122 scenes from 111 recordings. BP05 July 11–12 2023, 3800 scenes from 136 recordings. Overlap companions with 1013 and 22 scenes are descriptive. All predictions already committed at 7f3ad582464e3a4fb3a92ad9f6e3566039de8e69 before scoring the BP01 pilot. Preserve the full precommitted comparison, per group.",
+    "baselines_and_budget": "Median of 5, nearest, 4 neighborhood modes, ExtraTrees mean, median and mode with 96 trees, and 150-step boosted absolute loss. Compare joint posterior of two seeds from matching 3200-step GPU fits each. See where/PROTOCOL.md.",
+    "primary_metric_and_minimum_effect": "At least 55% of locations within 50 mm and at least +3 percentage points over best of ten. Require positive lower 95% limit on paired file bootstrap over 20000 draws reselecting baseline, lead each date against aggregate winner, at least 60 files and at least +10 points vs each negative control.",
+    "stop_condition": "Any failed condition stops cross-group neural advantage. If pilot fails, already frozen results on other groups are descriptive only. Both other flocks must pass to confirm a successful pilot. Shape or integrity problem inconclusive.",
+    "negative_control": "One channel identity rotation, temporal half shift within date, device median from calibration. Overlap companions scored separately. Inspect errors >250 mm, distance to training points, per-device performance and confidence rank. No rescue by selection.",
+    "cost_ceiling_and_time_limit": "CPU on local machine only, 0 incremental CU. Training covered separately by finch-locate. Up to 90 minutes of direct analysis.",
+    "command": "cd ../FlockTrace && python -B where/score.py score confirm # comparison.json sha256 d3921558244e35045b10a277235a14f99ef33f94b7c378770184468d22b2d90c predictions sealed 661ceea8668c54850859c37627b0ea2220a33261ba026cb897c4d0d6b2abd101"
+  }
+}
