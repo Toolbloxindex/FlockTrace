@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T12:59:22+00:00",
+  "sha256": "e476f347619d44f50a5feedb23da7e5a34d4c48edbcad44229074384d302bfce",
+  "snapshot": {
+    "run": "finch-yellow",
+    "created_utc": "2026-12-21T12:59:22+00:00",
+    "stage": "confirmation",
+    "parent_run": "finch-color",
+    "question": "Does the greater yellow intensity in BP05 track 3 persist in new recordings?",
+    "user_and_decision": "Confirm visible yellow contrast for track 3 vs 2 on both remaining dates under the identical rule.",
+    "closest_work_and_urls": "https://huggingface.co/datasets/songbirdini/v33da/blob/d8c4d256864474d1d58810c25ac9c9c4b01d8db2/metadata.json, prior 108-clip camera check, April 17 correction to BP05 metadata.",
+    "novel_difference": "Fixed local chromatic contrast without bird names or call labels, with location and other-group controls.",
+    "data_version_access_and_rights": "Public V33DA d8c4d256864474d1d58810c25ac9c9c4b01d8db2 by Basha et al CC BY 4.0. 48 held public recordings preselected and hash-checked only.",
+    "ground_truth_and_limitations": "Physical backpack may differ from the intended code. Test camera appearance, not identity or causality.",
+    "independent_unit_and_split": "BP05 11 and 12 July 2023, 24 new recordings per date, require both dates separately to pass. Red/blue other-group checks passed in pilot.",
+    "baselines_and_budget": "Compare top-view opponent contrast for yellow track 3 minus 2, red 1 minus 3, cluster by day.",
+    "primary_metric_and_minimum_effect": "All BP05 days require >=21/24 positive yellow, median>=25, >=20 stronger than beak, absolute beak median<=12, red >=20/24. Other two groups >=20/24 each red and blue.",
+    "stop_condition": "Any threshold miss stops. Integrity or structural failure inconclusive.",
+    "negative_control": "Repeat identical measurement at the beak, compare red and blue on other groups.",
+    "cost_ceiling_and_time_limit": "CPU only, up to 95 MB selected MP4, 25 minutes.",
+    "command": "cd ../FlockTrace && python -B colors/audit.py score confirm  # SHA256 5e05ba10a79ed0243265685f8009a1e3474da7d3b059c31d8fd9d43b99bfdc69"
+  }
+}
