@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T14:39:14+00:00",
+  "sha256": "59cfbf93f4ab8b401803c0246cf8ff7edba76b50bfb5c4d9d1347461adeaf233",
+  "snapshot": {
+    "run": "finch-locate",
+    "created_utc": "2026-12-21T14:39:14+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can a fixed one-day radio localization network be trained on three groups with paired signal ablations at matched cost on a T4?",
+    "user_and_decision": "Build fixed 3D estimates for a final blinded location test of utility and tail risks.",
+    "closest_work_and_urls": "Rüttimann and coauthors https://doi.org/10.7717/peerj.20203 proposed relative phase localization. V33DA by Basha et al. https://arxiv.org/abs/2610.38109. A separate local BP01 model reached median 28.7 mm on Aug 2 but p90 292 mm.",
+    "novel_difference": "One neural distribution over 384 measured locations per calibrated group, using relative phases with power. A fixed density mode with barycenter refinement and a 50 mm support diagnostic. No image, temporal cue or caller input at inference.",
+    "data_version_access_and_rights": "Public V33DA revision d8c4d256864474d1d58810c25ac9c9c4b01d8db2 CC BY 4.0, Maris Basha and coauthors. 212810297 bytes in 23 verified metadata objects.",
+    "ground_truth_and_limitations": "The released triangulated location of the middle backpack marker in mm. Device to visual maps fixed by the independent movement study. One known day of labeled calibration per group. No unseen-device claim.",
+    "independent_unit_and_split": "First date only, BP01 July 31 2021 19541 frames, BP02 May 24 2022 45095, BP05 July 10 2023 16815. Training does not forecast any later dates.",
+    "baselines_and_budget": "18 equal fits, 2 seeds 18347 and 520779 x 3 flocks x joint, power-only, relative-phase-only features. AdamW 3200 steps x 768 samples x 317184 parameters. Float16 export for CPU replay.",
+    "primary_metric_and_minimum_effect": "18/18 exports with matching sources, codebook and calibration digests. Replay every eleventh training frame on CPU after export within one hit and 0.1 mm median, mean and p90 per fit.",
+    "stop_condition": "Incomplete fit, calibration digest mismatch or transfer failure = inconclusive. No verdict on scientific gain from fitting.",
+    "negative_control": "Local known byte stream with corruption rejection. Single-family ablations as controls in follow-up.",
+    "cost_ceiling_and_time_limit": "One named T4. 2.40 existing CU reserved, <=2.5 CU/hour verified, <=3000s to final transfer then teardown. No other compute or paid retry.",
+    "command": "cd ../FlockTrace && python -B where/train.py train --device cuda --fetch # inputs.json sha256 27f8059885adbf5f4eff91899cccf5622bbec0c65fe476d6339dd05658639aa1"
+  }
+}
