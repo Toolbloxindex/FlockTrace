@@ -1,0 +1,13 @@
+{
+  "colors/PROTOCOL.md": "96c858710be8b3fb6b0291da56a6199998df26fbc77b0e7901ea6531d71fff2c",
+  "colors/audit.py": "a25e2979f552d0e49f0fc19a3851b71bef2c0ba311ff323e06cb490219d8d954",
+  "colors/files.json": "9e093c1e74f582f3a405f0e08f28282ea109a72e1c0a25548ad8cc278ce2bc74",
+  "colors/pick.py": "b175200577675fb66e7e4fade17a90e628606de5c48551058c3eaee0fb5fe8a3",
+  "colors/signal_test.py": "3b54ef9bd230c0383216f061a4837012bbb97a9072fc7a46b10bd25eb4dcaacd",
+  "sample/files.json": "cbf46f0fb1950fbc98e2ea4650cc0be38ec2848e57a9f5275920007f778c6bdb",
+  "stream/main.json": "7773d74836672e1e117666f3a3736ab17d3537ea41f27ce8d81b9502ce9121f0",
+  "vision/choose.py": "502a0f1a10205364f553f3852316c8e2887b317b848ccd7e4c24a91a89cdf69a",
+  "vision/frames.py": "16d5509dac0e0f32c441ba1ff70134de4ba52a5e3a4a45b4ac3ac10ceb101149",
+  "vision/listing.py": "dc1d9a70d12a739b17567ffcb00f1740190eddc671b697ff463ba4196d5bc391",
+  "vision/videos.json": "6969053df909923c1ab01a3f616edf84a0690c72e4338dd252ea096d395f5b10"
+}
