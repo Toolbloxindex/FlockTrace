@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T13:54:20+00:00",
+  "sha256": "87c2c6db823f4864eddd2754ef47713ea601c0777329ff599a305ef2755e9b1c",
+  "snapshot": {
+    "run": "finch-relink",
+    "created_utc": "2026-12-21T13:54:20+00:00",
+    "stage": "confirmation",
+    "parent_run": "finch-track",
+    "question": "Given one calibration day with identities, can synchronized radio measurements assign anonymous 3D poses to each transmitter across other days?",
+    "user_and_decision": "Confirm the utility of calibrated synchronized radio for simultaneous track assignment in a separate three-bird and four-bird group. Neural superiority already failed on BP01.",
+    "closest_work_and_urls": "https://doi.org/10.7717/peerj.20203, https://arxiv.org/abs/2610.38109, and https://huggingface.co/datasets/songbirdini/v33da. August 1 BP01 development 1439/1582 vs boosted tree 1431/1582. Earlier acoustic and archive studies on these dates including August 9 sensor issues.",
+    "novel_difference": "Bidirectional calibration lookup, permutation-equivariant pair scoring, fixed trained kernels across flock size, matched power, phase, shifted and full position and conventional rivals.",
+    "data_version_access_and_rights": "CC BY 4.0 Maris Basha et al. V33DA d8c4d256864474d1d58810c25ac9c9c4b01d8db2. Local cache for prediction and later reference generation.",
+    "ground_truth_and_limitations": "Visual track order mapped to radio indices using known first maps. Biological identity and generalization to other rooms unknown. All held outcomes relative to original visual order.",
+    "independent_unit_and_split": "BP02 May 24 2022 and BP05 July 10 2023 for calibration only with maps 012 and 0132. All scenes on the next two dates in each. Test separately and require both groups to pass, no pooling. Reuse fixed BP01 neural weights.",
+    "baselines_and_budget": "Three frozen T4 joint models and 32 alternatives. 7 unsynchronized including 5 visual models and two temporal rolls. Matched phase and power networks and all 21 lookup controls. Two gradient-boosted pairing models.",
+    "primary_metric_and_minimum_effect": "Coverage 800 scenes 14 recordings. Exact scene >=70%, per-tag >=82%, margin >=20 points over strongest unsynced comparator. Both pooled and equal file lower paired limits >0, majority dates win, each daily motion map agrees. Additional superiority needs >=4 points and both lower positive over all.",
+    "stop_condition": "Numerical miss stops affected claim. Coverage or integrity failure inconclusive. Keep original mapping. August 9 reported separately regardless.",
+    "negative_control": "Scrambling input order must leave presentation exactly unchanged. Complete telemetry rolled within recording and across a date. 20k resamples with strongest competitor reselected.",
+    "cost_ceiling_and_time_limit": "Local CPU one numerical thread 25 min, no CU. Prior GPU model training accounted for in finch-signal.",
+    "command": "cd ../FlockTrace && python -B radio/forecast.py replay confirm && python -B radio/judge.py score confirm # SHA256 ffe0b508e1a67243f0e07028a5c6c50136da1f16533bebc15af07986a73ccb19"
+  }
+}
