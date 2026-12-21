@@ -1,0 +1,364 @@
+{
+  "calibration": "27cd87b7897f0f97f32ab586d89592edf319af41f8040ce095072e0e35b1dbd6",
+  "hardware": "Tesla T4",
+  "loaded": 212810297,
+  "memory": 222298112,
+  "models": {
+    "both-221109.npz": {
+      "batch": 160,
+      "calibration_hit": 1928,
+      "kind": "both",
+      "parameters": 11201,
+      "progress": [
+        {
+          "elapsed": 34.692881381999996,
+          "loss": 2.5318591594696045,
+          "step": 1
+        },
+        {
+          "elapsed": 35.10451681699999,
+          "loss": 0.13122081756591797,
+          "step": 70
+        },
+        {
+          "elapsed": 35.50547054999993,
+          "loss": 0.1297430545091629,
+          "step": 140
+        },
+        {
+          "elapsed": 35.902625426999975,
+          "loss": 0.10832244157791138,
+          "step": 210
+        },
+        {
+          "elapsed": 36.30529543299997,
+          "loss": 0.13220548629760742,
+          "step": 280
+        }
+      ],
+      "samples": 2195,
+      "seconds": 2.48436377500002,
+      "seed": 221109,
+      "sha256": "9778a763f0b42ecde8ef9ca756bc22ebdf5f15eb02c15f7c0abad298164573e7",
+      "steps": 280
+    },
+    "both-613921.npz": {
+      "batch": 160,
+      "calibration_hit": 1933,
+      "kind": "both",
+      "parameters": 11201,
+      "progress": [
+        {
+          "elapsed": 38.20721085299999,
+          "loss": 2.514866352081299,
+          "step": 1
+        },
+        {
+          "elapsed": 38.5896947629999,
+          "loss": 0.1487390697002411,
+          "step": 70
+        },
+        {
+          "elapsed": 38.98137060399995,
+          "loss": 0.07757103443145752,
+          "step": 140
+        },
+        {
+          "elapsed": 39.3827935999999,
+          "loss": 0.10721245408058167,
+          "step": 210
+        },
+        {
+          "elapsed": 39.78022866399999,
+          "loss": 0.1557886153459549,
+          "step": 280
+        }
+      ],
+      "samples": 2195,
+      "seconds": 1.6260520660000566,
+      "seed": 613921,
+      "sha256": "19dc9265409a66db284e23891c962968c33c56623b1502965f933df8c48eb7b8",
+      "steps": 280
+    },
+    "both-77123.npz": {
+      "batch": 160,
+      "calibration_hit": 1924,
+      "kind": "both",
+      "parameters": 11201,
+      "progress": [
+        {
+          "elapsed": 36.492014303999895,
+          "loss": 2.5112109184265137,
+          "step": 1
+        },
+        {
+          "elapsed": 36.882908864,
+          "loss": 0.14058588445186615,
+          "step": 70
+        },
+        {
+          "elapsed": 37.27914013299994,
+          "loss": 0.14784656465053558,
+          "step": 140
+        },
+        {
+          "elapsed": 37.67018598799996,
+          "loss": 0.056718043982982635,
+          "step": 210
+        },
+        {
+          "elapsed": 38.072728654,
+          "loss": 0.05700860545039177,
+          "step": 280
+        }
+      ],
+      "samples": 2195,
+      "seconds": 1.6358933369999704,
+      "seed": 77123,
+      "sha256": "fdba1de9c65c836a55d3b5c15f3db51044730428fb4857d767998be2a08b5ab7",
+      "steps": 280
+    },
+    "phase-221109.npz": {
+      "batch": 160,
+      "calibration_hit": 1686,
+      "kind": "phase",
+      "parameters": 11201,
+      "progress": [
+        {
+          "elapsed": 48.845364399000005,
+          "loss": 2.5315475463867188,
+          "step": 1
+        },
+        {
+          "elapsed": 49.262737259000005,
+          "loss": 0.25898927450180054,
+          "step": 70
+        },
+        {
+          "elapsed": 49.69597692399998,
+          "loss": 0.2051471471786499,
+          "step": 140
+        },
+        {
+          "elapsed": 50.10790916099995,
+          "loss": 0.1835443079471588,
+          "step": 210
+        },
+        {
+          "elapsed": 50.49320159299998,
+          "loss": 0.1539020538330078,
+          "step": 280
+        }
+      ],
+      "samples": 2195,
+      "seconds": 1.703506534999974,
+      "seed": 221109,
+      "sha256": "62b90243fad4e4de38ccc675b431356e85e96fb09bcd7223088eefae86775513",
+      "steps": 280
+    },
+    "phase-613921.npz": {
+      "batch": 160,
+      "calibration_hit": 1697,
+      "kind": "phase",
+      "parameters": 11201,
+      "progress": [
+        {
+          "elapsed": 52.35228539299999,
+          "loss": 2.517097234725952,
+          "step": 1
+        },
+        {
+          "elapsed": 52.76118678099999,
+          "loss": 0.31734514236450195,
+          "step": 70
+        },
+        {
+          "elapsed": 53.15522372199996,
+          "loss": 0.2271156758069992,
+          "step": 140
+        },
+        {
+          "elapsed": 53.546945051999955,
+          "loss": 0.18106873333454132,
+          "step": 210
+        },
+        {
+          "elapsed": 54.03208529099993,
+          "loss": 0.27653738856315613,
+          "step": 280
+        }
+      ],
+      "samples": 2195,
+      "seconds": 1.740380382000012,
+      "seed": 613921,
+      "sha256": "19c55929f059ef63596c8d1e5f86ae795ed8939a142cf7addaaf38bc052faf71",
+      "steps": 280
+    },
+    "phase-77123.npz": {
+      "batch": 160,
+      "calibration_hit": 1698,
+      "kind": "phase",
+      "parameters": 11201,
+      "progress": [
+        {
+          "elapsed": 50.638248173999955,
+          "loss": 2.511516809463501,
+          "step": 1
+        },
+        {
+          "elapsed": 51.02711551199991,
+          "loss": 0.21775753796100616,
+          "step": 70
+        },
+        {
+          "elapsed": 51.419233970999926,
+          "loss": 0.24630428850650787,
+          "step": 140
+        },
+        {
+          "elapsed": 51.82620199199994,
+          "loss": 0.11862552911043167,
+          "step": 210
+        },
+        {
+          "elapsed": 52.21714370099994,
+          "loss": 0.1761864274740219,
+          "step": 280
+        }
+      ],
+      "samples": 2195,
+      "seconds": 1.6343044120000059,
+      "seed": 77123,
+      "sha256": "5756af33f062ce0974ff13d834dd7dd23b08d112e189ae922c0e48c9ece426ea",
+      "steps": 280
+    },
+    "power-221109.npz": {
+      "batch": 160,
+      "calibration_hit": 1732,
+      "kind": "power",
+      "parameters": 11201,
+      "progress": [
+        {
+          "elapsed": 41.39160178099996,
+          "loss": 2.5319225788116455,
+          "step": 1
+        },
+        {
+          "elapsed": 41.95055145499998,
+          "loss": 0.22839823365211487,
+          "step": 70
+        },
+        {
+          "elapsed": 42.49755711699993,
+          "loss": 0.22306370735168457,
+          "step": 140
+        },
+        {
+          "elapsed": 43.039717602999986,
+          "loss": 0.2111068218946457,
+          "step": 210
+        },
+        {
+          "elapsed": 43.63170306799998,
+          "loss": 0.20674481987953186,
+          "step": 280
+        }
+      ],
+      "samples": 2195,
+      "seconds": 2.3170559010000034,
+      "seed": 221109,
+      "sha256": "b5a05d1e365376175d3991a9e23f5dad781c9a4345430359e5a62d6e29b1a2e5",
+      "steps": 280
+    },
+    "power-613921.npz": {
+      "batch": 160,
+      "calibration_hit": 1797,
+      "kind": "power",
+      "parameters": 11201,
+      "progress": [
+        {
+          "elapsed": 45.59789006099993,
+          "loss": 2.5152761936187744,
+          "step": 1
+        },
+        {
+          "elapsed": 45.98015775499994,
+          "loss": 0.233200803399086,
+          "step": 70
+        },
+        {
+          "elapsed": 46.370334791999994,
+          "loss": 0.17978757619857788,
+          "step": 140
+        },
+        {
+          "elapsed": 46.777105355,
+          "loss": 0.14779846370220184,
+          "step": 210
+        },
+        {
+          "elapsed": 47.17125022899995,
+          "loss": 0.190577432513237,
+          "step": 280
+        }
+      ],
+      "samples": 2195,
+      "seconds": 1.626245534000077,
+      "seed": 613921,
+      "sha256": "e57cd6d67e4730b77d81ddeae57149851aeefa6f3779654cf9c3598e160e0d83",
+      "steps": 280
+    },
+    "power-77123.npz": {
+      "batch": 160,
+      "calibration_hit": 1753,
+      "kind": "power",
+      "parameters": 11201,
+      "progress": [
+        {
+          "elapsed": 43.82718610399991,
+          "loss": 2.514214277267456,
+          "step": 1
+        },
+        {
+          "elapsed": 44.22232185799999,
+          "loss": 0.22842492163181305,
+          "step": 70
+        },
+        {
+          "elapsed": 44.63000279999994,
+          "loss": 0.2763209939002991,
+          "step": 140
+        },
+        {
+          "elapsed": 45.036152200999936,
+          "loss": 0.09767948091030121,
+          "step": 210
+        },
+        {
+          "elapsed": 45.45896320199995,
+          "loss": 0.14213699102401733,
+          "step": 280
+        }
+      ],
+      "samples": 2195,
+      "seconds": 1.6928712379999524,
+      "seed": 77123,
+      "sha256": "1bc520052b94e3b6387ce55a2d1b064e4039270ace56839a473ad04050023303",
+      "steps": 280
+    }
+  },
+  "numpy": "2.4.6",
+  "python": "3.13.18",
+  "seconds": 54.14238154899999,
+  "source": {
+    "meter.py": "86204ebecf8c712279205a3ffea9484ef4cab6e7f52a37a14dee6011dd016dc9",
+    "radio/antenna.py": "944c5e5686e8b57aa3e3cd48cec2e0d5d32b89633561155eb95f38dc276ec5e6",
+    "radio/fit.py": "77300c974f715b679ce52217a8abf090a73ae5dc82d525612f40860b984b2f24",
+    "radio/lookup.py": "daad727ffe8ce57ea05adab9ffc0e594dd00e6445969f7aafc9793c5800db257",
+    "radio/neighborhoods.py": "e94e64723df3543841190fac77ba773650291b6006e90bed0be6928f5df9f948",
+    "stream/main.json": "7773d74836672e1e117666f3a3736ab17d3537ea41f27ce8d81b9502ce9121f0",
+    "stream/ordinary.py": "0376a8e6e9e35a6c7be79938e4bbac7d58e3fef2fb4f198bfb8dd7a2035ab261"
+  },
+  "temperature": 59.0,
+  "torch": "2.14.1+cu130"
+}

@@ -1,0 +1,120 @@
+{
+  "manifest": "c35eec11d0bdd7ca43e6ea41dc68805dcb9ffa855a6ba3b6693098a0bdb453bf",
+  "objects": {
+    "tune-000.npz": {
+      "archive": "6a16cdf0bb19ad68075b559ec395b54a5324f45512977242934ccd6609a6ce2c",
+      "content": "ece62a7ca73cb05d1fabac5e0e213de376a6b9a4c73ca134a72751c941256ba2",
+      "count": 8,
+      "size": 616587
+    },
+    "tune-001.npz": {
+      "archive": "826eff2624c86a6c6f4a77fdcf3e44d568a88ddddd62b771b0cb58b5ef079048",
+      "content": "3fee264a01e7a2685d5cd5f93192d609df96fad4cd5492d4cc6ecdc477d29742",
+      "count": 8,
+      "size": 662335
+    },
+    "tune-002.npz": {
+      "archive": "29141a1af2fcd7183a1423dcf82b4d072dbd8672df645dc40e1521e4194ca85f",
+      "content": "31a738798e19c09a9a15a1c13882a78160dae082a5b89174639eff3b3d8af0f4",
+      "count": 8,
+      "size": 583717
+    },
+    "tune-003.npz": {
+      "archive": "aab82e4f78a2a2fd863b31a978e80adb15d5697f1c09d3957b65859324bd2917",
+      "content": "5f5b0e07dfe0d11c9d325e53f25dbb16230f066a4ce01b8eebcb35d9b13b6af9",
+      "count": 8,
+      "size": 551256
+    },
+    "tune-004.npz": {
+      "archive": "d62d996cefd2d2d80af6293bef848a5d9d3be0f38cccd0809bb2bb2ee5cc0232",
+      "content": "86bc0f40a40daee535219f5ea04bdf97ba654d7135ae4ff179fe83fc250fd008",
+      "count": 8,
+      "size": 551908
+    },
+    "tune-005.npz": {
+      "archive": "db68a3ea4f8ebaf367e6f84dcccd4c9170ef5d180c38884d53a47c15e94f5872",
+      "content": "f5728bea4982c328f4fa7c82ee511144f6ef729df99467e812b96285008629cf",
+      "count": 8,
+      "size": 633662
+    },
+    "tune-006.npz": {
+      "archive": "62c290c2a1d02e424d9a82df8d572401ffa60422526988d4a5079e50a96f6eeb",
+      "content": "ec6d116a2dd619eb3246a3e7230fd7e0ada66d8f78df3cd4e87304a088bfb087",
+      "count": 8,
+      "size": 590212
+    },
+    "tune-007.npz": {
+      "archive": "db4f7019203622e05b0b6709b5187b65c379c47e89e56f3c7f4a6b0bc5c80032",
+      "content": "1a647bdaa37f1413cb06a18dcb23ae20a0a8dee7df805b32865bed848fd52fa4",
+      "count": 8,
+      "size": 593678
+    },
+    "tune-008.npz": {
+      "archive": "8a6e4f642549a6b01ba0f18eba47e92ce1c8d3d27732eda42650e7f4716b1d9e",
+      "content": "c9d92bf3beec4309d210079158e61af360f5b4021c9033a37993b45f406a6d57",
+      "count": 8,
+      "size": 549307
+    },
+    "tune-009.npz": {
+      "archive": "fc4d32742a281fb1af2d4a6bb892e3d8db0264547a8621db22427f9d0785c6ff",
+      "content": "52f291ee1ff68a3e1962b342c76070bbdca427d2cc954a80cd14c4db3fc3236f",
+      "count": 8,
+      "size": 632018
+    },
+    "tune-010.npz": {
+      "archive": "d914da7e9572b0a3a888c4af638cf768a6d0d6d4a980241484cab57314a85d0a",
+      "content": "041a3829009bf18e78d84aef3d225e92f6a02c3699c5d2fa9a4cf87c1bf312b2",
+      "count": 8,
+      "size": 533409
+    },
+    "tune-011.npz": {
+      "archive": "a19dcc51b3b24335b502f061df9335cbfef84d59c5cceb65c15a6acfa6edc6a8",
+      "content": "b9a0db4cc868a2deeeada1aa4754231cf3dc8acc701061f91b142dd0214c19dd",
+      "count": 8,
+      "size": 626708
+    },
+    "tune-012.npz": {
+      "archive": "b08bc4f7bf343f93d8fa2d141298008336663c4c2283ab89411b5f8cfc8acd2a",
+      "content": "0865b05242e6d17e0f42e6724a38f9c4b60370b039a0aca07442378dda5a0b64",
+      "count": 8,
+      "size": 587310
+    },
+    "tune-013.npz": {
+      "archive": "1acc34e0f18f099af25774b86c945069f0897aa7aab20ed12a2fd618ff94db5e",
+      "content": "8bf19f756ceface0b668baf2862d3323ac10e36754fcfa22c0119dda5baebbc2",
+      "count": 8,
+      "size": 630533
+    },
+    "tune-014.npz": {
+      "archive": "745e40113f8a8ddd676686bb410d48579820e347ac68add5b10a228db07b3390",
+      "content": "2c50a242fefbb9c2c2265614107ce8afc5e4d504dec201c1065b58a57b3626ba",
+      "count": 8,
+      "size": 671236
+    },
+    "tune-015.npz": {
+      "archive": "9c967ff0c116bec19c766cb2f9700a10de1919f3e4488def0a06ae0893a4d778",
+      "content": "d273c1d5a969cbc2871fd7abdfea666001242c8b2e8ad0d1ee57e486c9366a16",
+      "count": 8,
+      "size": 620553
+    },
+    "tune-016.npz": {
+      "archive": "0ce162dce8229bfad7a064396c2c2b056eb9a4d855818086ecb7fd3ac9efa3ff",
+      "content": "686488ac25e06ad8b5c29e487565216799a3fef3bbb55dcee019b18c2dc5ad64",
+      "count": 8,
+      "size": 613099
+    },
+    "tune-017.npz": {
+      "archive": "be8df29501083aa9c6b402008784ec2df7e5e4d9180dd8bef02083857ffc4b5f",
+      "content": "f30cd9542a0b85936d041483af8102c81c486251fc3a7835ce4199e4c99d2e61",
+      "count": 8,
+      "size": 615338
+    },
+    "tune-018.npz": {
+      "archive": "d71fe2b3b1917e0fd030e1de50fd2a1e2583da3cf31e47f1821f3ccd7870851c",
+      "content": "27e65b8180bb3c6c467398d66a70c4f6184a0cb8b5964ada7686ffcf254ab269",
+      "count": 8,
+      "size": 611332
+    }
+  },
+  "version": "d8c4d256864474d1d58810c25ac9c9c4b01d8db2"
+}

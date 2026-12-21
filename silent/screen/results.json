@@ -1,0 +1,998 @@
+{
+  "device": "NVIDIA GeForce RTX 3070",
+  "elapsed": 122.18800000008196,
+  "input_sha": {
+    "train": "a9fd281d996da4b9907acfcd06122f15e8d5a726578ad5c85ac5f650f28b16a4",
+    "tune": "b837238ee68e9fc920fa6c5814d94732d41a4cef90b2a6bbdcc722dfd4a431ce"
+  },
+  "margins_sha": "c49a0fc33d2b19347fce06a6269904b35b74dc3a2e32097d4778784ef1e22f35",
+  "models": [
+    {
+      "batch": 24,
+      "choice": 150,
+      "filename": "clip-105687.npz",
+      "metrics": [
+        {
+          "n": 76,
+          "step": 1,
+          "train_loss": 0.7376123666763306,
+          "tune_hit": 37,
+          "tune_loss": 0.7021488547325134
+        },
+        {
+          "n": 76,
+          "step": 50,
+          "train_loss": 0.7135460376739502,
+          "tune_hit": 48,
+          "tune_loss": 0.6680366396903992
+        },
+        {
+          "n": 76,
+          "step": 100,
+          "train_loss": 0.6640608906745911,
+          "tune_hit": 48,
+          "tune_loss": 0.6822115182876587
+        },
+        {
+          "n": 76,
+          "step": 150,
+          "train_loss": 0.7125009298324585,
+          "tune_hit": 54,
+          "tune_loss": 0.6486769914627075
+        },
+        {
+          "n": 76,
+          "step": 200,
+          "train_loss": 0.7208014726638794,
+          "tune_hit": 51,
+          "tune_loss": 0.6559175848960876
+        },
+        {
+          "n": 76,
+          "step": 250,
+          "train_loss": 0.6284312009811401,
+          "tune_hit": 46,
+          "tune_loss": 0.6339189410209656
+        },
+        {
+          "n": 76,
+          "step": 300,
+          "train_loss": 0.5838087797164917,
+          "tune_hit": 46,
+          "tune_loss": 0.6531529426574707
+        },
+        {
+          "n": 76,
+          "step": 350,
+          "train_loss": 0.5588566660881042,
+          "tune_hit": 51,
+          "tune_loss": 0.6191800832748413
+        },
+        {
+          "n": 76,
+          "step": 400,
+          "train_loss": 0.6127642393112183,
+          "tune_hit": 49,
+          "tune_loss": 0.6310688853263855
+        },
+        {
+          "n": 76,
+          "step": 450,
+          "train_loss": 0.6941500902175903,
+          "tune_hit": 48,
+          "tune_loss": 0.628167450428009
+        },
+        {
+          "n": 76,
+          "step": 500,
+          "train_loss": 0.6146365404129028,
+          "tune_hit": 42,
+          "tune_loss": 0.6591042876243591
+        },
+        {
+          "n": 76,
+          "step": 550,
+          "train_loss": 0.7558904886245728,
+          "tune_hit": 43,
+          "tune_loss": 0.6414124369621277
+        },
+        {
+          "n": 76,
+          "step": 600,
+          "train_loss": 0.5975195169448853,
+          "tune_hit": 45,
+          "tune_loss": 0.6402080059051514
+        }
+      ],
+      "mode": "clip",
+      "parameters": 44432,
+      "seconds": 10.75,
+      "seed": 105687,
+      "selected_hit": 54,
+      "sha256": "b09609e66e87675fd96029f50edff700f826e5ee381c027b455d3e84ef325017",
+      "steps": 600,
+      "tune": 76
+    },
+    {
+      "batch": 24,
+      "choice": 350,
+      "filename": "clip-68219.npz",
+      "metrics": [
+        {
+          "n": 76,
+          "step": 1,
+          "train_loss": 0.696701169013977,
+          "tune_hit": 39,
+          "tune_loss": 0.6828092932701111
+        },
+        {
+          "n": 76,
+          "step": 50,
+          "train_loss": 0.6545497179031372,
+          "tune_hit": 42,
+          "tune_loss": 0.6758447289466858
+        },
+        {
+          "n": 76,
+          "step": 100,
+          "train_loss": 0.5553316473960876,
+          "tune_hit": 45,
+          "tune_loss": 0.6659142971038818
+        },
+        {
+          "n": 76,
+          "step": 150,
+          "train_loss": 0.675700843334198,
+          "tune_hit": 44,
+          "tune_loss": 0.6700435280799866
+        },
+        {
+          "n": 76,
+          "step": 200,
+          "train_loss": 0.5897327661514282,
+          "tune_hit": 47,
+          "tune_loss": 0.6295567750930786
+        },
+        {
+          "n": 76,
+          "step": 250,
+          "train_loss": 0.6408730149269104,
+          "tune_hit": 54,
+          "tune_loss": 0.6151743531227112
+        },
+        {
+          "n": 76,
+          "step": 300,
+          "train_loss": 0.6541280746459961,
+          "tune_hit": 43,
+          "tune_loss": 0.6353545784950256
+        },
+        {
+          "n": 76,
+          "step": 350,
+          "train_loss": 0.8527570962905884,
+          "tune_hit": 57,
+          "tune_loss": 0.5653981566429138
+        },
+        {
+          "n": 76,
+          "step": 400,
+          "train_loss": 0.49361246824264526,
+          "tune_hit": 51,
+          "tune_loss": 0.5483623743057251
+        },
+        {
+          "n": 76,
+          "step": 450,
+          "train_loss": 0.5775076150894165,
+          "tune_hit": 53,
+          "tune_loss": 0.5473207831382751
+        },
+        {
+          "n": 76,
+          "step": 500,
+          "train_loss": 0.6290987730026245,
+          "tune_hit": 55,
+          "tune_loss": 0.5482888221740723
+        },
+        {
+          "n": 76,
+          "step": 550,
+          "train_loss": 0.6560748815536499,
+          "tune_hit": 56,
+          "tune_loss": 0.5421577095985413
+        },
+        {
+          "n": 76,
+          "step": 600,
+          "train_loss": 0.5742643475532532,
+          "tune_hit": 49,
+          "tune_loss": 0.5410043597221375
+        }
+      ],
+      "mode": "clip",
+      "parameters": 44432,
+      "seconds": 9.172000000020489,
+      "seed": 68219,
+      "selected_hit": 57,
+      "sha256": "f62ff52ee12146e89a8a60b8b6d402232225acb811af28373adb337c6bd4084f",
+      "steps": 600,
+      "tune": 76
+    },
+    {
+      "batch": 24,
+      "choice": 350,
+      "filename": "clip-932821.npz",
+      "metrics": [
+        {
+          "n": 76,
+          "step": 1,
+          "train_loss": 0.7231270670890808,
+          "tune_hit": 38,
+          "tune_loss": 0.6928970217704773
+        },
+        {
+          "n": 76,
+          "step": 50,
+          "train_loss": 0.6629025936126709,
+          "tune_hit": 48,
+          "tune_loss": 0.6760450005531311
+        },
+        {
+          "n": 76,
+          "step": 100,
+          "train_loss": 0.7457723021507263,
+          "tune_hit": 32,
+          "tune_loss": 0.7080572843551636
+        },
+        {
+          "n": 76,
+          "step": 150,
+          "train_loss": 0.6838332414627075,
+          "tune_hit": 41,
+          "tune_loss": 0.6916289925575256
+        },
+        {
+          "n": 76,
+          "step": 200,
+          "train_loss": 0.6841849088668823,
+          "tune_hit": 36,
+          "tune_loss": 0.6925564408302307
+        },
+        {
+          "n": 76,
+          "step": 250,
+          "train_loss": 0.6032667756080627,
+          "tune_hit": 53,
+          "tune_loss": 0.6081690788269043
+        },
+        {
+          "n": 76,
+          "step": 300,
+          "train_loss": 0.6721851229667664,
+          "tune_hit": 48,
+          "tune_loss": 0.6508456468582153
+        },
+        {
+          "n": 76,
+          "step": 350,
+          "train_loss": 0.6950410604476929,
+          "tune_hit": 54,
+          "tune_loss": 0.6025964617729187
+        },
+        {
+          "n": 76,
+          "step": 400,
+          "train_loss": 0.6392825245857239,
+          "tune_hit": 48,
+          "tune_loss": 0.6440185904502869
+        },
+        {
+          "n": 76,
+          "step": 450,
+          "train_loss": 0.5795475244522095,
+          "tune_hit": 47,
+          "tune_loss": 0.6336837410926819
+        },
+        {
+          "n": 76,
+          "step": 500,
+          "train_loss": 0.607316255569458,
+          "tune_hit": 45,
+          "tune_loss": 0.6533085703849792
+        },
+        {
+          "n": 76,
+          "step": 550,
+          "train_loss": 0.5958863496780396,
+          "tune_hit": 53,
+          "tune_loss": 0.6258900165557861
+        },
+        {
+          "n": 76,
+          "step": 600,
+          "train_loss": 0.6313614249229431,
+          "tune_hit": 49,
+          "tune_loss": 0.6279687881469727
+        }
+      ],
+      "mode": "clip",
+      "parameters": 44432,
+      "seconds": 9.297000000020489,
+      "seed": 932821,
+      "selected_hit": 54,
+      "sha256": "0cafcb6a14e10aacae2f707d440a2a0df43707e663ecfb48d5e7099945a6938c",
+      "steps": 600,
+      "tune": 76
+    },
+    {
+      "batch": 24,
+      "choice": 100,
+      "filename": "motion-105687.npz",
+      "metrics": [
+        {
+          "n": 76,
+          "step": 1,
+          "train_loss": 0.7372258305549622,
+          "tune_hit": 37,
+          "tune_loss": 0.7066084742546082
+        },
+        {
+          "n": 76,
+          "step": 50,
+          "train_loss": 0.7279703617095947,
+          "tune_hit": 42,
+          "tune_loss": 0.6810474395751953
+        },
+        {
+          "n": 76,
+          "step": 100,
+          "train_loss": 0.6742215752601624,
+          "tune_hit": 51,
+          "tune_loss": 0.6704949140548706
+        },
+        {
+          "n": 76,
+          "step": 150,
+          "train_loss": 0.7028388977050781,
+          "tune_hit": 45,
+          "tune_loss": 0.6752812266349792
+        },
+        {
+          "n": 76,
+          "step": 200,
+          "train_loss": 0.7082808017730713,
+          "tune_hit": 41,
+          "tune_loss": 0.688320517539978
+        },
+        {
+          "n": 76,
+          "step": 250,
+          "train_loss": 0.7027989625930786,
+          "tune_hit": 43,
+          "tune_loss": 0.6941959261894226
+        },
+        {
+          "n": 76,
+          "step": 300,
+          "train_loss": 0.6776319742202759,
+          "tune_hit": 44,
+          "tune_loss": 0.6843946576118469
+        },
+        {
+          "n": 76,
+          "step": 350,
+          "train_loss": 0.65568608045578,
+          "tune_hit": 43,
+          "tune_loss": 0.6626297831535339
+        },
+        {
+          "n": 76,
+          "step": 400,
+          "train_loss": 0.6927074193954468,
+          "tune_hit": 41,
+          "tune_loss": 0.6969659924507141
+        },
+        {
+          "n": 76,
+          "step": 450,
+          "train_loss": 0.7138933539390564,
+          "tune_hit": 42,
+          "tune_loss": 0.6808686852455139
+        },
+        {
+          "n": 76,
+          "step": 500,
+          "train_loss": 0.5824220180511475,
+          "tune_hit": 47,
+          "tune_loss": 0.651512622833252
+        },
+        {
+          "n": 76,
+          "step": 550,
+          "train_loss": 0.6647584438323975,
+          "tune_hit": 49,
+          "tune_loss": 0.6611140370368958
+        },
+        {
+          "n": 76,
+          "step": 600,
+          "train_loss": 0.5628942251205444,
+          "tune_hit": 47,
+          "tune_loss": 0.6499582529067993
+        }
+      ],
+      "mode": "motion",
+      "parameters": 44432,
+      "seconds": 9.405999999959022,
+      "seed": 105687,
+      "selected_hit": 51,
+      "sha256": "8a63ca59b6812a61f1885a945551aa5948a333b802d728a2260582f6ec129794",
+      "steps": 600,
+      "tune": 76
+    },
+    {
+      "batch": 24,
+      "choice": 1,
+      "filename": "motion-68219.npz",
+      "metrics": [
+        {
+          "n": 76,
+          "step": 1,
+          "train_loss": 0.6817638874053955,
+          "tune_hit": 50,
+          "tune_loss": 0.6689243316650391
+        },
+        {
+          "n": 76,
+          "step": 50,
+          "train_loss": 0.6715565919876099,
+          "tune_hit": 40,
+          "tune_loss": 0.7008965015411377
+        },
+        {
+          "n": 76,
+          "step": 100,
+          "train_loss": 0.626368522644043,
+          "tune_hit": 41,
+          "tune_loss": 0.7012626528739929
+        },
+        {
+          "n": 76,
+          "step": 150,
+          "train_loss": 0.672951340675354,
+          "tune_hit": 44,
+          "tune_loss": 0.677073061466217
+        },
+        {
+          "n": 76,
+          "step": 200,
+          "train_loss": 0.6707777976989746,
+          "tune_hit": 44,
+          "tune_loss": 0.6745345592498779
+        },
+        {
+          "n": 76,
+          "step": 250,
+          "train_loss": 0.636001706123352,
+          "tune_hit": 46,
+          "tune_loss": 0.6578804850578308
+        },
+        {
+          "n": 76,
+          "step": 300,
+          "train_loss": 0.674064040184021,
+          "tune_hit": 46,
+          "tune_loss": 0.6841397881507874
+        },
+        {
+          "n": 76,
+          "step": 350,
+          "train_loss": 0.7928271293640137,
+          "tune_hit": 46,
+          "tune_loss": 0.7269378304481506
+        },
+        {
+          "n": 76,
+          "step": 400,
+          "train_loss": 0.5354737043380737,
+          "tune_hit": 45,
+          "tune_loss": 0.6776412129402161
+        },
+        {
+          "n": 76,
+          "step": 450,
+          "train_loss": 0.4914005994796753,
+          "tune_hit": 45,
+          "tune_loss": 0.7234836220741272
+        },
+        {
+          "n": 76,
+          "step": 500,
+          "train_loss": 0.6501169204711914,
+          "tune_hit": 44,
+          "tune_loss": 0.6707705855369568
+        },
+        {
+          "n": 76,
+          "step": 550,
+          "train_loss": 0.6448582410812378,
+          "tune_hit": 44,
+          "tune_loss": 0.6996698975563049
+        },
+        {
+          "n": 76,
+          "step": 600,
+          "train_loss": 0.5394867658615112,
+          "tune_hit": 45,
+          "tune_loss": 0.7088558673858643
+        }
+      ],
+      "mode": "motion",
+      "parameters": 44432,
+      "seconds": 9.905999999959022,
+      "seed": 68219,
+      "selected_hit": 50,
+      "sha256": "240a8ce170a01cf8c8d0667eee4514dee3f261724e950bfd6df592e14c6a162d",
+      "steps": 600,
+      "tune": 76
+    },
+    {
+      "batch": 24,
+      "choice": 600,
+      "filename": "motion-932821.npz",
+      "metrics": [
+        {
+          "n": 76,
+          "step": 1,
+          "train_loss": 0.733506977558136,
+          "tune_hit": 46,
+          "tune_loss": 0.6813437342643738
+        },
+        {
+          "n": 76,
+          "step": 50,
+          "train_loss": 0.6444748044013977,
+          "tune_hit": 46,
+          "tune_loss": 0.6843036413192749
+        },
+        {
+          "n": 76,
+          "step": 100,
+          "train_loss": 0.6580894589424133,
+          "tune_hit": 45,
+          "tune_loss": 0.6500695943832397
+        },
+        {
+          "n": 76,
+          "step": 150,
+          "train_loss": 0.6944186687469482,
+          "tune_hit": 37,
+          "tune_loss": 0.6938140392303467
+        },
+        {
+          "n": 76,
+          "step": 200,
+          "train_loss": 0.6648353338241577,
+          "tune_hit": 42,
+          "tune_loss": 0.688711404800415
+        },
+        {
+          "n": 76,
+          "step": 250,
+          "train_loss": 0.6628662347793579,
+          "tune_hit": 37,
+          "tune_loss": 0.6794413328170776
+        },
+        {
+          "n": 76,
+          "step": 300,
+          "train_loss": 0.6717114448547363,
+          "tune_hit": 45,
+          "tune_loss": 0.6709892749786377
+        },
+        {
+          "n": 76,
+          "step": 350,
+          "train_loss": 0.6876689195632935,
+          "tune_hit": 46,
+          "tune_loss": 0.6791520118713379
+        },
+        {
+          "n": 76,
+          "step": 400,
+          "train_loss": 0.7049520015716553,
+          "tune_hit": 47,
+          "tune_loss": 0.6860975027084351
+        },
+        {
+          "n": 76,
+          "step": 450,
+          "train_loss": 0.6183088421821594,
+          "tune_hit": 47,
+          "tune_loss": 0.6681832075119019
+        },
+        {
+          "n": 76,
+          "step": 500,
+          "train_loss": 0.5851888656616211,
+          "tune_hit": 45,
+          "tune_loss": 0.676575243473053
+        },
+        {
+          "n": 76,
+          "step": 550,
+          "train_loss": 0.6375414133071899,
+          "tune_hit": 46,
+          "tune_loss": 0.702350378036499
+        },
+        {
+          "n": 76,
+          "step": 600,
+          "train_loss": 0.6104258894920349,
+          "tune_hit": 49,
+          "tune_loss": 0.6779956817626953
+        }
+      ],
+      "mode": "motion",
+      "parameters": 44432,
+      "seconds": 9.437999999849126,
+      "seed": 932821,
+      "selected_hit": 49,
+      "sha256": "3b54350cc3966f7ff7728c2e3bd65c18d9e8cd497e2639ff7d311428b137ab12",
+      "steps": 600,
+      "tune": 76
+    },
+    {
+      "batch": 24,
+      "choice": 250,
+      "filename": "still-105687.npz",
+      "metrics": [
+        {
+          "n": 76,
+          "step": 1,
+          "train_loss": 0.7528352737426758,
+          "tune_hit": 35,
+          "tune_loss": 0.6909319162368774
+        },
+        {
+          "n": 76,
+          "step": 50,
+          "train_loss": 0.7168492078781128,
+          "tune_hit": 46,
+          "tune_loss": 0.6799712777137756
+        },
+        {
+          "n": 76,
+          "step": 100,
+          "train_loss": 0.6678488850593567,
+          "tune_hit": 35,
+          "tune_loss": 0.7044867277145386
+        },
+        {
+          "n": 76,
+          "step": 150,
+          "train_loss": 0.7277761697769165,
+          "tune_hit": 49,
+          "tune_loss": 0.6738638877868652
+        },
+        {
+          "n": 76,
+          "step": 200,
+          "train_loss": 0.6427818536758423,
+          "tune_hit": 42,
+          "tune_loss": 0.6746895909309387
+        },
+        {
+          "n": 76,
+          "step": 250,
+          "train_loss": 0.688267707824707,
+          "tune_hit": 54,
+          "tune_loss": 0.6426141858100891
+        },
+        {
+          "n": 76,
+          "step": 300,
+          "train_loss": 0.5993258953094482,
+          "tune_hit": 45,
+          "tune_loss": 0.6380043625831604
+        },
+        {
+          "n": 76,
+          "step": 350,
+          "train_loss": 0.5956125259399414,
+          "tune_hit": 49,
+          "tune_loss": 0.6023659706115723
+        },
+        {
+          "n": 76,
+          "step": 400,
+          "train_loss": 0.5665985345840454,
+          "tune_hit": 50,
+          "tune_loss": 0.6007562875747681
+        },
+        {
+          "n": 76,
+          "step": 450,
+          "train_loss": 0.6711476445198059,
+          "tune_hit": 50,
+          "tune_loss": 0.5940244197845459
+        },
+        {
+          "n": 76,
+          "step": 500,
+          "train_loss": 0.522157609462738,
+          "tune_hit": 48,
+          "tune_loss": 0.5988097786903381
+        },
+        {
+          "n": 76,
+          "step": 550,
+          "train_loss": 0.6522639989852905,
+          "tune_hit": 49,
+          "tune_loss": 0.5985271334648132
+        },
+        {
+          "n": 76,
+          "step": 600,
+          "train_loss": 0.5016442537307739,
+          "tune_hit": 49,
+          "tune_loss": 0.5980972647666931
+        }
+      ],
+      "mode": "still",
+      "parameters": 44432,
+      "seconds": 9.656000000191852,
+      "seed": 105687,
+      "selected_hit": 54,
+      "sha256": "2e46acdbbee8de0d5cbab53214a1ee91ac719096ef8abae104b3f4cfa0730c86",
+      "steps": 600,
+      "tune": 76
+    },
+    {
+      "batch": 24,
+      "choice": 550,
+      "filename": "still-68219.npz",
+      "metrics": [
+        {
+          "n": 76,
+          "step": 1,
+          "train_loss": 0.6894708275794983,
+          "tune_hit": 41,
+          "tune_loss": 0.6866742968559265
+        },
+        {
+          "n": 76,
+          "step": 50,
+          "train_loss": 0.6522623896598816,
+          "tune_hit": 41,
+          "tune_loss": 0.6838529706001282
+        },
+        {
+          "n": 76,
+          "step": 100,
+          "train_loss": 0.5884512066841125,
+          "tune_hit": 58,
+          "tune_loss": 0.5670566558837891
+        },
+        {
+          "n": 76,
+          "step": 150,
+          "train_loss": 0.5816549062728882,
+          "tune_hit": 58,
+          "tune_loss": 0.6018487811088562
+        },
+        {
+          "n": 76,
+          "step": 200,
+          "train_loss": 0.6110142469406128,
+          "tune_hit": 50,
+          "tune_loss": 0.6044255495071411
+        },
+        {
+          "n": 76,
+          "step": 250,
+          "train_loss": 0.6811841726303101,
+          "tune_hit": 55,
+          "tune_loss": 0.557079017162323
+        },
+        {
+          "n": 76,
+          "step": 300,
+          "train_loss": 0.6783665418624878,
+          "tune_hit": 51,
+          "tune_loss": 0.6042402386665344
+        },
+        {
+          "n": 76,
+          "step": 350,
+          "train_loss": 0.6182609796524048,
+          "tune_hit": 56,
+          "tune_loss": 0.5234465599060059
+        },
+        {
+          "n": 76,
+          "step": 400,
+          "train_loss": 0.4014345407485962,
+          "tune_hit": 54,
+          "tune_loss": 0.5208984613418579
+        },
+        {
+          "n": 76,
+          "step": 450,
+          "train_loss": 0.5985347032546997,
+          "tune_hit": 55,
+          "tune_loss": 0.5241970419883728
+        },
+        {
+          "n": 76,
+          "step": 500,
+          "train_loss": 0.5088571310043335,
+          "tune_hit": 57,
+          "tune_loss": 0.5167911052703857
+        },
+        {
+          "n": 76,
+          "step": 550,
+          "train_loss": 0.5176730751991272,
+          "tune_hit": 58,
+          "tune_loss": 0.5150869488716125
+        },
+        {
+          "n": 76,
+          "step": 600,
+          "train_loss": 0.5548223257064819,
+          "tune_hit": 57,
+          "tune_loss": 0.5140408277511597
+        }
+      ],
+      "mode": "still",
+      "parameters": 44432,
+      "seconds": 9.609999999869615,
+      "seed": 68219,
+      "selected_hit": 58,
+      "sha256": "294fe8878a872eac79d4831b41992f2774811ea4630a6d62c98f4a65dcb24b25",
+      "steps": 600,
+      "tune": 76
+    },
+    {
+      "batch": 24,
+      "choice": 500,
+      "filename": "still-932821.npz",
+      "metrics": [
+        {
+          "n": 76,
+          "step": 1,
+          "train_loss": 0.7141664624214172,
+          "tune_hit": 37,
+          "tune_loss": 0.7003277540206909
+        },
+        {
+          "n": 76,
+          "step": 50,
+          "train_loss": 0.686970055103302,
+          "tune_hit": 39,
+          "tune_loss": 0.6979691386222839
+        },
+        {
+          "n": 76,
+          "step": 100,
+          "train_loss": 0.6810451149940491,
+          "tune_hit": 43,
+          "tune_loss": 0.6732063889503479
+        },
+        {
+          "n": 76,
+          "step": 150,
+          "train_loss": 0.6972185969352722,
+          "tune_hit": 46,
+          "tune_loss": 0.6676779985427856
+        },
+        {
+          "n": 76,
+          "step": 200,
+          "train_loss": 0.6248221397399902,
+          "tune_hit": 47,
+          "tune_loss": 0.6179469227790833
+        },
+        {
+          "n": 76,
+          "step": 250,
+          "train_loss": 0.6905847787857056,
+          "tune_hit": 52,
+          "tune_loss": 0.5849077701568604
+        },
+        {
+          "n": 76,
+          "step": 300,
+          "train_loss": 0.631331205368042,
+          "tune_hit": 54,
+          "tune_loss": 0.6104800701141357
+        },
+        {
+          "n": 76,
+          "step": 350,
+          "train_loss": 0.7237148284912109,
+          "tune_hit": 53,
+          "tune_loss": 0.5128709077835083
+        },
+        {
+          "n": 76,
+          "step": 400,
+          "train_loss": 0.5520248413085938,
+          "tune_hit": 54,
+          "tune_loss": 0.5382068157196045
+        },
+        {
+          "n": 76,
+          "step": 450,
+          "train_loss": 0.6122349500656128,
+          "tune_hit": 55,
+          "tune_loss": 0.5380469560623169
+        },
+        {
+          "n": 76,
+          "step": 500,
+          "train_loss": 0.5663810968399048,
+          "tune_hit": 59,
+          "tune_loss": 0.5221979022026062
+        },
+        {
+          "n": 76,
+          "step": 550,
+          "train_loss": 0.52294921875,
+          "tune_hit": 55,
+          "tune_loss": 0.5302923321723938
+        },
+        {
+          "n": 76,
+          "step": 600,
+          "train_loss": 0.4482337236404419,
+          "tune_hit": 57,
+          "tune_loss": 0.5282015800476074
+        }
+      ],
+      "mode": "still",
+      "parameters": 44432,
+      "seconds": 10.469000000040978,
+      "seed": 932821,
+      "selected_hit": 59,
+      "sha256": "4701d3a83db04e6702b40210a8b840478e1fd5491f174e7b77fc56f37a4193bd",
+      "steps": 600,
+      "tune": 76
+    }
+  ],
+  "peak_reserved": 442499072,
+  "scores": {
+    "advance": false,
+    "lead": -0.07894736842105263,
+    "models": {
+      "all_boost": 57.0,
+      "all_forest": 47.0,
+      "all_linear": 52.0,
+      "both_boost": 52.0,
+      "both_forest": 43.0,
+      "both_linear": 46.0,
+      "center": 37.0,
+      "cnn-clip": 55.0,
+      "cnn-motion": 46.0,
+      "cnn-still": 60.0,
+      "head": 37.0,
+      "kinematic_boost": 40.0,
+      "kinematic_forest": 38.0,
+      "kinematic_linear": 43.0,
+      "movement": 36.0,
+      "pixel_boost": 53.0,
+      "pixel_forest": 53.0,
+      "pixel_linear": 47.0,
+      "pose_boost": 50.0,
+      "pose_forest": 48.0,
+      "pose_linear": 49.0,
+      "ratio": 38.0
+    },
+    "n": 76,
+    "primary": 54.0,
+    "strongest": "cnn-still"
+  },
+  "temperature": 40.0
+}
