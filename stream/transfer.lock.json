@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T11:01:37+00:00",
+  "sha256": "23f6ca6ff95826a57856535e552605dba4dbb91aef7937658557ff623dae6fdc",
+  "snapshot": {
+    "run": "finch-map",
+    "created_utc": "2026-12-21T11:01:37+00:00",
+    "stage": "confirmation",
+    "parent_run": "finch-field",
+    "question": "Does the identical sound-only proposal model transfer from a 2021 flock to a different 2022 flock with no refitting?",
+    "user_and_decision": "A bioacoustics analyst choosing a short list of moments to review and spatially match to tracks. One-to-one recall of verified events with a limited number of guesses. No precision, individual identity or social claim.",
+    "closest_work_and_urls": "https://arxiv.org/abs/2610.38109 and https://huggingface.co/datasets/songbirdini/v33da_pp describe the original task and long contexts. Five-microphone, time-only and spatial hybrids in the local trial.",
+    "novel_difference": "No boundary or pose goes to the predictor. Temporal convolutions propose moments, then a pointwise network scores delays at 2457 candidate locations. Evaluate noncentral single calls in overlapping-call contexts by matching two public releases. Development-guided endpoint. Full details in stream/PROTOCOL.md.",
+    "data_version_access_and_rights": "Basha and coauthors V33DA d8c4d256864474d1d58810c25ac9c9c4b01d8db2 and V33DA++ bfbd233f0e83a1dbb7159f0b830f2e3bda16c3d7 on https://huggingface.co/datasets/songbirdini/v33da and /v33da_pp CC BY 4.0. No user data.",
+    "ground_truth_and_limitations": "Measured poses of body-verified focal caller in a different call 0.20-1.80s away from the anchor. All matched by file identity. Timing and coverage inspected before design, never made available to held prediction. Short focal context and birds previously used for interval task. Unknown missed annotations and pose noise.",
+    "independent_unit_and_split": "BP02 May 24–26 2022. 1,820 held targets in 631 long windows from 113 source files. Neighboring labels unused. Same housing as development. Central events already used for a different conditional attribution task. Keep BP05 out.",
+    "baselines_and_budget": "Max 12 proposals. Cross 5 timing methods including a fitted boosted tree with 5 calibrated position controls. Compare all 25 and report all hybrids, with 20000 source resamples reselecting rivals, seed 433109.",
+    "primary_metric_and_minimum_effect": "One-to-one temporal containment with no grace and <=75mm to median beak. Recover >=45%, lead best rival by >=5 pp, positive paired lower 95% bound, positive lead weighted by file, two day wins, reverse and roll controls both drop >=20 pp.",
+    "stop_condition": "All conditions required, no substitution. Missing critical values, <400 records, <20 files or bad clock alignment inconclusive. Wider 150mm and 20ms secondary. Earlier weak broad development result disclosed.",
+    "negative_control": "Reverse the five microphones, shift forecasts circularly by about one second, include conventional and all cross-hybrid alternatives. Verified guard and synthetic scoring rehearsal.",
+    "cost_ceiling_and_time_limit": "One private T4, max 3.25 existing CU per bounded attempt, 13.6GB network for fresh raw inputs, 60 minutes. Existing single-call test has disjoint recording files.",
+    "command": "cd ../FlockTrace && python -B stream/judge.py check --tag bp02  # original manifest SHA256 a520d1d67573081a936ed5e42485f77f11eb21d7a9d78258843c2181fb8d003b model SHA256 3ba557ed0f6ae3c5c46eb3a9a70b8b133ae8ae34efca1a060d03dc7eaeb63f58"
+  }
+}
