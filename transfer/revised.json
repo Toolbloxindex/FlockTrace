@@ -1,0 +1,12 @@
+{
+  "pilot/manifest.json": "f1bdfa6e84953dc27bda19928f003ae7e322a14ca1ea4fcdf00e04bf8bc83542",
+  "pilot/predictions.json": "8c519edde1d013e6d9c3b585a50d74691fc6bf0049b6a565f6f505f79c75a39f",
+  "pilot/scores.json": "c37d5e740e30621a7ed70ac3737f9300aca1dfa3b2861c07e0c7e5a540d824d7",
+  "transfer/PROTOCOL.md": "3b8ed617a359488a82f4ec1419e306b1ac2704ef9f916d0a91678ecd0df0a0a7",
+  "transfer/SHAPES.md": "e1de475992c326ac279bd4d0902f24bf61e42a5b67a6868ecd3ee3dd64a12422",
+  "transfer/plan.lock.json": "1813bf0fd35aeebb06d7a984fe731158eeb144edc06fd8bb8ddabdebee74fca6",
+  "transfer/revised.py": "eb08182de669d18b18b1e659aa566b680c6d03f1d07c4c3fe7befcbe6f8baaba",
+  "transfer/shapes.py": "fbc30f1c47f81429baa38ff2dc0c269bf7f2094cca3499c65622d5198f739ef1",
+  "transfer/sources.json": "f341c7cb7df69c2cb6867088e265b4a3226ff12f605723ecf557243698638543",
+  "transfer/test.py": "b9ae9e498863ad1bcf13e4e3e38afb4cd6aee1692d4ea2a901c0650f4f5dc07f"
+}
