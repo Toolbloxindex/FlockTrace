@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T09:12:38+00:00",
+  "sha256": "418d2ecd95061a0e5d824aed730253dc0b6843a46145087fb2aee530312dbb97",
+  "snapshot": {
+    "run": "finch-cross",
+    "created_utc": "2026-12-21T09:12:38+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can a model with no per-bird radio, identity, vibration, color or video appearance recover who called in genuine overlaps from five microphones and candidate 3D poses, using previously unrecorded days for evaluation?",
+    "user_and_decision": "Behavioral audio analysts assigning a detected vocal interval to its source in group recordings. Given labeled onset and offset, not continuous detection or causality. Test whether a costly sensor can be withheld at inference.",
+    "closest_work_and_urls": "Basha et al. https://arxiv.org/abs/2610.38109 and https://github.com/marisbasha/v33da/tree/119b59088cba9b4b873a081152d7bb8bacb21f65 single-caller baselines, V33DA++ overlaps are explicitly unevaluated in that study.",
+    "novel_difference": "Use simultaneous near-field phase agreement along the beak trajectories, time within the interval, per-microphone energy, and competition between candidates. Learn local acoustic calibration on training calls only. Score without geometric slot, speaker, or radio identifiers. Explicit non-learned and fitted tabular baselines.",
+    "data_version_access_and_rights": "V33DA++ overlap only. https://huggingface.co/datasets/songbirdini/v33da_pp/tree/bfbd233f0e83a1dbb7159f0b830f2e3bda16c3d7/overlap CC BY 4.0. All five shards. Only experiment/date/stem inventory before fitting. No held-out waveform inspection. BP02 and BP05 sealed beyond inventory until subsequent locks.",
+    "ground_truth_and_limitations": "Focal caller for each released verified overlap record, check body vibration independently after predictions as feasible. Additional genuine co-calls, sensor noise, near-coincident boundaries, biased counts and reuse of a single room limit interpretation. No inference of meaning.",
+    "independent_unit_and_split": "Only BP01. Sorted dates, first six train, next one tune, last three held-out in pilot. If fewer than ten dates take last three for testing, preceding one to tune, rest train. Group bootstrap whole recording stems, disclose dates, report all rows including missing pose. BP02 and BP05 held apart for independent transfer.",
+    "baselines_and_budget": "Compare frequency-only guess, nearest candidate steered phase response with published geometry, calibrated audio physics, motion and position only, and a fitted tree-based tabular ranker. Identical audio, label and pose access. No name or index input. Freeze one shared learned scorer after tuning and before pilot score. No body channel in any input.",
+    "primary_metric_and_minimum_effect": "Primary focal caller Top-1 weighted equally over overlap rows. Require >=60%, +5 percentage points against strongest control including tabular, positive margin on >=2 held dates, and positive 2.5% paired stem bootstrap quantile reselecting comparator. Report macro by bird, coverage and chance.",
+    "stop_condition": "STOP overlap ML if primary effect or controls fail. Inconclusive if fewer than 160 test rows across 20 recordings, labels inconsistent, or severe leakage prevents attribution.",
+    "negative_control": "Reverse channel geometry at evaluation without retraining and permute aligned audio records with deterministic trial seed. Require at least 8 points degradation from permuted sounds. Manually check shape and times, block all repeated stems across dates, count duplicate and simultaneous windows. Pose-only baseline guards activity shortcuts.",
+    "cost_ceiling_and_time_limit": "0 CU, local RTX 3070 with 74C guard and at most 18 GPU minutes. 1.2 GB transfer, 5GB disk reserve. 100 elapsed minutes. Stay private until resolved.",
+    "command": "cd ../FlockTrace && python -B source.py --fetch && python -B pilot.py --check"
+  }
+}

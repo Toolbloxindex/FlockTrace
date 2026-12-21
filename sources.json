@@ -1,0 +1,34 @@
+{
+  "source": "https://huggingface.co/datasets/songbirdini/v33da_pp",
+  "revision": "bfbd233f0e83a1dbb7159f0b830f2e3bda16c3d7",
+  "files": [
+    {
+      "name": "overlap/v33da_pp_overlap-00000.parquet",
+      "size": 84064553,
+      "sha256": "3992c73bec9fc1fcf1df7e8738e47b9f065744feebb966666109bc2bc4ec0073"
+    },
+    {
+      "name": "overlap/v33da_pp_overlap-00001.parquet",
+      "size": 80859701,
+      "sha256": "0877254de2540444cef17ae5abaf5f3ba377b9bc938fb176e18ed47740e18fcf"
+    },
+    {
+      "name": "overlap/v33da_pp_overlap-00002.parquet",
+      "size": 73201236,
+      "sha256": "593857f0610256c8dfe7e15957be58cb40c114f465d1d1231d43c86951ad34c0"
+    },
+    {
+      "name": "overlap/v33da_pp_overlap-00003.parquet",
+      "size": 70430287,
+      "sha256": "e0086d330432f40a48d558b5de687e703a2922c854c1f7359363400361a80de8"
+    },
+    {
+      "name": "overlap/v33da_pp_overlap-00004.parquet",
+      "size": 38966938,
+      "sha256": "666add43ad39dd20ba578e8aeb9bb58062d7fcf1f01e7c8415c8bb9f2e9da944"
+    }
+  ],
+  "license": "CC BY 4.0",
+  "authors": "Maris Basha, Yuhang Wang, Xiaoran Chen, Longbiao Cheng, Luca Yapura, Anja T. Zai, Mathieu Salzmann and Richard Hahnloser. V33DA++, NeurIPS 2026 companion release.",
+  "reference": "https://arxiv.org/abs/2610.38109"
+}

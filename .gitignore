@@ -1,0 +1,10 @@
+cache/
+__pycache__/
+*.pyc
+.ruff_cache/
+.venv/
+.env*
+*.zip
+PAUSE
+*.partial
+/cloud/
