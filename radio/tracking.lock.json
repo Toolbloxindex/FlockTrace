@@ -1,0 +1,12 @@
+{
+  "radio/TRACKING.md": "4211570c7da3630a735fac0e1e1e5d773751003b3858dd3a27e8b8553635f12c",
+  "radio/associate.py": "2a28962d08a7a6dde406854d22913ec37ab16b569473062f2237f7510d28b25f",
+  "radio/association.json": "cee7f3c252452de4f28163b6a5ae74cf6a95db2cec3d6b2ce2f2d5a217a5e8f4",
+  "radio/forecast.py": "74077361d862e1432467688083efa6923c1b2d3b33a34379e83b52592b3ca5fe",
+  "radio/judge.py": "7bcb9fcdc4a1ae48156b545ddf45bbc75b6e18d0e5361f995fac0d8f18e21b0f",
+  "radio/models/summary.json": "e3eaf183366fa5a3c6f9db33b3d1cec05a4e1bc0941b88c591e38c74731400dd",
+  "radio/present.py": "9d1be135e9b758bc07d4887d9f68426d851cb1524a737c1a160163b62afe69c4",
+  "radio/rivals.py": "73be20c7b679acd5fa82f8b15ac6ef9029f1355137d0cf092e41e5115e28cc20",
+  "radio/train.lock.json": "69cd5cc103c8840d7156fae78cdbe402eb251e7b3d04b5383f4779aa1d4c0701",
+  "radio/verify.py": "601c8061e6e69824c7d8d24fb8449c5c0ddcad589486e3ead3fd9ab2b4488f5b"
+}
