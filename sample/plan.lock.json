@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T12:51:41+00:00",
+  "sha256": "ab3b3f52a237c309c5218078fc60241de746f8ba57243f1692178f2e3cdc9c03",
+  "snapshot": {
+    "run": "finch-mirror",
+    "created_utc": "2026-12-21T12:51:41+00:00",
+    "stage": "confirmation",
+    "parent_run": "finch-repair",
+    "question": "Can predicted waveform samples be verified directly against absent short names using the GitHub sample?",
+    "user_and_decision": "Test the hard case of 18 files absent from the pinned HF individual audio listing.",
+    "closest_work_and_urls": "https://github.com/marisbasha/v33da/tree/119b59088cba9b4b873a081152d7bb8bacb21f65/data/v33da_sample and the pinned HF v33da and v33da_pp releases.",
+    "novel_difference": "Compare frozen native-clock predictions against an additional source of original short WAVs for a subset of otherwise unavailable files.",
+    "data_version_access_and_rights": "CC BY 4.0 public data by Basha et al. 100 WAVs plus one metadata table from fixed git tree. File names, sizes and Git object IDs known in advance. No decoded references.",
+    "ground_truth_and_limitations": "Exact decoded float32 payloads including length, without asserting container or label identity. A sample cannot exclude mismatches elsewhere.",
+    "independent_unit_and_split": "18 independent recording files absent from the HF manifest in two groups. 82 additional controls may overlap previous checks.",
+    "baselines_and_budget": "Frozen checksums and lengths, two altered references. No fitting.",
+    "primary_metric_and_minimum_effect": "All 18 and all 82 exact on all five channels, zero altered matches.",
+    "stop_condition": "Any mismatch stops. Under five missing source recordings or structural/access failure inconclusive.",
+    "negative_control": "Circular shift by one sample and channel reversal for all 100.",
+    "cost_ceiling_and_time_limit": "CPU only, up to 12 MB GitHub data and 15 minutes.",
+    "command": "cd ../FlockTrace && python -B sample/verify.py fetch && python -B sample/verify.py check  # SHA256 108d9fb1f0ec7db711f7dcbf3d10c6be5058e385381613f98ea674f1c2626222"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "bench/crosswalk.npz": "6cdb21de020db15013da64f1ec0eaf78992c5eed3445d78cae2fbbfbfba8a236",
+  "bench/recovered.json": "98058534383bd9a0542af13460e026530ad1d2265fdfe46fd2e88087bef6c871",
+  "bench/waveforms.npz": "ff4a5f8c373fdd8259517244bc32d20e5d3fe4502d45c9ba471a13c2e0c0c60e",
+  "sample/PROTOCOL.md": "65cf858dbf064bdaa3f578eaa9632c57e6272882337a8738ac89a08e9e1ad319",
+  "sample/files.json": "cbf46f0fb1950fbc98e2ea4650cc0be38ec2848e57a9f5275920007f778c6bdb",
+  "sample/verify.py": "8f4b1a7268d8b60cd881fe2532cd9f5e85a0ccec9f77a9bb4f0ebe226fb25414"
+}

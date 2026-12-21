@@ -1,0 +1,507 @@
+[
+  {
+    "path": "audio/juvExpBP01/BP_2021-07-31_10-53-38_336025_0840000_16533.wav",
+    "size": 56252,
+    "git": "afe6b6626ace57bbaf1e8f88a4037ed22c00eb22"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-07-31_12-17-31_336025_1080000_18876.wav",
+    "size": 61152,
+    "git": "f028f83cba9db816d34228d0ae13c33881438028"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-07-31_13-27-26_336025_1280000_8116.wav",
+    "size": 61152,
+    "git": "10994f097e6f98d1a27cde9af66b4afbfd519b3e"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-07-31_13-41-24_336025_1320000_18183.wav",
+    "size": 42112,
+    "git": "68ac406818c396fe2e362a1e076dc70e0d06c37e"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-07-31_17-46-05_336025_2020000_350.wav",
+    "size": 45032,
+    "git": "05452f1d3e648a1d0d86e1008e9b5fcca8b5825c"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-07-31_19-44-55_336025_2360000_12381.wav",
+    "size": 57732,
+    "git": "3396a5a6b03ebe6709ec8f7996e8cabce7b76304"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-01_07-51-53_798997_0320000_6627.wav",
+    "size": 166132,
+    "git": "06ef5ffdfaf807f74a596667e133fe211eb57f39"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-01_08-33-50_798997_0440000_123.wav",
+    "size": 56772,
+    "git": "6300fe87dc4930ed6ab5be937b92d8a78e0f1b95"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-01_09-36-44_798997_0620000_9167.wav",
+    "size": 48932,
+    "git": "047c0c29ab9cdc30d99c10fd451fe641589181fb"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-01_10-25-40_798997_0760000_4412.wav",
+    "size": 53332,
+    "git": "29e5c56d4c53a17307c5128b6e90a0005e14e1ef"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-02_07-44-53_339267_0300000_12987.wav",
+    "size": 50892,
+    "git": "28fee47ae576c386080badf7ab2766e0f7e55688"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-02_10-25-40_339267_0760000_5041.wav",
+    "size": 130492,
+    "git": "efd2cdf9b9c751a69c6de9b1da310365ceb711bf"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-02_12-10-32_339267_1060000_1852.wav",
+    "size": 131932,
+    "git": "6f1db4b69882f601091a16ed63c62bb49b8e03e9"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-02_13-34-25_339267_1300000_13334.wav",
+    "size": 52352,
+    "git": "2b76ec8b7749558f018766cf1949a650548bc05a"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-02_15-19-16_339267_1600000_10060.wav",
+    "size": 68472,
+    "git": "f510a25ca01200621c83fd77e4ce9dafec414a20"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-02_15-40-15_339267_1660000_19555.wav",
+    "size": 61152,
+    "git": "f6099560f500b27ba522724b5373b2290f2087f7"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-02_19-37-55_339267_2340000_5749.wav",
+    "size": 66032,
+    "git": "cb8089e9426e55974242599926752572a9f876f0"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-03_07-23-55_796988_0240000_19159.wav",
+    "size": 147092,
+    "git": "f0803339f9644904fed803067d1b6b60fe3e7c80"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-04_08-33-49_714275_0440000_5943.wav",
+    "size": 65552,
+    "git": "75f6f1763b115c9bb873ca1608e6af70d0583434"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-05_08-40-49_416952_0460000_3571.wav",
+    "size": 132932,
+    "git": "1d0a070c505d65146225b08ce9c3922612fc53fd"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-05_10-18-41_416952_0740000_14268.wav",
+    "size": 68952,
+    "git": "db959ad230f4de063af0bd071c6a746a43bb5cdb"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-05_10-18-41_416952_0740000_1759.wav",
+    "size": 64572,
+    "git": "9ca41f433870c4e19bde8b59b7c1e2fe3db3e078"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-06_06-55-58_024871_0160000_1712.wav",
+    "size": 78232,
+    "git": "e1c3e85c468cd4671a10cd15c08a85b5d858a290"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-06_09-29-45_024871_0600000_1508.wav",
+    "size": 50912,
+    "git": "179831c7a4fbab7ef3675dfaaa5886ec1058da17"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-06_09-57-43_024871_0680000_3096.wav",
+    "size": 42112,
+    "git": "9b7b65e3bef076ddfeeff466ef655eea0d6ce508"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-06_10-04-42_024871_0700000_5002.wav",
+    "size": 62112,
+    "git": "5793f9118d468a30ed5c94480accd32ed95d805d"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-07_08-54-48_584350_0500000_18795.wav",
+    "size": 56272,
+    "git": "62468a480672fc02aab9b48d6c9c8c30e903ba5a"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-07_09-22-45_584350_0580000_1457.wav",
+    "size": 53812,
+    "git": "f06408685a625978e20ad325b65faa4c66af62ed"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-07_09-36-44_584350_0620000_8941.wav",
+    "size": 60652,
+    "git": "91557d20c8365a1e9779ef192e029437495baf2a"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-08_12-38-30_377038_1140000_1954.wav",
+    "size": 122172,
+    "git": "bc7269622545975fb7b6aac2946d9b2c8620f5db"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-08_14-16-22_377038_1420000_1456.wav",
+    "size": 36252,
+    "git": "c0511ccfe53cd3b348d3c0f10b351250b50657e6"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-08_17-18-07_377038_1940000_15992.wav",
+    "size": 65532,
+    "git": "074487b8a885f7994b8ad0220b93ca0b0b750908"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-08_17-25-06_377038_1960000_14215.wav",
+    "size": 57732,
+    "git": "8db9caec04695ba5f5a8a71246564259b3f9ce44"
+  },
+  {
+    "path": "audio/juvExpBP01/BP_2021-08-09_10-11-42_504687_0720000_16745.wav",
+    "size": 40652,
+    "git": "537c802571864131c67857ddd5458ee70ff6f200"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-24_06-14-02_430286_0040000_10591.wav",
+    "size": 64552,
+    "git": "dbadb667a9b9b8e2735847e1c9279240b5fc3f70"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-24_08-19-51_430286_0400000_13435.wav",
+    "size": 305292,
+    "git": "971d77b73d6d7412f97bda693a233b35befd5c94"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-24_09-43-45_430286_0640000_6312.wav",
+    "size": 82632,
+    "git": "6d675ebe4d9f358232677fc05feec6d202a5d78e"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-24_10-04-43_430286_0700000_8672.wav",
+    "size": 42092,
+    "git": "f3517f3dd0cf5c1e825a9f91d29f730681d72e54"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-24_10-39-40_430286_0800000_14286.wav",
+    "size": 79212,
+    "git": "8b783422f2b347fae480fba87cee7350dae2c944"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-24_11-28-36_430286_0940000_4753.wav",
+    "size": 74332,
+    "git": "c0c29ff26454a484040ec28be5f4213d2e1507e4"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-24_14-51-19_430286_1520000_15444.wav",
+    "size": 113872,
+    "git": "c875ad87eb06975fe860f23c05a4b66c52f00f14"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-24_15-54-14_430286_1700000_13934.wav",
+    "size": 167592,
+    "git": "02b05fe7d2ef52cc9138c9a9787c8f42876ce616"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-24_16-01-14_430286_1720000_944.wav",
+    "size": 51872,
+    "git": "23752976ba9f77ab6e139870859ec23e33e887e1"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-24_16-22-12_430286_1780000_788.wav",
+    "size": 179792,
+    "git": "1d05ec7e6ad4f0d4348b15e18d0dabbfff167bfb"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-24_17-18-07_430286_1940000_12771.wav",
+    "size": 66512,
+    "git": "afe232b84595721710d05bac3fb9c64081a6c834"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-24_18-42-01_430286_2180000_9292.wav",
+    "size": 80672,
+    "git": "363e3e2f43d20cdcf67f669cc58f68adba4e5716"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-24_19-02-59_430286_2240000_8416.wav",
+    "size": 53832,
+    "git": "7ea86a851120640b1287e64cdc97d469e941420a"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-25_06-21-01_024712_0060000_18492.wav",
+    "size": 53332,
+    "git": "2ae97e8a68c116251249d3409de443f7a8aca198"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-25_07-30-55_024712_0260000_321.wav",
+    "size": 44052,
+    "git": "2e42367367a86e427cf97beaa0f4b0eb65e4bd8a"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-25_07-37-55_024712_0280000_12933.wav",
+    "size": 41612,
+    "git": "39463b5b0201801d401764cb89fb7a14cc261a97"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-25_08-33-50_024712_0440000_4358.wav",
+    "size": 31852,
+    "git": "7d8f5494c5d3cdcc21fb19407fce886625815578"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-25_09-01-48_024712_0520000_3211.wav",
+    "size": 115832,
+    "git": "87be2577295e473196bc35f90abdcdddd807716c"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-25_10-39-40_024712_0800000_2227.wav",
+    "size": 68952,
+    "git": "660c1d4891d4145b1751b9a942a028679a9bfab3"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-25_11-00-38_024712_0860000_3958.wav",
+    "size": 90932,
+    "git": "8541d8bba6d9d53cbad1aecff1982db295270490"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-25_11-49-34_024712_1000000_3978.wav",
+    "size": 87032,
+    "git": "44674698c9c72686f0dd10c39c1ab06036466a23"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-25_12-24-32_024712_1100000_5617.wav",
+    "size": 70912,
+    "git": "fdc25e02406aea58a3dd7c59765dc3933572fd26"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-25_13-06-28_024712_1220000_16321.wav",
+    "size": 92892,
+    "git": "c0cb3c495fbdd7237f4d0e2dbc942b4f2b490164"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-25_13-13-28_024712_1240000_15218.wav",
+    "size": 31852,
+    "git": "c9df0630639eccdc671e229d8a0ebecab5f8feff"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-25_17-46-05_024712_2020000_1952.wav",
+    "size": 279892,
+    "git": "44ee9921df663ec955c18fc33ad49236f6df6981"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-25_18-28-02_024712_2140000_14850.wav",
+    "size": 29892,
+    "git": "0a6bd36c104ada61637e493162eb06200f42e4a6"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-26_06-00-02_062743_0000000_9730.wav",
+    "size": 269652,
+    "git": "9dbdbf6ed5827302ffaeefcf619b41b7adb6a8a1"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-26_06-35-00_062743_0100000_8319.wav",
+    "size": 31852,
+    "git": "6835bf57f10c0e9e15b369158acc2da300b10492"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-26_07-37-54_062743_0280000_8076.wav",
+    "size": 80692,
+    "git": "3f8b04b95c22218aa740e0e0cac63a7945abef6a"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-26_08-54-48_062743_0500000_8831.wav",
+    "size": 56752,
+    "git": "151aec11ecea57e7abe45ff0c88c5eee24a7b8a2"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-26_09-29-45_062743_0600000_1851.wav",
+    "size": 67972,
+    "git": "00c92d597ff6bcd16b7d99a09ed6c3e4960dacc4"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-26_09-50-44_062743_0660000_402.wav",
+    "size": 86032,
+    "git": "8fbd9ccdb9b47867e7e4b8384d595d092763ee2f"
+  },
+  {
+    "path": "audio/juvExpBP02/BP_2022-05-26_12-03-33_062743_1040000_16962.wav",
+    "size": 66512,
+    "git": "f3f688eb26a13f4e53c199ab153629cafdb561fd"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-10_08-12-51_528576_0380000_19258.wav",
+    "size": 57732,
+    "git": "c18ebfaf51008cab9fd1fa3a610537790627dae8"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-10_08-47-49_528576_0480000_12960.wav",
+    "size": 70412,
+    "git": "4b0b82c90e3bed269539704e818933298e31b120"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-10_09-01-48_528576_0520000_18070.wav",
+    "size": 131452,
+    "git": "0def67d763e9d9e71011e40f931bfb03ac63d251"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-10_09-43-44_528576_0640000_19470.wav",
+    "size": 39172,
+    "git": "9f1478200f94b566e0aea1fa9d49888f5a2e9335"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-10_12-52-29_528576_1180000_18258.wav",
+    "size": 63592,
+    "git": "ff19fd2ef796b801f92c6d78f2fd71e1c2ac3554"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-10_13-48-24_528576_1340000_6790.wav",
+    "size": 288692,
+    "git": "888aad30d138c71c9d25cc1b12014cf1dcd78d09"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-10_14-16-22_528576_1420000_11392.wav",
+    "size": 63112,
+    "git": "b1771b08737e4bb1936c49fac1ed0ad56e45dd33"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-10_15-47-14_528576_1680000_3311.wav",
+    "size": 63592,
+    "git": "1ad64c3a55e46c4375f35f263333ce111e10f8cb"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-10_16-01-13_528576_1720000_226.wav",
+    "size": 61152,
+    "git": "3d9fec7b59c32bc5afdeeab78b4992b745c969d6"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-10_17-39-05_528576_2000000_6359.wav",
+    "size": 61132,
+    "git": "a1a470ab54755c79b58bed6436072b51246b1845"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-10_18-07-03_528576_2080000_17137.wav",
+    "size": 36732,
+    "git": "3179f40a1a03a6f881b63da1f130e68366bfd565"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-10_18-07-03_528576_2080000_1764.wav",
+    "size": 66032,
+    "git": "aca5d8f232342c8309450b2c0bea98c2f1ed1694"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-11_08-26-51_520826_0420000_3241.wav",
+    "size": 118272,
+    "git": "8a705aeb10f8bf2d4edeff5e93682613446d1460"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-11_10-53-39_520826_0840000_4527.wav",
+    "size": 52852,
+    "git": "aeacc55a4ae897d8f020131c14549e32a63781de"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-11_11-49-34_520826_1000000_19607.wav",
+    "size": 83612,
+    "git": "23a67827a83e1bc01897871781ea8970177de3c2"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-11_14-58-19_520826_1540000_10668.wav",
+    "size": 65532,
+    "git": "9efd3678e9f00c97da828abf8ac15b836f2a3240"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-11_15-19-17_520826_1600000_18262.wav",
+    "size": 60672,
+    "git": "568259e9878c2c243871a37450e6a39904faf142"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-11_17-39-06_520826_2000000_4394.wav",
+    "size": 49912,
+    "git": "1481c4ce525050172415f6aa3cddea008cbefc63"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-11_18-14-03_520826_2100000_5381.wav",
+    "size": 44052,
+    "git": "fba47a482b759d2c7c1aded04b477bdfdcee4e53"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-12_06-41-59_935957_0120000_18609.wav",
+    "size": 29892,
+    "git": "7ed3f3a2ef52d4179a07272d1600373daba6f279"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-12_06-48-59_935957_0140000_497.wav",
+    "size": 46492,
+    "git": "9ed83aaf388c02716280ffd537a9f5e952b81aca"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-12_07-23-56_935957_0240000_17142.wav",
+    "size": 66032,
+    "git": "b3df0fd6789e5e5e823802e72c2c1677f8c7e975"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-12_09-57-43_935957_0680000_17190.wav",
+    "size": 58712,
+    "git": "b126c441d6886de0574ff468d49c547304036ff1"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-12_11-00-38_935957_0860000_10541.wav",
+    "size": 82152,
+    "git": "b892359ca7610ddec700d534c66928d9384dfc82"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-12_11-28-36_935957_0940000_2190.wav",
+    "size": 54792,
+    "git": "feff2e807a43dacdfd2713a428fff614589e0e71"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-12_12-31-31_935957_1120000_19496.wav",
+    "size": 42592,
+    "git": "a95f4de53ceb75e2ef6979caaa148c9de6ee1aa9"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-12_13-41-25_935957_1320000_7923.wav",
+    "size": 61132,
+    "git": "68dab01e947239cf270b01c5eac86c295e4ab04d"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-12_14-02-24_935957_1380000_14287.wav",
+    "size": 123632,
+    "git": "74033fadbd807dee6989a135b707ab2362004a7c"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-12_15-19-17_935957_1600000_1790.wav",
+    "size": 289172,
+    "git": "d024b44e334b1f5b656ad0f331cfd56ce93b565c"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-12_15-26-17_935957_1620000_2623.wav",
+    "size": 31852,
+    "git": "fdeb49169ceeb5260450656c9ef180fab4d92d2d"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-12_16-15-13_935957_1760000_8511.wav",
+    "size": 38192,
+    "git": "270929422218a764c770c55baf2d0948809f81b2"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-12_17-18-08_935957_1940000_16191.wav",
+    "size": 61152,
+    "git": "d1e665a1e5652f5007b9dfd03e39077f3d35f7c6"
+  },
+  {
+    "path": "audio/juvExpBP05/BP_2023-07-12_17-25-07_935957_1960000_15642.wav",
+    "size": 61632,
+    "git": "d367e7797ff00baf2754d5de2b643f7b9ad35301"
+  },
+  {
+    "path": "v33da_sample.parquet",
+    "size": 856145,
+    "git": "0570fe398688b8d677fb9d8cc754799a65902e64"
+  }
+]

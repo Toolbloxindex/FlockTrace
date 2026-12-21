@@ -1,0 +1,189 @@
+{
+  "arithmetic": {
+    "box_differences": 1,
+    "case_differences": 0,
+    "comparisons": 1584,
+    "counts_differ": 0,
+    "videos": 108,
+    "worst_pixels": 1
+  },
+  "census": {
+    "BP01 back local": {
+      "all_whole": 0,
+      "borrowed": 0,
+      "clips": 16219,
+      "direct": 474676,
+      "fallback_times": 0,
+      "some_whole": 0,
+      "times": 474676,
+      "track_clips": 64876,
+      "whole": 0
+    },
+    "BP01 back subtract": {
+      "all_whole": 2011,
+      "borrowed": 782,
+      "clips": 16219,
+      "direct": 203220,
+      "fallback_times": 270674,
+      "some_whole": 15805,
+      "times": 474676,
+      "track_clips": 64876,
+      "whole": 37015
+    },
+    "BP01 top local": {
+      "all_whole": 0,
+      "borrowed": 0,
+      "clips": 16219,
+      "direct": 474676,
+      "fallback_times": 0,
+      "some_whole": 0,
+      "times": 474676,
+      "track_clips": 64876,
+      "whole": 0
+    },
+    "BP01 top subtract": {
+      "all_whole": 8107,
+      "borrowed": 728,
+      "clips": 16219,
+      "direct": 82862,
+      "fallback_times": 391086,
+      "some_whole": 16188,
+      "times": 474676,
+      "track_clips": 64876,
+      "whole": 53388
+    },
+    "BP02 back local": {
+      "all_whole": 0,
+      "borrowed": 0,
+      "clips": 11577,
+      "direct": 252483,
+      "fallback_times": 0,
+      "some_whole": 0,
+      "times": 252483,
+      "track_clips": 34731,
+      "whole": 0
+    },
+    "BP02 back subtract": {
+      "all_whole": 612,
+      "borrowed": 483,
+      "clips": 11577,
+      "direct": 157594,
+      "fallback_times": 94406,
+      "some_whole": 8600,
+      "times": 252483,
+      "track_clips": 34731,
+      "whole": 12924
+    },
+    "BP02 top local": {
+      "all_whole": 0,
+      "borrowed": 0,
+      "clips": 11577,
+      "direct": 252483,
+      "fallback_times": 0,
+      "some_whole": 0,
+      "times": 252483,
+      "track_clips": 34731,
+      "whole": 0
+    },
+    "BP02 top subtract": {
+      "all_whole": 4249,
+      "borrowed": 658,
+      "clips": 11577,
+      "direct": 72067,
+      "fallback_times": 179758,
+      "some_whole": 11354,
+      "times": 252483,
+      "track_clips": 34731,
+      "whole": 24684
+    },
+    "BP05 back local": {
+      "all_whole": 0,
+      "borrowed": 0,
+      "clips": 5829,
+      "direct": 168436,
+      "fallback_times": 0,
+      "some_whole": 0,
+      "times": 168436,
+      "track_clips": 23316,
+      "whole": 0
+    },
+    "BP05 back subtract": {
+      "all_whole": 676,
+      "borrowed": 463,
+      "clips": 5829,
+      "direct": 87969,
+      "fallback_times": 80004,
+      "some_whole": 4846,
+      "times": 168436,
+      "track_clips": 23316,
+      "whole": 11092
+    },
+    "BP05 top local": {
+      "all_whole": 0,
+      "borrowed": 0,
+      "clips": 5829,
+      "direct": 168436,
+      "fallback_times": 0,
+      "some_whole": 0,
+      "times": 168436,
+      "track_clips": 23316,
+      "whole": 0
+    },
+    "BP05 top subtract": {
+      "all_whole": 2265,
+      "borrowed": 467,
+      "clips": 5829,
+      "direct": 40823,
+      "fallback_times": 127146,
+      "some_whole": 5714,
+      "times": 168436,
+      "track_clips": 23316,
+      "whole": 17589
+    },
+    "all back local": {
+      "all_whole": 0,
+      "borrowed": 0,
+      "clips": 33625,
+      "direct": 895595,
+      "fallback_times": 0,
+      "some_whole": 0,
+      "times": 895595,
+      "track_clips": 122923,
+      "whole": 0
+    },
+    "all back subtract": {
+      "all_whole": 3299,
+      "borrowed": 1728,
+      "clips": 33625,
+      "direct": 448783,
+      "fallback_times": 445084,
+      "some_whole": 29251,
+      "times": 895595,
+      "track_clips": 122923,
+      "whole": 61031
+    },
+    "all top local": {
+      "all_whole": 0,
+      "borrowed": 0,
+      "clips": 33625,
+      "direct": 895595,
+      "fallback_times": 0,
+      "some_whole": 0,
+      "times": 895595,
+      "track_clips": 122923,
+      "whole": 0
+    },
+    "all top subtract": {
+      "all_whole": 14621,
+      "borrowed": 1853,
+      "clips": 33625,
+      "direct": 195752,
+      "fallback_times": 697990,
+      "some_whole": 33256,
+      "times": 895595,
+      "track_clips": 122923,
+      "whole": 95661
+    }
+  },
+  "procedure": "https://github.com/marisbasha/v33da/blob/119b59088cba9b4b873a081152d7bb8bacb21f65/v33da/data/dataset.py"
+}
