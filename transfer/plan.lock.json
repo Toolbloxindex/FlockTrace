@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T09:42:09+00:00",
+  "sha256": "6c19ee9c0fd9cf58f7f7b11d14a0e19e0a4c37e77feced9bc1f171cd243beee9",
+  "snapshot": {
+    "run": "finch-group",
+    "created_utc": "2026-12-21T09:42:09+00:00",
+    "stage": "confirmation",
+    "parent_run": "finch-cross",
+    "question": "Does the frozen shared scorer transfer to different individual birds in a later experiment, with evidence of a benefit on actual overlapping calls?",
+    "user_and_decision": "A bioacoustics analyst who has detected vocal intervals and 3D tracks. No target fitting, identity or body channel. Distinguish focal caller, attribution to a typical recording and exact two-call recovery.",
+    "closest_work_and_urls": "Basha et al. https://arxiv.org/abs/2610.38109 releases the companion without evaluating overlaps. https://github.com/marisbasha/v33da original comparison code for single-caller decisions.",
+    "novel_difference": "Use exactly the two-branch ensemble, calibration and microphones locked in BP01. Check every row before inspecting accelerometer-derived labels. Additional group and source-file sensitivity. No retuning.",
+    "data_version_access_and_rights": "V33DA++ CC BY 4.0, overlap at bfbd233f0e83a1dbb7159f0b830f2e3bda16c3d7 https://huggingface.co/datasets/songbirdini/v33da_pp. Public downloads and provenance preserved.",
+    "ground_truth_and_limitations": "Body-vibration-verified focal callers per supplied interval. Additional short and timed caller lists need not agree. Retain every row and audit actual timing, matched lists, and pairs. Shared cage and candidate set, target interval given.",
+    "independent_unit_and_split": "Primary BP02 all 1667 rows from 118 files across three dates. BP05 descriptive only all 33 from 23 files at three dates with one rare caller example. BP01 training unchanged. Both groups have three individuals unseen in training. Source file bootstrap as in PROTOCOL.md.",
+    "baselines_and_budget": "Exclude any use of Colab replica. Frozen physics controls, pose-only forest, two fitted tabular scorers and best constant. Reselect best in 20,000 paired source-file bootstrap resamples, 313779.",
+    "primary_metric_and_minimum_effect": "At least 75% top-one, 70% macro by bird, five points over all controls, positive 95% resampled margin, two date wins. Five points on all positive overlaps (at least 500). Derangement loses 20 points. BP05 directional only if >60% and positive margin.",
+    "stop_condition": "All primary conditions required. Missing, label inconsistency or severe leakage is inconclusive. No claim for typical file unless equal-file 95% lower bound positive.",
+    "negative_control": "Derange audio and reverse geometry. Verify permutations, audio identities and disjoint recordings. Audit positive, strict, fully covered intervals and overlap pair attribution as companion checks.",
+    "cost_ceiling_and_time_limit": "CPU replay, 0 CU for this transfer. Up to 90 minutes. All inputs local. No second-target substitution or retuning.",
+    "command": "cd ../FlockTrace && python -B source.py --fetch && python -B transfer/test.py --check  # SHA256 f341c7cb7df69c2cb6867088e265b4a3226ff12f605723ecf557243698638543"
+  }
+}

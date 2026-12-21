@@ -1,0 +1,7 @@
+{
+  "pilot/manifest.json": "f1bdfa6e84953dc27bda19928f003ae7e322a14ca1ea4fcdf00e04bf8bc83542",
+  "pilot/predictions.json": "8c519edde1d013e6d9c3b585a50d74691fc6bf0049b6a565f6f505f79c75a39f",
+  "pilot/scores.json": "c37d5e740e30621a7ed70ac3737f9300aca1dfa3b2861c07e0c7e5a540d824d7",
+  "transfer/PROTOCOL.md": "3b8ed617a359488a82f4ec1419e306b1ac2704ef9f916d0a91678ecd0df0a0a7",
+  "transfer/test.py": "b9ae9e498863ad1bcf13e4e3e38afb4cd6aee1692d4ea2a901c0650f4f5dc07f"
+}

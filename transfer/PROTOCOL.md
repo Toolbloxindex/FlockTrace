@@ -1,0 +1,22 @@
+# Independent group transfer protocol
+
+**What happens when the birds change?** We test exactly the six-model scorer from [the temporal pilot](../METHOD.md) on the remaining two groups, using the [same public V33DA++ release](https://huggingface.co/datasets/songbirdini/v33da_pp/tree/bfbd233f0e83a1dbb7159f0b830f2e3bda16c3d7/overlap). No target training, target delay fitting, choice of candidate order, position correction or confidence tuning. No input from identity, body sensors, radio or appearance. We keep the original microphone geometry estimates. The separately trained Colab checkpoint does not participate.
+
+## Scope and order
+
+Take all 1,667 BP02 records, from three days and 118 source files. This is the primary transfer group. Keep all 33 BP05 rows as a small descriptive challenge involving different birds. BP05 has only one example for its rarest caller, so any percentage for that bird has little meaning. Neither group can substitute for the other. The new groups use three candidates per row instead of four. All ten birds are distinct across the three experiments according to the [release notes](https://huggingface.co/datasets/songbirdini/v33da). The apparatus and room are shared.
+
+The original parquet files bundle several experiments. Acquisition and the coarse recording inventory are complete. Before any waveform, keypoint array or label column of BP02 or BP05 is analyzed, hash this document, the transfer program, the pilot manifest and the three-date results, then record the decision plan. Start from the six frozen weights, the saved microphone calibration and the same BP01-only training set for all fitted controls. Verify disjoint recording names, raw waveform hashes against BP01, and candidate permutation equivariance. Save both prediction files and their checksums before reading either group's labels. Then compare exact focal caller indices and audit auxiliary timing metadata. The row target is the caller defining the supplied interval. Rows with ambiguous or absent second-caller labels stay in the primary score.
+
+## Decisions
+
+The primary BP02 decision requires every condition below. A missing group, a shape or focal-label inconsistency, duplicate source files between development and evaluation, or failure of a predictor to cover all rows makes the test inconclusive. A miss on a numerical threshold stops the transfer claim.
+
+* Top-one accuracy at least 75% and average recall across the three birds at least 70%.
+* Lead every listed rival by at least five percentage points on all rows, with a strictly positive lower endpoint in 20,000 paired resamples of whole source files. Re-select the strongest rival within each resample. Use percentile 2.5% and 97.5% with seed 313779. Win against the strongest rival on at least two of the three dates.
+* Maintain a five-point lead on the subset whose timed annotations have a positive intersection with a distinct bird's call. Require at least 500 such intervals.
+* Unrelated microphone recordings reduce accuracy by at least 20 percentage points. Report the channel reversal check separately.
+
+Rivals are the original raw, smoothed, delay-corrected and geometry-refined phase controls, the pose forest, both boosted tabular scorers, and each possible constant choice. Taking the best constant permits even a hindsight choice of the most frequent individual without passing a target frequency to the model. The six component models and the separate removal of competing-source features remain diagnostics. Report per-caller, per-date, leave-one-recording-out, equal-file-weighted and minimum 20 ms overlap results. An equal-file-weighted sensitivity reselects the strongest rival under this weighting and in each resample. Make a separate claim about a typical recording only with a positive lower bound for that margin. When both sides of an overlapping pair have separate focal-call records, count exact joint successes. Report intervals using the intersection of the timed and short caller lists as a quality sensitivity.
+
+BP05 does not change the BP02 decision. Claim a directionally consistent result there only for accuracy above 60% and above the strongest control. Report it even if it fails. A successful transfer would justify a demonstration for the supplied call intervals. It would leave continuous detection, free-field transfer, directional interaction, intent and behavioral causality untested.
