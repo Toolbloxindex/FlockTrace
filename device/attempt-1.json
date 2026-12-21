@@ -1,0 +1,100 @@
+[
+  {
+    "accelerator": "T4",
+    "elapsed": 0.0,
+    "event": "budget",
+    "pace_sha256": "6082fe59c4a1605911d7a2d6c6ab2617d5d11eba42ca97b6fed7374afb04dfff",
+    "source_sha256": "5d4cd5891cd71fea78872022a5dc016e3f0b313556291b18f872643589719502",
+    "utc": "2026-12-21T09:37:12.710+00:00"
+  },
+  {
+    "elapsed": 3.547,
+    "event": "before",
+    "utc": "2026-12-21T09:37:16.255+00:00"
+  },
+  {
+    "elapsed": 8.719,
+    "event": "assigned",
+    "utc": "2026-12-21T09:37:21.426+00:00"
+  },
+  {
+    "elapsed": 11.437,
+    "event": "assigned-usage",
+    "utc": "2026-12-21T09:37:24.144+00:00"
+  },
+  {
+    "elapsed": 22.234,
+    "event": "device-ok",
+    "utc": "2026-12-21T09:37:34.934+00:00"
+  },
+  {
+    "elapsed": 31.469,
+    "event": "roundtrip",
+    "utc": "2026-12-21T09:37:44.175+00:00"
+  },
+  {
+    "elapsed": 34.172,
+    "event": "failed",
+    "operation": "exec",
+    "reason": "unknown",
+    "utc": "2026-12-21T09:37:46.877+00:00"
+  },
+  {
+    "elapsed": 34.172,
+    "event": "launch-reply-missing",
+    "utc": "2026-12-21T09:37:46.877+00:00"
+  },
+  {
+    "elapsed": 54.422,
+    "event": "failed",
+    "operation": "exec",
+    "reason": "unknown",
+    "utc": "2026-12-21T09:38:07.128+00:00"
+  },
+  {
+    "elapsed": 54.422,
+    "event": "poll-error",
+    "utc": "2026-12-21T09:38:07.129+00:00"
+  },
+  {
+    "elapsed": 68.969,
+    "event": "failed",
+    "operation": "exec",
+    "reason": "unknown",
+    "utc": "2026-12-21T09:38:21.679+00:00"
+  },
+  {
+    "elapsed": 68.969,
+    "event": "poll-error",
+    "utc": "2026-12-21T09:38:21.679+00:00"
+  },
+  {
+    "elapsed": 77.875,
+    "event": "failed",
+    "operation": "exec",
+    "reason": "unknown",
+    "utc": "2026-12-21T09:38:30.585+00:00"
+  },
+  {
+    "elapsed": 77.875,
+    "event": "poll-error",
+    "utc": "2026-12-21T09:38:30.585+00:00"
+  },
+  {
+    "elapsed": 80.891,
+    "event": "stop-confirmed",
+    "utc": "2026-12-21T09:38:33.605+00:00"
+  },
+  {
+    "elapsed": 83.297,
+    "event": "after",
+    "utc": "2026-12-21T09:38:35.998+00:00"
+  },
+  {
+    "elapsed": 83.297,
+    "event": "difference",
+    "stopped": true,
+    "utc": "2026-12-21T09:38:35.999+00:00",
+    "zero": true
+  }
+]

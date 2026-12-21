@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T09:35:34+00:00",
+  "sha256": "98a798e0c3bf888be725b588bd567d56cdaa92b5499f184ff1586ac970340dc0",
+  "snapshot": {
+    "run": "finch-device",
+    "created_utc": "2026-12-21T09:35:34+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can a single spectral model trained with a fresh seed on Google Colab independently reproduce useful BP01 caller attribution?",
+    "user_and_decision": "Computational replication for people without a local GPU. Reuse only the three previously scored pilot dates for this device study and a locked new seed, no tuning of hyperparameters.",
+    "closest_work_and_urls": "Basha et al. https://arxiv.org/abs/2610.38109 and https://huggingface.co/datasets/songbirdini/v33da_pp",
+    "novel_difference": "Independent seed 297611 on a remote T4. Pinned frequency branch at pilot/manifest.json f1bdfa6e84953dc27bda19928f003ae7e322a14ca1ea4fcdf00e04bf8bc83542. Do not alter primary combination or replace the saved weights.",
+    "data_version_access_and_rights": "Five V33DA++ CC BY 4.0 overlap shards. Colab directly retrieves the public files. Select BP01 training and tuning dates only on the remote. No personal data, secret, identity or remote mount.",
+    "ground_truth_and_limitations": "Reproduction only. Both BP01 cohort and scores are known. Check original focal labels locally after transfer. Separate cohorts remain unused.",
+    "independent_unit_and_split": "1,584 train, 170 tune, 330 pilot. Minimum cross-device check under a fresh training seed. No new independent sampling.",
+    "baselines_and_budget": "Fixed 700 steps with same 50-step tuning and learned calibration. Compare primary local spectral seed 383279 (85.45%) and the strongest tabular baseline 81.21% on the pilot.",
+    "primary_metric_and_minimum_effect": "At least 80% on the already observed pilot and absolute difference from primary spectral model below five points. Verify code and checkpoint identities.",
+    "stop_condition": "Technical failure is inconclusive, performance miss stops portability. No repeat after seeing measured labels for this seed.",
+    "negative_control": "Reversed geometry and permuted audio. Require eight point loss on unrelated audio. No feeding accelerometer verification into the scorer.",
+    "cost_ceiling_and_time_limit": "One named T4 assignment at no more than 2.50 CU per hour, hard reserve of 3 CU including startup, 1.2 GB public file access, 45 minutes. Existing balance only.",
+    "command": "cd ../FlockTrace && python -B source.py --fetch && python -B device/replay.py --check"
+  }
+}

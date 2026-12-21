@@ -1,0 +1,318 @@
+{
+  "ablate": false,
+  "batch": 32,
+  "charged_download_bytes": 347522715,
+  "device": "Tesla T4",
+  "n_params": 116489,
+  "paced": true,
+  "peak_mib": 461.92333984375,
+  "peak_temperature": 55.0,
+  "program": {
+    "arrival.py": "81d1a5ed673b1f4428c881821d0cf2b8c6f270f57b930d190eddd81e6b7af3cc",
+    "evidence.py": "ec022310577ca1b0e611dd4fd9d51aa831d35f97c3cd6d717c5333b626d5ee0d",
+    "frozen/calibration.json": "fd4eb1845804c5340a908bff8d2917a6cf5f3c0fbb7d68966bb2138f7815fe01",
+    "meter.py": "86204ebecf8c712279205a3ffea9484ef4cab6e7f52a37a14dee6011dd016dc9",
+    "source.py": "cfbef1870e5ad4bfb91a22147621928f4d3d8d8357fab1b7335975f7f65ebb22",
+    "sources.json": "907a8ec9b532ad13aae1176921be723db10ef463e5a9b7108336fe8ae0d3e3ca",
+    "split.py": "93247505dc2bd396c024c084517f73bfdb16f24731552147c7b6f70ea3e66e74",
+    "tiles.py": "3b944a2a1bf311535eb2323b390aa672fd385ad74e757f0608b329c75ffa7b4f"
+  },
+  "seconds": 36.17803138599999,
+  "seed": 297611,
+  "selected": 150,
+  "sha256": "da3faf1ef59773a71a709ad4826206025d8f025bfbdf4751a0089d7f46b301f6",
+  "steps": 700,
+  "steps_trace": [
+    {
+      "allocated": 0,
+      "busy": 4.0,
+      "cpu": 30.907785429,
+      "free_mib": 14808.0,
+      "reserved": 0,
+      "rss": 1027612672,
+      "tag": "start",
+      "temperature": 48.0,
+      "wall": 0.3783408499999723,
+      "watts": 28.48
+    },
+    {
+      "allocated": 172990976,
+      "busy": 0.0,
+      "cpu": 35.380162893,
+      "free_mib": 14640.0,
+      "reserved": 176160768,
+      "rss": 1152253952,
+      "tag": "data",
+      "temperature": 49.0,
+      "wall": 5.628256195999995,
+      "watts": 27.79
+    },
+    {
+      "allocated": 484361728,
+      "busy": 36.0,
+      "cpu": 36.517813298,
+      "free_mib": 14052.0,
+      "reserved": 698351616,
+      "rss": 2051829760,
+      "tag": 50,
+      "temperature": 51.0,
+      "wall": 9.300311588,
+      "watts": 45.05
+    },
+    {
+      "allocated": 484361728,
+      "busy": 28.0,
+      "cpu": 36.990864817,
+      "free_mib": 14050.0,
+      "reserved": 700448768,
+      "rss": 2062864384,
+      "tag": 100,
+      "temperature": 51.0,
+      "wall": 11.417892538999979,
+      "watts": 43.34
+    },
+    {
+      "allocated": 484361728,
+      "busy": 38.0,
+      "cpu": 37.472466421,
+      "free_mib": 14050.0,
+      "reserved": 700448768,
+      "rss": 2063405056,
+      "tag": 150,
+      "temperature": 51.0,
+      "wall": 13.526677756999959,
+      "watts": 50.33
+    },
+    {
+      "allocated": 484361728,
+      "busy": 36.0,
+      "cpu": 37.890109308,
+      "free_mib": 14050.0,
+      "reserved": 700448768,
+      "rss": 2063544320,
+      "tag": 200,
+      "temperature": 52.0,
+      "wall": 15.550721941999996,
+      "watts": 32.83
+    },
+    {
+      "allocated": 484361728,
+      "busy": 41.0,
+      "cpu": 38.308034677,
+      "free_mib": 14050.0,
+      "reserved": 700448768,
+      "rss": 2063544320,
+      "tag": 250,
+      "temperature": 52.0,
+      "wall": 17.580185729999982,
+      "watts": 31.49
+    },
+    {
+      "allocated": 484361728,
+      "busy": 37.0,
+      "cpu": 38.719810625,
+      "free_mib": 14050.0,
+      "reserved": 700448768,
+      "rss": 2063544320,
+      "tag": 300,
+      "temperature": 53.0,
+      "wall": 19.598870696999995,
+      "watts": 34.32
+    },
+    {
+      "allocated": 484361728,
+      "busy": 34.0,
+      "cpu": 39.127195029,
+      "free_mib": 14050.0,
+      "reserved": 700448768,
+      "rss": 2063544320,
+      "tag": 350,
+      "temperature": 53.0,
+      "wall": 21.618431674999954,
+      "watts": 39.57
+    },
+    {
+      "allocated": 484361728,
+      "busy": 38.0,
+      "cpu": 39.632499729,
+      "free_mib": 14050.0,
+      "reserved": 700448768,
+      "rss": 2063544320,
+      "tag": 400,
+      "temperature": 53.0,
+      "wall": 23.79323845199997,
+      "watts": 38.22
+    },
+    {
+      "allocated": 484361728,
+      "busy": 42.0,
+      "cpu": 40.078427511,
+      "free_mib": 14050.0,
+      "reserved": 700448768,
+      "rss": 2063544320,
+      "tag": 450,
+      "temperature": 53.0,
+      "wall": 25.86084730899995,
+      "watts": 39.72
+    },
+    {
+      "allocated": 484361728,
+      "busy": 26.0,
+      "cpu": 40.496376363,
+      "free_mib": 14050.0,
+      "reserved": 700448768,
+      "rss": 2063544320,
+      "tag": 500,
+      "temperature": 54.0,
+      "wall": 27.889966579999964,
+      "watts": 48.37
+    },
+    {
+      "allocated": 484361728,
+      "busy": 34.0,
+      "cpu": 40.907733316,
+      "free_mib": 14050.0,
+      "reserved": 700448768,
+      "rss": 2063544320,
+      "tag": 550,
+      "temperature": 54.0,
+      "wall": 29.909325498999976,
+      "watts": 49.32
+    },
+    {
+      "allocated": 484361728,
+      "busy": 42.0,
+      "cpu": 41.326534505,
+      "free_mib": 14050.0,
+      "reserved": 700448768,
+      "rss": 2063544320,
+      "tag": 600,
+      "temperature": 54.0,
+      "wall": 31.933958458000006,
+      "watts": 30.43
+    },
+    {
+      "allocated": 484361728,
+      "busy": 42.0,
+      "cpu": 41.747427865,
+      "free_mib": 14050.0,
+      "reserved": 700448768,
+      "rss": 2063544320,
+      "tag": 650,
+      "temperature": 54.0,
+      "wall": 33.977584095,
+      "watts": 41.6
+    },
+    {
+      "allocated": 484361728,
+      "busy": 37.0,
+      "cpu": 42.247098048,
+      "free_mib": 14050.0,
+      "reserved": 700448768,
+      "rss": 2063544320,
+      "tag": 700,
+      "temperature": 55.0,
+      "wall": 36.13195913699997,
+      "watts": 49.47
+    },
+    {
+      "allocated": 484361728,
+      "busy": 37.0,
+      "cpu": 42.267743828,
+      "free_mib": 14050.0,
+      "reserved": 700448768,
+      "rss": 2063544320,
+      "tag": "end",
+      "temperature": 55.0,
+      "wall": 36.17803138599999,
+      "watts": 50.17
+    }
+  ],
+  "torch": "2.14.1+cu130",
+  "validation": [
+    {
+      "accuracy": 0.729411780834198,
+      "loss": 0.6535605788230896,
+      "step": 50,
+      "training": 0.7527077794075012
+    },
+    {
+      "accuracy": 0.8058823943138123,
+      "loss": 0.5759352445602417,
+      "step": 100,
+      "training": 0.7278981804847717
+    },
+    {
+      "accuracy": 0.8470588326454163,
+      "loss": 0.4747065007686615,
+      "step": 150,
+      "training": 0.560610294342041
+    },
+    {
+      "accuracy": 0.8176470994949341,
+      "loss": 0.524565577507019,
+      "step": 200,
+      "training": 0.5718320608139038
+    },
+    {
+      "accuracy": 0.800000011920929,
+      "loss": 0.5123514533042908,
+      "step": 250,
+      "training": 0.6473324298858643
+    },
+    {
+      "accuracy": 0.8058823943138123,
+      "loss": 0.5046839714050293,
+      "step": 300,
+      "training": 0.4982604682445526
+    },
+    {
+      "accuracy": 0.8235294222831726,
+      "loss": 0.5205545425415039,
+      "step": 350,
+      "training": 0.420095831155777
+    },
+    {
+      "accuracy": 0.7882353067398071,
+      "loss": 0.4903075397014618,
+      "step": 400,
+      "training": 0.35833585262298584
+    },
+    {
+      "accuracy": 0.7882353067398071,
+      "loss": 0.5438899397850037,
+      "step": 450,
+      "training": 0.47820717096328735
+    },
+    {
+      "accuracy": 0.7705882787704468,
+      "loss": 0.6099870800971985,
+      "step": 500,
+      "training": 0.4617411494255066
+    },
+    {
+      "accuracy": 0.7941176891326904,
+      "loss": 0.5489858984947205,
+      "step": 550,
+      "training": 0.27617770433425903
+    },
+    {
+      "accuracy": 0.7882353067398071,
+      "loss": 0.6060205698013306,
+      "step": 600,
+      "training": 0.31255680322647095
+    },
+    {
+      "accuracy": 0.7882353067398071,
+      "loss": 0.6159257888793945,
+      "step": 650,
+      "training": 0.3762075901031494
+    },
+    {
+      "accuracy": 0.7882353067398071,
+      "loss": 0.6170002818107605,
+      "step": 700,
+      "training": 0.2126392275094986
+    }
+  ]
+}

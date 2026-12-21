@@ -1,0 +1,109 @@
+[
+  {
+    "accelerator": "T4",
+    "elapsed": 0.0,
+    "event": "budget",
+    "pace_sha256": "6082fe59c4a1605911d7a2d6c6ab2617d5d11eba42ca97b6fed7374afb04dfff",
+    "source_sha256": "5d4cd5891cd71fea78872022a5dc016e3f0b313556291b18f872643589719502",
+    "utc": "2026-12-21T09:39:34.919+00:00"
+  },
+  {
+    "elapsed": 2.125,
+    "event": "before",
+    "utc": "2026-12-21T09:39:37.039+00:00"
+  },
+  {
+    "elapsed": 7.047,
+    "event": "assigned",
+    "utc": "2026-12-21T09:39:41.954+00:00"
+  },
+  {
+    "elapsed": 9.813,
+    "event": "assigned-usage",
+    "utc": "2026-12-21T09:39:44.719+00:00"
+  },
+  {
+    "elapsed": 19.156,
+    "event": "device-ok",
+    "utc": "2026-12-21T09:39:54.071+00:00"
+  },
+  {
+    "elapsed": 25.047,
+    "event": "roundtrip",
+    "utc": "2026-12-21T09:39:59.955+00:00"
+  },
+  {
+    "elapsed": 29.188,
+    "event": "launch",
+    "utc": "2026-12-21T09:40:04.098+00:00"
+  },
+  {
+    "elapsed": 49.984,
+    "event": "training-log",
+    "progress": [
+      "CP 0 C 1"
+    ],
+    "utc": "2026-12-21T09:40:24.896+00:00"
+  },
+  {
+    "elapsed": 70.234,
+    "event": "training-log",
+    "progress": [
+      "CP 0 C 2"
+    ],
+    "utc": "2026-12-21T09:40:45.146+00:00"
+  },
+  {
+    "elapsed": 90.375,
+    "event": "training-log",
+    "progress": [
+      "CP 320 C 53.0"
+    ],
+    "utc": "2026-12-21T09:41:05.284+00:00"
+  },
+  {
+    "elapsed": 111.281,
+    "event": "training-log",
+    "progress": [
+      "CP 640 C 55.0",
+      "COMPLETE REPLICA"
+    ],
+    "utc": "2026-12-21T09:41:26.190+00:00"
+  },
+  {
+    "elapsed": 114.781,
+    "event": "downloaded",
+    "sha256": "94fc4f2d1cb2ab9a2b791912a8f73bc3523237d091faa1fc1c8cd5d89d1c4364",
+    "size": 7701,
+    "utc": "2026-12-21T09:41:29.698+00:00"
+  },
+  {
+    "elapsed": 121.047,
+    "event": "downloaded",
+    "sha256": "da3faf1ef59773a71a709ad4826206025d8f025bfbdf4751a0089d7f46b301f6",
+    "size": 481986,
+    "utc": "2026-12-21T09:41:35.962+00:00"
+  },
+  {
+    "elapsed": 124.375,
+    "event": "stop-confirmed",
+    "utc": "2026-12-21T09:41:39.289+00:00"
+  },
+  {
+    "elapsed": 127.219,
+    "event": "after",
+    "utc": "2026-12-21T09:41:42.136+00:00"
+  },
+  {
+    "elapsed": 127.219,
+    "event": "difference",
+    "stopped": true,
+    "utc": "2026-12-21T09:41:42.137+00:00",
+    "zero": true
+  },
+  {
+    "elapsed": 127.234,
+    "event": "saved",
+    "utc": "2026-12-21T09:41:42.145+00:00"
+  }
+]
