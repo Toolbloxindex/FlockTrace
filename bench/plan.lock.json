@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T11:37:38+00:00",
+  "sha256": "a35fbf88f95ba90422a5682afb4da6972ece17ed725523b171bec9185583616a",
+  "snapshot": {
+    "run": "finch-archive",
+    "created_utc": "2026-12-21T11:37:38+00:00",
+    "stage": "confirmation",
+    "parent_run": "finch-repair",
+    "question": "Can the native padded Parquet recordings reconstruct 603 further original short audio waveforms with no reference samples in the reconstruction?",
+    "user_and_decision": "Give a reproducible restoration tool for 7,819 microphone names missing in the pinned public V33DA listing. Avoid treating missing audio as silence.",
+    "closest_work_and_urls": "Basha and colleagues, https://huggingface.co/datasets/songbirdini/v33da and /v33da_pp, https://arxiv.org/abs/2610.38109. Current pinned Github loader has a no-file and no-audio-blob fallback to zeros. No statement about what data the paper used.",
+    "novel_difference": "Test unchanged exact recovery in three cohorts and a different storage format, then allow an explicitly marked derived audio view for missing items. Full independent packet and audio digest record.",
+    "data_version_access_and_rights": "Public CC BY 4.0, revisions d8c4d256864474d1d58810c25ac9c9c4b01d8db2 and bfbd233f0e83a1dbb7159f0b830f2e3bda16c3d7, checksummed. All source tables inspected for presence, timing and file sizes.",
+    "ground_truth_and_limitations": "Published WAV samples available in both public releases, verified against object hashes. Cannot directly check absent files. Rule developed from 349 distinct matches within the long overlap release.",
+    "independent_unit_and_split": "603 new paired clips from 603 different original recordings after the 24 source pilot. BP01 488, BP02 104, BP05 11. No reference waveform from these test cases in the extraction. Score 33625 windows for coverage. For the later separate attribution study retain only microphone evidence and control decisions before caller labels.",
+    "baselines_and_budget": "Recompute 10-ms sample boundaries using rounded relative milliseconds versus direct rounded sample counts and 1-sample offset. Never adjust guesses to targets.",
+    "primary_metric_and_minimum_effect": "All 603 exact including every float32 sample in 5 channels, 33,625 valid recovered, at most 512 exact in rounded crop and 0 in circular shift.",
+    "stop_condition": "Any numerical miss stops. Missing inputs or structural incompatibility inconclusive.",
+    "negative_control": "Naive relative rounded sample counts and a one-sample roll. Require pinned LFS file confirmation.",
+    "cost_ceiling_and_time_limit": "55 GB range and public metadata request limit, 100 MB direct confirmation cache, 125 minutes per bounded pass, at most 6.25 existing CU for one T4. Retry only from a named checkpoint after review.",
+    "command": "cd ../FlockTrace && python -B bench/recover.py fetch && python -B bench/capture.py --fetch --device cpu --output cache/benchmark && python -B bench/recover.py check  # SHA256 a3e8c136530f943515e5f64f32f4b9b4507b9f75b81ee52eb39daf68ddabccbe"
+  }
+}

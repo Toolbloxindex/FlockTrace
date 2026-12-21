@@ -1,0 +1,18 @@
+{
+  "bench/PROTOCOL.md": "b301fbfec99f28e60cfe5903c3ec41ef6dbac3a10361974fb0f5b33659962928",
+  "bench/capture.py": "982bbb745a838ed4ee6a17b620015ecd14d87a8e200a33e96d52fc02a0bf65cc",
+  "bench/catalogue.py": "96c0774f1a780b3f892b156d13ef398883f81a6f5f5e11a22d421ef679c9f5a4",
+  "bench/fixture.py": "0e55770fab1e2878f9cd9afa8d09195ea0ef059f7e87b83283dfc9b9ca634407",
+  "bench/measure.py": "fca6da2063f24d28b9894bafe6ac57f78c42d71c5bdf7771a16aa6c22bd83e02",
+  "bench/parts.json": "03196b48ac9ba1e6de1a726a6930d15dd1dc5a4597f435b19fc56b3b5c0b4909",
+  "bench/recover.py": "0ac5f9792ee7b44198119deb1b920165df76c4173939784bff32a4dc518588d4",
+  "bench/rehearsal.py": "220e95ef780aead0bc1284041c0beb723be1fc3080c4c12e5308c4f8deafe316",
+  "meter.py": "86204ebecf8c712279205a3ffea9484ef4cab6e7f52a37a14dee6011dd016dc9",
+  "recovery/crop.py": "d68f4b0480e8906e4b61277c56fe515bf0b1bdd611fbd1554e60d9f638141a05",
+  "recovery/manifest.json": "2516549e9dadec8e0a8f44dc3335a8857b5c434a38cb778e2dc521722f47e920",
+  "recovery/pilot.json": "fde757e1394a8981832436d855bfaa886dc49dab544e82e72ff0c935a3569cb5",
+  "recovery/plan.lock.json": "39b105d92c4d80beee3d016409252e21ce9f4b30c6cfc9e225d83c4e33f53a3c",
+  "recovery/selection.json": "b4886f87d3a1ff867020c8a6b01300c870a39e93ed490f001d614ed77265b112",
+  "stream/files.json": "1124c7e50afcaf0b34b67cdde9415ca880c9cb0987efe0feddcb7ac70e0ed0ae",
+  "stream/main.json": "7773d74836672e1e117666f3a3736ab17d3537ea41f27ce8d81b9502ce9121f0"
+}
