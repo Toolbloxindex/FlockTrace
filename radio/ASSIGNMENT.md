@@ -42,6 +42,14 @@ At least two backpacks were within 100 mm in 4,438 BP01 scenes. All four were ma
 
 **Without any camera candidates** the simple closest-radio lookup gave median 3D errors of 46.3, 37.4 and 47.6 mm. Only 65.4%, 71.7% and 66.2% of those estimates were within 100 mm. Their 90th percentiles were 327, 285 and 397 mm. These exploratory distances show why assigning one of a few visible candidates is a different task from locating an unseen animal.
 
+## What if we already knew the identities?
+
+An [independent replay](../reviewtrack/SUMMARY.md) reproduces all 33 × 23,364 assignments and supplies a stronger test. Start with the previous model assignments in the same file and minimize total movement to the next set of poses. This control uses earlier radio and no fresh signal. On repeat observations, the gain from the current signal drops to **5.00, 3.15 and 12.12 points**. Give the control perfect previous identities and it even wins on the pilot. At small gaps, copying forward can work about as well as fresh radio.
+
+In the subset where at least one matched transmitter moved 100 mm or more, fresh radio beat carrying the previous guesses by 24.95, 18.11 and 37.79 points. This retrospective subset uses the reference to measure movement. It cannot tell a tracker when to ask for a new identity. File suffixes are only approximate indicators of time.
+
+Most positions are familiar. In 6,550 of 7,122 BP02 scenes and 3,392 of 3,800 BP05 scenes, every tag was within 25 mm of a calibration position. A claim about spatial extrapolation would require a different test. No test frame examined by the reviewer matched a calibration frame exactly.
+
 ## Reproduce
 
 The [protocol](TRACKING.md), [training inputs and seeds](train.lock.json), [pilot plan](track.lock.json) and [confirmation plan](transfer.lock.json) specify the comparisons. The hashes covering [pilot](forecasts/pilot.json), [adverse](forecasts/stress.json) and [confirmation](forecasts/confirm.json) predictions were committed before generating their corresponding evaluation keys. The first-day tables are paired. On test dates all candidates are sorted lexicographically by position and the same table is required under a random independent scrambling of all visual candidates in each scene.

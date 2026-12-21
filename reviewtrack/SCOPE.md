@@ -1,0 +1,8 @@
+# Independent review scope
+
+The published protocol and model equations, architecture, example report fields and decision outcomes were visible before this review. This is a reproduction and exploratory stress test of frozen forecasts on the released panels. No study module will be imported, fitted models will not be tuned, and no caller or auxiliary identity label will be used.
+
+* Join the selected ordinary metadata directly, rederive center-frame ordering and pose features, test permutation invariance, and reconstruct co-movement maps. Check disjoint calibration and test recordings and the six-fold calibration lookup split. Critique any leakage routes, including unavailable fields stored alongside model inputs.
+* Reimplement nearest-neighbor and assignment scoring using NumPy and SciPy, starting with the main models. Regrade all 33 stored methods from raw correspondence, reproduce calendar and fold diagnostics and clustered comparisons. Audit controls as resources allow.
+* Inspect nearest inter-track distances, location overlap with the calibration bank, radio distances, repeated positions across time, confidence and recording dependence. Compare stale rather than contemporaneous information as a practical challenge to the usefulness of synchronization. Include the adverse date without moving it into the pilot.
+* This checks visual order under the stated mapping, conditional on known tags, every source present and one correct bijection. It cannot certify biological identity, behavior during occlusion or uncalibrated tags, independent label provenance or historical access controls.

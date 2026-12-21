@@ -1,0 +1,217 @@
+{
+  "1": {
+    "assignment_mismatches": {
+      "2021-08-02": {
+        "boost_bones": 0,
+        "forest_bones": 0,
+        "forest_where": 0,
+        "tree_local": 0,
+        "tree_source": 0
+      },
+      "2021-08-03": {
+        "boost_bones": 0,
+        "forest_bones": 0,
+        "forest_where": 0,
+        "tree_local": 0,
+        "tree_source": 0
+      },
+      "2021-08-04": {
+        "boost_bones": 0,
+        "forest_bones": 0,
+        "forest_where": 0,
+        "tree_local": 0,
+        "tree_source": 0
+      },
+      "2021-08-05": {
+        "boost_bones": 0,
+        "forest_bones": 0,
+        "forest_where": 0,
+        "tree_local": 0,
+        "tree_source": 0
+      },
+      "2021-08-06": {
+        "boost_bones": 0,
+        "forest_bones": 0,
+        "forest_where": 0,
+        "tree_local": 0,
+        "tree_source": 0
+      },
+      "2021-08-07": {
+        "boost_bones": 0,
+        "forest_bones": 0,
+        "forest_where": 0,
+        "tree_local": 0,
+        "tree_source": 0
+      },
+      "2021-08-08": {
+        "boost_bones": 0,
+        "forest_bones": 0,
+        "forest_where": 0,
+        "tree_local": 0,
+        "tree_source": 0
+      },
+      "2021-08-09": {
+        "boost_bones": 0,
+        "forest_bones": 0,
+        "forest_where": 0,
+        "tree_local": 0,
+        "tree_source": 0
+      }
+    },
+    "calibration": {
+      "both-221109.npz": {
+        "recorded": 1928,
+        "rows_correct": 1928
+      },
+      "both-613921.npz": {
+        "recorded": 1933,
+        "rows_correct": 1933
+      },
+      "both-77123.npz": {
+        "recorded": 1924,
+        "rows_correct": 1924
+      },
+      "phase-221109.npz": {
+        "recorded": 1686,
+        "rows_correct": 1686
+      },
+      "phase-613921.npz": {
+        "recorded": 1697,
+        "rows_correct": 1697
+      },
+      "phase-77123.npz": {
+        "recorded": 1698,
+        "rows_correct": 1698
+      },
+      "power-221109.npz": {
+        "recorded": 1732,
+        "rows_correct": 1732
+      },
+      "power-613921.npz": {
+        "recorded": 1797,
+        "rows_correct": 1797
+      },
+      "power-77123.npz": {
+        "recorded": 1753,
+        "rows_correct": 1753
+      }
+    },
+    "fold_file_scene_counts": [
+      [
+        11,
+        454
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        8,
+        250
+      ],
+      [
+        12,
+        369
+      ],
+      [
+        11,
+        396
+      ],
+      [
+        10,
+        718
+      ]
+    ]
+  },
+  "2": {
+    "assignment_mismatches": {
+      "2022-05-25": {
+        "boost_bones": 0,
+        "forest_bones": 0,
+        "forest_where": 0,
+        "tree_local": 0,
+        "tree_source": 0
+      },
+      "2022-05-26": {
+        "boost_bones": 0,
+        "forest_bones": 0,
+        "forest_where": 0,
+        "tree_local": 0,
+        "tree_source": 0
+      }
+    },
+    "calibration": {},
+    "fold_file_scene_counts": [
+      [
+        14,
+        995
+      ],
+      [
+        10,
+        577
+      ],
+      [
+        11,
+        655
+      ],
+      [
+        10,
+        628
+      ],
+      [
+        21,
+        865
+      ],
+      [
+        17,
+        735
+      ]
+    ]
+  },
+  "5": {
+    "assignment_mismatches": {
+      "2023-07-11": {
+        "boost_bones": 0,
+        "forest_bones": 0,
+        "forest_where": 0,
+        "tree_local": 0,
+        "tree_source": 0
+      },
+      "2023-07-12": {
+        "boost_bones": 0,
+        "forest_bones": 0,
+        "forest_where": 0,
+        "tree_local": 0,
+        "tree_source": 0
+      }
+    },
+    "calibration": {},
+    "fold_file_scene_counts": [
+      [
+        13,
+        271
+      ],
+      [
+        14,
+        190
+      ],
+      [
+        18,
+        669
+      ],
+      [
+        12,
+        198
+      ],
+      [
+        13,
+        304
+      ],
+      [
+        15,
+        397
+      ]
+    ]
+  },
+  "sklearn": "1.10.0"
+}
