@@ -1,0 +1,17 @@
+{
+  "groups": {
+    "juvExpBP02": {
+      "inputs": "0d43ac1f9ad0115d057a0c63690ea7a211c93b7fc7a48d0dd1a1a30bde0b2af3",
+      "n": 1363,
+      "sha256": "6deb31ee79d24d2fe957527f6f0516d5d093924db84553240c1ccacc25f32348",
+      "unique_inputs": 1363
+    },
+    "juvExpBP05": {
+      "inputs": "a70ce1cfd0bd2698b78bfcd1fa24b083ce809a3dde32e23df8e313d57cfac277",
+      "n": 4248,
+      "sha256": "4502399a0be07e59226badfa1f86c36b312ea5e7373f74dbe17cdaa7178176c9",
+      "unique_inputs": 4248
+    }
+  },
+  "lock": "308bfbc196df60840003c2867b27d26147fe1ce1d1686bc4906e54816c54d519"
+}
