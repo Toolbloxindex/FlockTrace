@@ -1,0 +1,248 @@
+{
+  "1": {
+    "ordinary": {
+      "neural": {
+        "joint": {
+          "hit_changes": 0,
+          "maximum_mm": 0.000524211324258323,
+          "over_one_mm": 0
+        },
+        "phase": {
+          "hit_changes": 0,
+          "maximum_mm": 0.0004629233389839035,
+          "over_one_mm": 0
+        },
+        "power": {
+          "hit_changes": 0,
+          "maximum_mm": 0.0004686973989600182,
+          "over_one_mm": 0
+        }
+      },
+      "recomputed_50mm": {
+        "boosted": 4467,
+        "forest_mean": 5116,
+        "forest_median": 6807,
+        "forest_peak": 7541,
+        "joint": 8448,
+        "kernel32": 7388,
+        "kernel64": 7170,
+        "kernel8": 7417,
+        "median5": 7341,
+        "median_device": 381,
+        "nearest": 7368,
+        "phase": 5989,
+        "power": 6213,
+        "rolled": 659,
+        "seedA": 8335,
+        "seedB": 8449,
+        "standard16": 7272,
+        "switched": 689
+      },
+      "transmitters": 13352
+    },
+    "overlap": {
+      "neural": {
+        "joint": {
+          "hit_changes": 0,
+          "maximum_mm": 0.0004971445477291961,
+          "over_one_mm": 0
+        },
+        "phase": {
+          "hit_changes": 0,
+          "maximum_mm": 0.00042584724744127936,
+          "over_one_mm": 0
+        },
+        "power": {
+          "hit_changes": 0,
+          "maximum_mm": 0.00037573896052712645,
+          "over_one_mm": 0
+        }
+      },
+      "recomputed_50mm": {
+        "boosted": 449,
+        "forest_mean": 526,
+        "forest_median": 665,
+        "forest_peak": 751,
+        "joint": 849,
+        "kernel32": 719,
+        "kernel64": 721,
+        "kernel8": 721,
+        "median5": 720,
+        "median_device": 76,
+        "nearest": 714,
+        "phase": 593,
+        "power": 620,
+        "rolled": 109,
+        "seedA": 823,
+        "seedB": 839,
+        "standard16": 714,
+        "switched": 91
+      },
+      "transmitters": 1320
+    }
+  },
+  "2": {
+    "ordinary": {
+      "neural": {
+        "joint": {
+          "hit_changes": 0,
+          "maximum_mm": 0.0005016329892431653,
+          "over_one_mm": 0
+        },
+        "phase": {
+          "hit_changes": 0,
+          "maximum_mm": 0.0005792872041505352,
+          "over_one_mm": 0
+        },
+        "power": {
+          "hit_changes": 0,
+          "maximum_mm": 0.0005428676224400505,
+          "over_one_mm": 0
+        }
+      },
+      "recomputed_50mm": {
+        "boosted": 7081,
+        "forest_mean": 8498,
+        "forest_median": 11948,
+        "forest_peak": 13056,
+        "joint": 14217,
+        "kernel32": 12478,
+        "kernel64": 12051,
+        "kernel8": 12531,
+        "median5": 12484,
+        "median_device": 246,
+        "nearest": 12608,
+        "phase": 10192,
+        "power": 9863,
+        "rolled": 940,
+        "seedA": 14076,
+        "seedB": 14175,
+        "standard16": 12334,
+        "switched": 458
+      },
+      "transmitters": 21366
+    },
+    "overlap": {
+      "neural": {
+        "joint": {
+          "hit_changes": 0,
+          "maximum_mm": 0.0004685887909555035,
+          "over_one_mm": 0
+        },
+        "phase": {
+          "hit_changes": 0,
+          "maximum_mm": 0.0004327795660578411,
+          "over_one_mm": 0
+        },
+        "power": {
+          "hit_changes": 0,
+          "maximum_mm": 0.0004139195863767763,
+          "over_one_mm": 0
+        }
+      },
+      "recomputed_50mm": {
+        "boosted": 1065,
+        "forest_mean": 1266,
+        "forest_median": 1749,
+        "forest_peak": 1865,
+        "joint": 2027,
+        "kernel32": 1802,
+        "kernel64": 1723,
+        "kernel8": 1818,
+        "median5": 1802,
+        "median_device": 47,
+        "nearest": 1815,
+        "phase": 1451,
+        "power": 1449,
+        "rolled": 216,
+        "seedA": 1986,
+        "seedB": 2029,
+        "standard16": 1793,
+        "switched": 74
+      },
+      "transmitters": 3039
+    }
+  },
+  "5": {
+    "ordinary": {
+      "neural": {
+        "joint": {
+          "hit_changes": 0,
+          "maximum_mm": 0.0004774323442008813,
+          "over_one_mm": 0
+        },
+        "phase": {
+          "hit_changes": 1,
+          "maximum_mm": 0.0005057165375531416,
+          "over_one_mm": 0
+        },
+        "power": {
+          "hit_changes": 0,
+          "maximum_mm": 0.0004769433241272992,
+          "over_one_mm": 0
+        }
+      },
+      "recomputed_50mm": {
+        "boosted": 4281,
+        "forest_mean": 4733,
+        "forest_median": 7106,
+        "forest_peak": 8292,
+        "joint": 8977,
+        "kernel32": 8117,
+        "kernel64": 8007,
+        "kernel8": 8027,
+        "median5": 7947,
+        "median_device": 51,
+        "nearest": 7999,
+        "phase": 5946,
+        "power": 6287,
+        "rolled": 628,
+        "seedA": 8890,
+        "seedB": 8783,
+        "standard16": 7841,
+        "switched": 625
+      },
+      "transmitters": 15200
+    },
+    "overlap": {
+      "neural": {
+        "joint": {
+          "hit_changes": 0,
+          "maximum_mm": 0.0002937144037949618,
+          "over_one_mm": 0
+        },
+        "phase": {
+          "hit_changes": 0,
+          "maximum_mm": 0.00024183591731984937,
+          "over_one_mm": 0
+        },
+        "power": {
+          "hit_changes": 0,
+          "maximum_mm": 0.00023777184330679656,
+          "over_one_mm": 0
+        }
+      },
+      "recomputed_50mm": {
+        "boosted": 29,
+        "forest_mean": 38,
+        "forest_median": 49,
+        "forest_peak": 54,
+        "joint": 59,
+        "kernel32": 56,
+        "kernel64": 54,
+        "kernel8": 54,
+        "median5": 54,
+        "median_device": 1,
+        "nearest": 55,
+        "phase": 36,
+        "power": 44,
+        "rolled": 2,
+        "seedA": 63,
+        "seedB": 56,
+        "standard16": 50,
+        "switched": 1
+      },
+      "transmitters": 88
+    }
+  }
+}
