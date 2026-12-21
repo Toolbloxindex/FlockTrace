@@ -1,0 +1,577 @@
+{
+  "juvExpBP02": {
+    "all": {
+      "correct": {
+        "arrival": 1170,
+        "constant1": 403,
+        "constant2": 722,
+        "deranged": 480,
+        "direct": 1042,
+        "east": 1155,
+        "first": 1177,
+        "fitted": 1187,
+        "frequency": 238,
+        "latency": 1080,
+        "matched": 1142,
+        "model": 1204,
+        "phat": 529,
+        "pose": 524,
+        "replica": 1169,
+        "reversed": 426,
+        "soft": 802,
+        "spectral": 1185,
+        "srp_beak": 855,
+        "srp_body": 851,
+        "srp_cal2": 1154,
+        "srp_cal5": 1132,
+        "srp_nominal": 859,
+        "tile": 1152,
+        "tree": 1153,
+        "west": 1168
+      },
+      "n": 1363
+    },
+    "by_day": {
+      "2022-05-24": {
+        "correct": {
+          "arrival": 542,
+          "constant1": 210,
+          "constant2": 329,
+          "deranged": 226,
+          "direct": 464,
+          "east": 537,
+          "first": 547,
+          "fitted": 550,
+          "frequency": 79,
+          "latency": 492,
+          "matched": 526,
+          "model": 560,
+          "phat": 247,
+          "pose": 221,
+          "replica": 541,
+          "reversed": 198,
+          "soft": 378,
+          "spectral": 554,
+          "srp_beak": 438,
+          "srp_body": 414,
+          "srp_cal2": 543,
+          "srp_cal5": 535,
+          "srp_nominal": 439,
+          "tile": 545,
+          "tree": 529,
+          "west": 545
+        },
+        "n": 618
+      },
+      "2022-05-25": {
+        "correct": {
+          "arrival": 354,
+          "constant1": 94,
+          "constant2": 227,
+          "deranged": 161,
+          "direct": 332,
+          "east": 343,
+          "first": 356,
+          "fitted": 357,
+          "frequency": 79,
+          "latency": 325,
+          "matched": 337,
+          "model": 357,
+          "phat": 156,
+          "pose": 172,
+          "replica": 347,
+          "reversed": 141,
+          "soft": 250,
+          "spectral": 351,
+          "srp_beak": 227,
+          "srp_body": 231,
+          "srp_cal2": 338,
+          "srp_cal5": 333,
+          "srp_nominal": 229,
+          "tile": 332,
+          "tree": 341,
+          "west": 348
+        },
+        "n": 400
+      },
+      "2022-05-26": {
+        "correct": {
+          "arrival": 274,
+          "constant1": 99,
+          "constant2": 166,
+          "deranged": 93,
+          "direct": 246,
+          "east": 275,
+          "first": 274,
+          "fitted": 280,
+          "frequency": 80,
+          "latency": 263,
+          "matched": 279,
+          "model": 287,
+          "phat": 126,
+          "pose": 131,
+          "replica": 281,
+          "reversed": 87,
+          "soft": 174,
+          "spectral": 280,
+          "srp_beak": 190,
+          "srp_body": 206,
+          "srp_cal2": 273,
+          "srp_cal5": 264,
+          "srp_nominal": 191,
+          "tile": 275,
+          "tree": 283,
+          "west": 275
+        },
+        "n": 345
+      }
+    },
+    "by_id": {
+      "0": {
+        "correct": {
+          "arrival": 222,
+          "constant1": 0,
+          "constant2": 0,
+          "deranged": 103,
+          "direct": 207,
+          "east": 208,
+          "first": 224,
+          "fitted": 223,
+          "frequency": 238,
+          "latency": 203,
+          "matched": 216,
+          "model": 218,
+          "phat": 99,
+          "pose": 101,
+          "replica": 226,
+          "reversed": 99,
+          "soft": 143,
+          "spectral": 211,
+          "srp_beak": 220,
+          "srp_body": 222,
+          "srp_cal2": 222,
+          "srp_cal5": 220,
+          "srp_nominal": 220,
+          "tile": 206,
+          "tree": 218,
+          "west": 210
+        },
+        "n": 238
+      },
+      "1": {
+        "correct": {
+          "arrival": 325,
+          "constant1": 403,
+          "constant2": 0,
+          "deranged": 111,
+          "direct": 301,
+          "east": 315,
+          "first": 331,
+          "fitted": 331,
+          "frequency": 0,
+          "latency": 279,
+          "matched": 302,
+          "model": 334,
+          "phat": 131,
+          "pose": 150,
+          "replica": 320,
+          "reversed": 103,
+          "soft": 187,
+          "spectral": 333,
+          "srp_beak": 255,
+          "srp_body": 253,
+          "srp_cal2": 327,
+          "srp_cal5": 318,
+          "srp_nominal": 252,
+          "tile": 327,
+          "tree": 300,
+          "west": 333
+        },
+        "n": 403
+      },
+      "2": {
+        "correct": {
+          "arrival": 623,
+          "constant1": 0,
+          "constant2": 722,
+          "deranged": 266,
+          "direct": 534,
+          "east": 632,
+          "first": 622,
+          "fitted": 633,
+          "frequency": 0,
+          "latency": 598,
+          "matched": 624,
+          "model": 652,
+          "phat": 299,
+          "pose": 273,
+          "replica": 623,
+          "reversed": 224,
+          "soft": 472,
+          "spectral": 641,
+          "srp_beak": 380,
+          "srp_body": 376,
+          "srp_cal2": 605,
+          "srp_cal5": 594,
+          "srp_nominal": 387,
+          "tile": 619,
+          "tree": 635,
+          "west": 625
+        },
+        "n": 722
+      }
+    },
+    "call": {
+      "best": 0.8708730741012473,
+      "by_file": [
+        20,
+        46,
+        10
+      ],
+      "ci": [
+        -0.0021038606851883274,
+        0.02661934338952976
+      ],
+      "margin": 0.01247248716067495,
+      "model": 0.8833455612619222,
+      "rival": "fitted"
+    },
+    "dates_won": 2,
+    "decision": "STOP",
+    "equal": {
+      "best": 0.8432480952232294,
+      "by_file": [
+        20,
+        46,
+        10
+      ],
+      "ci": [
+        -0.0023801151210097486,
+        0.04182135164359812
+      ],
+      "margin": 0.022631594603102045,
+      "model": 0.8658796898263315,
+      "rival": "fitted"
+    },
+    "files": 76,
+    "macro": 0.8825991990246879,
+    "mapping": [
+      [
+        0,
+        "b14k7_m",
+        "red"
+      ],
+      [
+        1,
+        "JU3c",
+        "peach"
+      ],
+      [
+        2,
+        "JU3a",
+        "blue"
+      ]
+    ],
+    "tests": {
+      "complete": true,
+      "control": true,
+      "dates": true,
+      "file_robust": false,
+      "macro": true,
+      "margin": false,
+      "raw": true,
+      "uncertainty": false
+    }
+  },
+  "juvExpBP05": {
+    "all": {
+      "correct": {
+        "arrival": 2587,
+        "constant1": 0,
+        "constant2": 2343,
+        "constant3": 45,
+        "deranged": 1116,
+        "direct": 2236,
+        "east": 2483,
+        "first": 2577,
+        "fitted": 3157,
+        "frequency": 1860,
+        "latency": 3078,
+        "matched": 2959,
+        "model": 2852,
+        "phat": 1612,
+        "pose": 1448,
+        "replica": 2367,
+        "reversed": 1036,
+        "soft": 1972,
+        "spectral": 2760,
+        "srp_beak": 3005,
+        "srp_body": 2978,
+        "srp_cal2": 3090,
+        "srp_cal5": 3233,
+        "srp_nominal": 3011,
+        "tile": 2722,
+        "tree": 2953,
+        "west": 2703
+      },
+      "n": 4248
+    },
+    "by_day": {
+      "2023-07-10": {
+        "correct": {
+          "arrival": 887,
+          "constant1": 0,
+          "constant2": 886,
+          "constant3": 17,
+          "deranged": 420,
+          "direct": 783,
+          "east": 828,
+          "first": 859,
+          "fitted": 1082,
+          "frequency": 574,
+          "latency": 1051,
+          "matched": 1009,
+          "model": 970,
+          "phat": 549,
+          "pose": 468,
+          "replica": 802,
+          "reversed": 395,
+          "soft": 680,
+          "spectral": 933,
+          "srp_beak": 1023,
+          "srp_body": 1033,
+          "srp_cal2": 1074,
+          "srp_cal5": 1098,
+          "srp_nominal": 1024,
+          "tile": 924,
+          "tree": 1013,
+          "west": 921
+        },
+        "n": 1477
+      },
+      "2023-07-11": {
+        "correct": {
+          "arrival": 803,
+          "constant1": 0,
+          "constant2": 649,
+          "constant3": 19,
+          "deranged": 340,
+          "direct": 710,
+          "east": 756,
+          "first": 802,
+          "fitted": 976,
+          "frequency": 656,
+          "latency": 918,
+          "matched": 912,
+          "model": 871,
+          "phat": 502,
+          "pose": 420,
+          "replica": 733,
+          "reversed": 320,
+          "soft": 646,
+          "spectral": 834,
+          "srp_beak": 935,
+          "srp_body": 912,
+          "srp_cal2": 932,
+          "srp_cal5": 990,
+          "srp_nominal": 936,
+          "tile": 835,
+          "tree": 906,
+          "west": 826
+        },
+        "n": 1324
+      },
+      "2023-07-12": {
+        "correct": {
+          "arrival": 897,
+          "constant1": 0,
+          "constant2": 808,
+          "constant3": 9,
+          "deranged": 356,
+          "direct": 743,
+          "east": 899,
+          "first": 916,
+          "fitted": 1099,
+          "frequency": 630,
+          "latency": 1109,
+          "matched": 1038,
+          "model": 1011,
+          "phat": 561,
+          "pose": 560,
+          "replica": 832,
+          "reversed": 321,
+          "soft": 646,
+          "spectral": 993,
+          "srp_beak": 1047,
+          "srp_body": 1033,
+          "srp_cal2": 1084,
+          "srp_cal5": 1145,
+          "srp_nominal": 1051,
+          "tile": 963,
+          "tree": 1034,
+          "west": 956
+        },
+        "n": 1447
+      }
+    },
+    "by_id": {
+      "0": {
+        "correct": {
+          "arrival": 1256,
+          "constant1": 0,
+          "constant2": 0,
+          "constant3": 0,
+          "deranged": 473,
+          "direct": 1047,
+          "east": 1146,
+          "first": 1268,
+          "fitted": 1468,
+          "frequency": 1860,
+          "latency": 1444,
+          "matched": 1384,
+          "model": 1336,
+          "phat": 702,
+          "pose": 598,
+          "replica": 1181,
+          "reversed": 406,
+          "soft": 845,
+          "spectral": 1273,
+          "srp_beak": 1611,
+          "srp_body": 1585,
+          "srp_cal2": 1413,
+          "srp_cal5": 1506,
+          "srp_nominal": 1607,
+          "tile": 1297,
+          "tree": 1382,
+          "west": 1217
+        },
+        "n": 1860
+      },
+      "2": {
+        "correct": {
+          "arrival": 1303,
+          "constant1": 0,
+          "constant2": 2343,
+          "constant3": 0,
+          "deranged": 634,
+          "direct": 1162,
+          "east": 1316,
+          "first": 1280,
+          "fitted": 1654,
+          "frequency": 0,
+          "latency": 1602,
+          "matched": 1542,
+          "model": 1483,
+          "phat": 898,
+          "pose": 839,
+          "replica": 1165,
+          "reversed": 619,
+          "soft": 1110,
+          "spectral": 1459,
+          "srp_beak": 1387,
+          "srp_body": 1387,
+          "srp_cal2": 1637,
+          "srp_cal5": 1694,
+          "srp_nominal": 1397,
+          "tile": 1399,
+          "tree": 1543,
+          "west": 1456
+        },
+        "n": 2343
+      },
+      "3": {
+        "correct": {
+          "arrival": 28,
+          "constant1": 0,
+          "constant2": 0,
+          "constant3": 45,
+          "deranged": 9,
+          "direct": 27,
+          "east": 21,
+          "first": 29,
+          "fitted": 35,
+          "frequency": 0,
+          "latency": 32,
+          "matched": 33,
+          "model": 33,
+          "phat": 12,
+          "pose": 11,
+          "replica": 21,
+          "reversed": 11,
+          "soft": 17,
+          "spectral": 28,
+          "srp_beak": 7,
+          "srp_body": 6,
+          "srp_cal2": 40,
+          "srp_cal5": 33,
+          "srp_nominal": 7,
+          "tile": 26,
+          "tree": 28,
+          "west": 30
+        },
+        "n": 45
+      }
+    },
+    "call": {
+      "best": 0.7610640301318268,
+      "by_file": [
+        36,
+        55,
+        107
+      ],
+      "ci": [
+        -0.10883908148319077,
+        -0.07043772783257672
+      ],
+      "margin": -0.08968926553672318,
+      "model": 0.6713747645951036,
+      "rival": "srp_cal5"
+    },
+    "dates_won": 0,
+    "decision": "STOP",
+    "equal": {
+      "best": 0.7330239420798167,
+      "by_file": [
+        36,
+        55,
+        107
+      ],
+      "ci": [
+        -0.11754185577805998,
+        -0.0671175706942631
+      ],
+      "margin": -0.09060514337068859,
+      "model": 0.6424187987091281,
+      "rival": "srp_cal5"
+    },
+    "files": 198,
+    "macro": 0.6948540378799352,
+    "mapping": [
+      [
+        0,
+        "b16k1_m",
+        "purple"
+      ],
+      [
+        2,
+        "juv2",
+        "yellow"
+      ],
+      [
+        3,
+        "juv1",
+        "brown"
+      ]
+    ],
+    "tests": {
+      "complete": true,
+      "control": true,
+      "dates": false,
+      "file_robust": false,
+      "macro": true,
+      "margin": false,
+      "raw": true,
+      "uncertainty": false
+    }
+  }
+}

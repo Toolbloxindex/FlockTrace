@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T11:26:46+00:00",
+  "sha256": "847fe6188214692683a0dcaf8f3e211a0412ce6dbe2aa83f604939169ea787c3",
+  "snapshot": {
+    "run": "finch-repair",
+    "created_utc": "2026-12-21T11:26:46+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can the companion release restore the exact five-microphone samples on short clips without consulting the short waveform?",
+    "user_and_decision": "Give a reproducible restoration tool for 7,819 microphone names missing in the pinned public V33DA listing. Avoid treating missing audio as silence.",
+    "closest_work_and_urls": "Basha and colleagues, https://huggingface.co/datasets/songbirdini/v33da and /v33da_pp, https://arxiv.org/abs/2610.38109. Current pinned Github loader has a no-file and no-audio-blob fallback to zeros. No statement about what data the paper used.",
+    "novel_difference": "Exact cropping from millisecond-grid timestamps and two releases with different row order. Compare all sample bits per five-channel item and preserve explicit provenance.",
+    "data_version_access_and_rights": "Public CC BY 4.0, revisions d8c4d256864474d1d58810c25ac9c9c4b01d8db2 and bfbd233f0e83a1dbb7159f0b830f2e3bda16c3d7, checksummed. All source tables inspected for presence, timing and file sizes.",
+    "ground_truth_and_limitations": "Published WAV samples available in both public releases, verified against object hashes. Cannot directly check absent files. Rule developed from 349 distinct matches within the long overlap release.",
+    "independent_unit_and_split": "24 new clips, 24 sources, BP02 and BP05 12 each from hashes of names after excluding earlier 5,611 isolated clips, 349 checks and audio spans in sound-only train or evaluation. Separate 603-source confirmation allocation.",
+    "baselines_and_budget": "Recompute 10-ms sample boundaries using rounded relative milliseconds versus direct rounded sample counts and 1-sample offset. Never adjust guesses to targets.",
+    "primary_metric_and_minimum_effect": "Exact match on every sample, all five channels, all 24. Relative rounding at most 18. Shift exact zero.",
+    "stop_condition": "Any numerical miss stops. Missing inputs or structural incompatibility inconclusive.",
+    "negative_control": "Naive relative rounded sample counts and a one-sample roll. Require pinned LFS file confirmation.",
+    "cost_ceiling_and_time_limit": "92 MB for downloaded public paired objects, 30 minutes offline plus checks, zero CU.",
+    "command": "cd ../FlockTrace && python -B recovery/pairs.py fetch && python -B recovery/pairs.py check  # SHA256 2516549e9dadec8e0a8f44dc3335a8857b5c434a38cb778e2dc521722f47e920"
+  }
+}
