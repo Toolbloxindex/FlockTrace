@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T12:27:54+00:00",
+  "sha256": "28c576d357b1c46f937fd5cfd873f64862edda21847852f5b867ad455dbf29e4",
+  "snapshot": {
+    "run": "finch-sensors",
+    "created_utc": "2026-12-21T12:27:54+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Is the 9 August 2021 array collapse accompanied by a disagreement between a fixed body-channel check and the supplied caller index?",
+    "user_and_decision": "Identify the independent measurements needed to interpret a real day failure. Post hoc audio error found in finch-align, new on-body samples unopened before lock.",
+    "closest_work_and_urls": "Basha and others https://arxiv.org/abs/2610.38109, FlockTrace/review and FlockTrace/calibrate. Body samples may inform the reference.",
+    "novel_difference": "Freeze a channel-level temporal contrast and two directional conflict checks on a selected failure and balanced earlier controls, without relabeling.",
+    "data_version_access_and_rights": "songbirdini/v33da revision d8c4d256864474d1d58810c25ac9c9c4b01d8db2 CC BY 4.0. SHA-256 verified originals. Preloading byte-only allowed.",
+    "ground_truth_and_limitations": "Current supplied indices and previous array guesses known. Body channels are coupled to annotation and cannot establish physical identity.",
+    "independent_unit_and_split": "327 available of 519 on failure date, 12 source files. 384 caller-balanced earlier BP01 examples from eight dates. 72 BP02 and 51 BP05 additional diagnostic checks. 834 total.",
+    "baselines_and_budget": "450–1200 Hz bandpass with time contrast vs full-interval 450–1200 Hz power. Report per recording and fixed-marginal shuffle expectation.",
+    "primary_metric_and_minimum_effect": "Earlier >=75% and 6/8 days >=70%. Require under 10% ties/flat on flagged day. Conflict if body matches >=70% labels but <=30% array and one nonzero track wins >=60% array. Alternate alignment if <=30% labels and >=65% array.",
+    "stop_condition": "No thresholds reached or failed independence checks means unresolved. No relabeling or deployment conclusion at any outcome.",
+    "negative_control": "Inspect repeated channel values, silent waveforms, expected shuffled agreement under known marginals, synthetic channel reversal and other dates.",
+    "cost_ceiling_and_time_limit": "98 MB total requests for WAVs. 45 minutes. CPU and 0 CU.",
+    "command": "cd ../FlockTrace && python -B motion/download.py fetch && python -B motion/audit.py check  # SHA256 722fd28ea947826af2c663aa7bc986bf5ae4d501557f617cf3097b3a1209e83d"
+  }
+}

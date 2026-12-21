@@ -1,0 +1,15 @@
+{
+  "bench/crosswalk.npz": "6cdb21de020db15013da64f1ec0eaf78992c5eed3445d78cae2fbbfbfba8a236",
+  "bench/waveforms.npz": "ff4a5f8c373fdd8259517244bc32d20e5d3fe4502d45c9ba471a13c2e0c0c60e",
+  "calibrate/bp01.reference.npy": "2f6cf700176fd8d9d88802a9c19f9046222c5dcdc8ccccecc8a2634cc4f46f16",
+  "calibrate/bp02.reference.npy": "f9cdd1977c9609cfe59dd106d012e7f9b4d4d9740e5031fd1856e8d039c36fa2",
+  "calibrate/bp05.reference.npy": "41ffc56a034f465a293bab99826db4b94575445897ba8de42f5b7cc5b4929013",
+  "calibrate/forecasts/bp01.output.npz": "c3f18e90da7633ab424ab1e439f1c80197994e6be0c2fafc0f421492061cd7ff",
+  "calibrate/forecasts/bp02.output.npz": "4ef86985209954200d504975e813aaabedae11c12419530acc122825d0b32d88",
+  "calibrate/forecasts/bp05.output.npz": "06fad79d9914f291b1f749c7fb2c2b8b42c102ca23dcdd112388fef025c32b23",
+  "motion/PROTOCOL.md": "0e3fb6a38fc1c09bc937cdcbfb7fd9d8bc13b9186405255b7d0442f9519ab07f",
+  "motion/audit.py": "d67c4f0abeb7002acb4e3beaf9b9e8088de2291c64106747bfbd4ea8f37fd59b",
+  "motion/cases.json": "af2f92e72ef83a19c213937b0eb7ac5e6ec6fb47354b194bfc99c0ebb3f79980",
+  "motion/catalog.py": "462098c07c372cc350b31a4dbdaf5a935161167e521c2e28fc0a99765f5f3618",
+  "motion/download.py": "9eed1f8bc2c21fea354959b4193df0c27a7551a3bc4c97be70b97e756ca1e5f2"
+}
