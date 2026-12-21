@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T12:36:04+00:00",
+  "sha256": "cdf0546986bd06a8969fe94cc029c6334116b013e2873457370bee4c1de91aea",
+  "snapshot": {
+    "run": "finch-camera",
+    "created_utc": "2026-12-21T12:36:04+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Do the original V33DA 2D landmark fields already use local coordinates in each composite camera view?",
+    "user_and_decision": "Decide how to extract candidate crops from the published frames. Compare subtracting an origin with leaving coordinates local to the same view.",
+    "closest_work_and_urls": "Basha and colleagues, https://github.com/marisbasha/v33da/blob/119b59088cba9b4b873a081152d7bb8bacb21f65/v33da/data/dataset.py and scripts/prepare_v33da_splits.py. Three initial clips inspected, one per group.",
+    "novel_difference": "Caller-free physical translation estimate and temporal integrity test of exact crop support. No claim about original author runs.",
+    "data_version_access_and_rights": "Public songbirdini/v33da d8c4d256864474d1d58810c25ac9c9c4b01d8db2 CC BY 4.0, BP01 pilot. 108 MP4 files hash-preloaded, no decoding outside three separate development recordings.",
+    "ground_truth_and_limitations": "Paired frame-relative foreground comparison with a second full-frame origin estimate. A proxy for spatial correspondence. No assertion about downstream classification.",
+    "independent_unit_and_split": "12 clips per date, all distinct source files. BP01 4,8,9 August 2021. BP02 and BP05, three dates each still held for confirmation. Selected 4–17 frame clips with preference for on-body analysis set.",
+    "baselines_and_budget": "Independent implementation of published square and fallback rules with coordinate subtraction, versus applying points locally. 19,999 joint date-stratified permutations.",
+    "primary_metric_and_minimum_effect": "Each of two views needs at least .8 matched win fraction, gain >=.18, p<=.01, 3/3 positive days, median independent peak origin error <=32 pixels.",
+    "stop_condition": "Any numerical miss stops. Technical inconsistency inconclusive.",
+    "negative_control": "Wrong-date-matched frames at identical boxes, permutation of frame mapping within dates, whole-frame Fourier displacement estimate unrestricted, synthetic ties.",
+    "cost_ceiling_and_time_limit": "175MB selected public videos, 32MB listings, 45 minutes CPU no CU.",
+    "command": "cd ../FlockTrace && python -B vision/analyze.py score pilot  # SHA256 97ac8208b831e0b1e3481939ab538c3a7b086561220a3b54aa88a53b4e5ee720"
+  }
+}

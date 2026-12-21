@@ -1,0 +1,4332 @@
+{
+  "all_groups_pass": false,
+  "equal_group_accuracy": 0.80992024583336,
+  "equal_group_mean_lead": {
+    "clock": 0.02281668058195163,
+    "foreign": 0.03963362896117717,
+    "nominal": 0.06328839312909906,
+    "peak_clocks": 0.020512001725055334,
+    "peak_pairs": 0.01694259184152047,
+    "training_mode": 0.28223736849700576,
+    "uniform": 0.002385860812987491
+  },
+  "panels": {
+    "1": {
+      "exploratory": {
+        "balance": {
+          "date": {
+            "adaptive": 0.7160602664916428,
+            "best_clock": {
+              "lead": 0.0031178292949143316,
+              "method": "offset_smooth3",
+              "rate": 0.7129424371967285
+            },
+            "best_geometry_only": {
+              "lead": 0.4144363691074506,
+              "method": "geom_isolated",
+              "rate": 0.3016238973841922
+            },
+            "best_no_slot": {
+              "lead": 0.16612231620026885,
+              "method": "fixed_peak2",
+              "rate": 0.5499379502913739
+            },
+            "best_nominal": {
+              "lead": 0.16612231620026885,
+              "method": "fixed_peak2",
+              "rate": 0.5499379502913739
+            },
+            "contrast": 0.6557381271210088,
+            "foreign": 0.7111452151342034,
+            "foreign_clocks": 0.7110301709646037,
+            "foreign_geometry": 0.7098710816925908,
+            "from_bp02": 0.70828004801507,
+            "from_bp05": 0.6671922505604498,
+            "peak_clocks": 0.7126648443797905,
+            "peak_pairs": 0.7088442945597315,
+            "shuffled_fit": 0.7038827569100106,
+            "training_mode": 0.2756465629633785,
+            "uniform": 0.7159016557408856
+          },
+          "date_then_slot": {
+            "adaptive": 0.7104813153171277,
+            "best_clock": {
+              "lead": 0.002423722474483525,
+              "method": "offset_smooth3",
+              "rate": 0.7080575928426441
+            },
+            "best_geometry_only": {
+              "lead": 0.4110947355371138,
+              "method": "geom_isolated",
+              "rate": 0.2993865797800139
+            },
+            "best_no_slot": {
+              "lead": 0.16741915647089856,
+              "method": "fixed_peak2",
+              "rate": 0.5430621588462291
+            },
+            "best_nominal": {
+              "lead": 0.16741915647089856,
+              "method": "fixed_peak2",
+              "rate": 0.5430621588462291
+            },
+            "contrast": 0.655283341900217,
+            "foreign": 0.7062267304167742,
+            "foreign_clocks": 0.7051387276142789,
+            "foreign_geometry": 0.7052361045946571,
+            "from_bp02": 0.7028531026335523,
+            "from_bp05": 0.6599064125005453,
+            "peak_clocks": 0.7080115862734606,
+            "peak_pairs": 0.7041748153184807,
+            "shuffled_fit": 0.6987696794032865,
+            "training_mode": 0.2222222222222222,
+            "uniform": 0.7101434271881538
+          },
+          "file": {
+            "adaptive": 0.7617222882054627,
+            "best_clock": {
+              "lead": 0.0006476827626276105,
+              "method": "offset_smooth2",
+              "rate": 0.7610746054428351
+            },
+            "best_geometry_only": {
+              "lead": 0.4507995909168018,
+              "method": "geom_far",
+              "rate": 0.31092269728866095
+            },
+            "best_no_slot": {
+              "lead": 0.18307706055954198,
+              "method": "fixed_peak2",
+              "rate": 0.5786452276459207
+            },
+            "best_nominal": {
+              "lead": 0.18307706055954198,
+              "method": "fixed_peak2",
+              "rate": 0.5786452276459207
+            },
+            "contrast": 0.6942226504789221,
+            "foreign": 0.7615117989350773,
+            "foreign_clocks": 0.7611139121877789,
+            "foreign_geometry": 0.760944292281508,
+            "from_bp02": 0.7657095743219249,
+            "from_bp05": 0.7338847450677767,
+            "peak_clocks": 0.7623848839558168,
+            "peak_pairs": 0.7576209241635508,
+            "shuffled_fit": 0.7450871602835459,
+            "training_mode": 0.35633593671209735,
+            "uniform": 0.7597661143066198
+          },
+          "file_then_slot": {
+            "adaptive": 0.7591133831623575,
+            "best_clock": {
+              "lead": -0.0007186230558925422,
+              "method": "offset_peak3",
+              "rate": 0.7598320062182501
+            },
+            "best_geometry_only": {
+              "lead": 0.43829753157051016,
+              "method": "geom_far",
+              "rate": 0.3208158515918474
+            },
+            "best_no_slot": {
+              "lead": 0.1806607308252539,
+              "method": "fixed_peak2",
+              "rate": 0.5784526523371036
+            },
+            "best_nominal": {
+              "lead": 0.1806607308252539,
+              "method": "fixed_peak2",
+              "rate": 0.5784526523371036
+            },
+            "contrast": 0.6915814810763536,
+            "foreign": 0.7603668147726087,
+            "foreign_clocks": 0.7598654325430657,
+            "foreign_geometry": 0.7589135451094098,
+            "from_bp02": 0.7643956828720548,
+            "from_bp05": 0.7341846106385452,
+            "peak_clocks": 0.7597779428296042,
+            "peak_pairs": 0.7546511014518894,
+            "shuffled_fit": 0.7429293641640115,
+            "training_mode": 0.3375527426160335,
+            "uniform": 0.7576150643922673
+          },
+          "slot": {
+            "adaptive": 0.7546565491583672,
+            "best_clock": {
+              "lead": 0.0056512089927849285,
+              "method": "offset_smooth3",
+              "rate": 0.7490053401655823
+            },
+            "best_geometry_only": {
+              "lead": 0.44822511950166105,
+              "method": "geom_isolated",
+              "rate": 0.30643142965670617
+            },
+            "best_no_slot": {
+              "lead": 0.1854603863469968,
+              "method": "fixed_peak2",
+              "rate": 0.5691961628113704
+            },
+            "best_nominal": {
+              "lead": 0.1854603863469968,
+              "method": "fixed_peak2",
+              "rate": 0.5691961628113704
+            },
+            "contrast": 0.6953983792795112,
+            "foreign": 0.7476831618285582,
+            "foreign_clocks": 0.7467400285753389,
+            "foreign_geometry": 0.7463932736520725,
+            "from_bp02": 0.7463243600066306,
+            "from_bp05": 0.6987870960052865,
+            "peak_clocks": 0.7490061868069634,
+            "peak_pairs": 0.7458032510826442,
+            "shuffled_fit": 0.7418863049926137,
+            "training_mode": 0.25,
+            "uniform": 0.7542524028220365
+          }
+        },
+        "by_date": {
+          "2021-08-01": {
+            "call": {
+              "adaptive": 0.7871536523929471,
+              "best_clock": {
+                "lead": 0.0037783375314861534,
+                "method": "offset_smooth3",
+                "rate": 0.783375314861461
+              },
+              "best_geometry_only": {
+                "lead": 0.3614609571788413,
+                "method": "geom_far",
+                "rate": 0.4256926952141058
+              },
+              "best_no_slot": {
+                "lead": 0.10453400503778332,
+                "method": "fixed_peak2",
+                "rate": 0.6826196473551638
+              },
+              "best_nominal": {
+                "lead": 0.10453400503778332,
+                "method": "fixed_peak2",
+                "rate": 0.6826196473551638
+              },
+              "contrast": 0.7304785894206549,
+              "foreign": 0.7997481108312342,
+              "foreign_clocks": 0.7896725440806045,
+              "foreign_geometry": 0.7972292191435768,
+              "from_bp02": 0.7732997481108312,
+              "from_bp05": 0.7934508816120907,
+              "peak_clocks": 0.7821158690176322,
+              "peak_pairs": 0.7758186397984886,
+              "shuffled_fit": 0.7695214105793451,
+              "training_mode": 0.47984886649874053,
+              "uniform": 0.7871536523929471
+            },
+            "files": 49,
+            "median_margin": 0.07321059356775758,
+            "median_nearest_mm": 147.69897311461736,
+            "n": 794,
+            "omit": {
+              "adaptive": 0.7469719153467324,
+              "best_clock": {
+                "lead": 0.004924797018501237,
+                "method": "offset_smooth3",
+                "rate": 0.7420471183282311
+              },
+              "best_geometry_only": {
+                "lead": 0.42659390389990687,
+                "method": "geom_isolated",
+                "rate": 0.3203780114468255
+              },
+              "best_no_slot": {
+                "lead": 0.19086916012245447,
+                "method": "fixed_peak2",
+                "rate": 0.5561027552242779
+              },
+              "best_nominal": {
+                "lead": 0.19086916012245447,
+                "method": "fixed_peak2",
+                "rate": 0.5561027552242779
+              },
+              "contrast": 0.6836150672168242,
+              "foreign": 0.7380540396645814,
+              "foreign_clocks": 0.7391188606415546,
+              "foreign_geometry": 0.7369892186876081,
+              "from_bp02": 0.7395181685079196,
+              "from_bp05": 0.6869426327698656,
+              "peak_clocks": 0.7417809130839877,
+              "peak_pairs": 0.738985758019433,
+              "shuffled_fit": 0.7352588846000266,
+              "training_mode": 0.26727006522028485,
+              "uniform": 0.7468388127246107
+            },
+            "predicted": [
+              113,
+              93,
+              183,
+              405
+            ],
+            "slot": {
+              "adaptive": 0.7359236248619749,
+              "best_clock": {
+                "lead": 0.000784602983511351,
+                "method": "offset_peak3",
+                "rate": 0.7351390218784636
+              },
+              "best_geometry_only": {
+                "lead": 0.4155325141433768,
+                "method": "geom_far",
+                "rate": 0.32039111071859816
+              },
+              "best_no_slot": {
+                "lead": 0.0983810004121386,
+                "method": "fixed_peak2",
+                "rate": 0.6375426244498363
+              },
+              "best_nominal": {
+                "lead": 0.0983810004121386,
+                "method": "fixed_peak2",
+                "rate": 0.6375426244498363
+              },
+              "contrast": 0.6805180150518375,
+              "foreign": 0.7569168361960954,
+              "foreign_clocks": 0.7402087652266607,
+              "foreign_geometry": 0.7534067926426552,
+              "from_bp02": 0.730903029554157,
+              "from_bp05": 0.7430472146560192,
+              "peak_clocks": 0.7337415403136591,
+              "peak_pairs": 0.7268525899655105,
+              "shuffled_fit": 0.723073213472283,
+              "training_mode": 0.25,
+              "uniform": 0.7387435203089283
+            },
+            "slots": [
+              121,
+              112,
+              180,
+              381
+            ]
+          },
+          "2021-08-02": {
+            "call": {
+              "adaptive": 0.8030560271646859,
+              "best_clock": {
+                "lead": -0.003395585738539819,
+                "method": "offset_peak2",
+                "rate": 0.8064516129032258
+              },
+              "best_geometry_only": {
+                "lead": 0.44651952461799665,
+                "method": "geom_near",
+                "rate": 0.3565365025466893
+              },
+              "best_no_slot": {
+                "lead": 0.23599320882852293,
+                "method": "fixed_peak3",
+                "rate": 0.567062818336163
+              },
+              "best_nominal": {
+                "lead": 0.23599320882852293,
+                "method": "fixed_peak3",
+                "rate": 0.567062818336163
+              },
+              "contrast": 0.7249575551782682,
+              "foreign": 0.7860780984719864,
+              "foreign_clocks": 0.7886247877758913,
+              "foreign_geometry": 0.7877758913412564,
+              "from_bp02": 0.8073005093378608,
+              "from_bp05": 0.7249575551782682,
+              "peak_clocks": 0.801358234295416,
+              "peak_pairs": 0.799660441426146,
+              "shuffled_fit": 0.799660441426146,
+              "training_mode": 0.398981324278438,
+              "uniform": 0.8022071307300509
+            },
+            "files": 56,
+            "median_margin": 0.062226465087290225,
+            "median_nearest_mm": 92.2978478207349,
+            "n": 1178,
+            "omit": {
+              "adaptive": 0.7421798288680039,
+              "best_clock": {
+                "lead": 0.005610885117127262,
+                "method": "offset_smooth3",
+                "rate": 0.7365689437508767
+              },
+              "best_geometry_only": {
+                "lead": 0.42979379997194556,
+                "method": "geom_isolated",
+                "rate": 0.3123860288960584
+              },
+              "best_no_slot": {
+                "lead": 0.1736568943750877,
+                "method": "fixed_peak2",
+                "rate": 0.5685229344929162
+              },
+              "best_nominal": {
+                "lead": 0.1736568943750877,
+                "method": "fixed_peak2",
+                "rate": 0.5685229344929162
+              },
+              "contrast": 0.6820030859868145,
+              "foreign": 0.7369897601346612,
+              "foreign_clocks": 0.7365689437508767,
+              "foreign_geometry": 0.735306494599523,
+              "from_bp02": 0.732080235657175,
+              "from_bp05": 0.692523495581428,
+              "peak_clocks": 0.7364286716229486,
+              "peak_pairs": 0.7330621405526722,
+              "shuffled_fit": 0.7284331603310422,
+              "training_mode": 0.2691822134941787,
+              "uniform": 0.7421798288680039
+            },
+            "predicted": [
+              329,
+              189,
+              212,
+              448
+            ],
+            "slot": {
+              "adaptive": 0.803569494784522,
+              "best_clock": {
+                "lead": 0.0005973558889360575,
+                "method": "offset_smooth3",
+                "rate": 0.8029721388955859
+              },
+              "best_geometry_only": {
+                "lead": 0.45631870578430367,
+                "method": "geom_isolated",
+                "rate": 0.34725078900021833
+              },
+              "best_no_slot": {
+                "lead": 0.24536479043895643,
+                "method": "fixed_peak2",
+                "rate": 0.5582047043455656
+              },
+              "best_nominal": {
+                "lead": 0.24536479043895643,
+                "method": "fixed_peak2",
+                "rate": 0.5582047043455656
+              },
+              "contrast": 0.739408820830133,
+              "foreign": 0.7849006488141771,
+              "foreign_clocks": 0.7856251695756744,
+              "foreign_geometry": 0.7877092538094692,
+              "from_bp02": 0.7996357371007763,
+              "from_bp05": 0.7287782022013507,
+              "peak_clocks": 0.801165361337965,
+              "peak_pairs": 0.7990674000174427,
+              "shuffled_fit": 0.7916688392733419,
+              "training_mode": 0.25,
+              "uniform": 0.8012928046828468
+            },
+            "slots": [
+              369,
+              163,
+              176,
+              470
+            ]
+          },
+          "2021-08-03": {
+            "call": {
+              "adaptive": 0.8123877917414721,
+              "best_clock": {
+                "lead": 0.014362657091561926,
+                "method": "offset_smooth3",
+                "rate": 0.7980251346499102
+              },
+              "best_geometry_only": {
+                "lead": 0.4730700179533213,
+                "method": "geom_far",
+                "rate": 0.3393177737881508
+              },
+              "best_no_slot": {
+                "lead": 0.23967684021543978,
+                "method": "fixed_peak2",
+                "rate": 0.5727109515260324
+              },
+              "best_nominal": {
+                "lead": 0.23967684021543978,
+                "method": "fixed_peak2",
+                "rate": 0.5727109515260324
+              },
+              "contrast": 0.7423698384201077,
+              "foreign": 0.7926391382405745,
+              "foreign_clocks": 0.7854578096947935,
+              "foreign_geometry": 0.7863554757630161,
+              "from_bp02": 0.8016157989228008,
+              "from_bp05": 0.7109515260323159,
+              "peak_clocks": 0.796229802513465,
+              "peak_pairs": 0.7944344703770198,
+              "shuffled_fit": 0.7917414721723519,
+              "training_mode": 0.29533213644524237,
+              "uniform": 0.8078994614003591
+            },
+            "files": 50,
+            "median_margin": 0.05507045719442877,
+            "median_nearest_mm": 110.57377889312608,
+            "n": 1114,
+            "omit": {
+              "adaptive": 0.7412762407896566,
+              "best_clock": {
+                "lead": 0.0033365772278604044,
+                "method": "offset_smooth3",
+                "rate": 0.7379396635617962
+              },
+              "best_geometry_only": {
+                "lead": 0.43153065480328096,
+                "method": "geom_isolated",
+                "rate": 0.30974558598637564
+              },
+              "best_no_slot": {
+                "lead": 0.1737800639510635,
+                "method": "fixed_peak2",
+                "rate": 0.5674961768385931
+              },
+              "best_nominal": {
+                "lead": 0.1737800639510635,
+                "method": "fixed_peak2",
+                "rate": 0.5674961768385931
+              },
+              "contrast": 0.6796885861253997,
+              "foreign": 0.7364103989990268,
+              "foreign_clocks": 0.7375225914083137,
+              "foreign_geometry": 0.7359933268455443,
+              "from_bp02": 0.7336299179758098,
+              "from_bp05": 0.6949812317530932,
+              "peak_clocks": 0.7378006395106353,
+              "peak_pairs": 0.7344640622827749,
+              "shuffled_fit": 0.7302933407479494,
+              "training_mode": 0.2863895453913527,
+              "uniform": 0.7418323369943001
+            },
+            "predicted": [
+              234,
+              185,
+              326,
+              369
+            ],
+            "slot": {
+              "adaptive": 0.8185950367863568,
+              "best_clock": {
+                "lead": 0.014463394277801855,
+                "method": "offset_smooth3",
+                "rate": 0.804131642508555
+              },
+              "best_geometry_only": {
+                "lead": 0.5011525713347007,
+                "method": "geom_far",
+                "rate": 0.31744246545165616
+              },
+              "best_no_slot": {
+                "lead": 0.24832117077049765,
+                "method": "fixed_peak2",
+                "rate": 0.5702738660158592
+              },
+              "best_nominal": {
+                "lead": 0.24832117077049765,
+                "method": "fixed_peak2",
+                "rate": 0.5702738660158592
+              },
+              "contrast": 0.7502995892754074,
+              "foreign": 0.793592568495936,
+              "foreign_clocks": 0.7872051940435608,
+              "foreign_geometry": 0.7873979143119254,
+              "from_bp02": 0.8065328074079076,
+              "from_bp05": 0.7020859850611421,
+              "peak_clocks": 0.8031510372515429,
+              "peak_pairs": 0.8012949267466903,
+              "shuffled_fit": 0.7999607506032919,
+              "training_mode": 0.25,
+              "uniform": 0.8127630569056035
+            },
+            "slots": [
+              261,
+              167,
+              357,
+              329
+            ]
+          },
+          "2021-08-04": {
+            "call": {
+              "adaptive": 0.7913513513513514,
+              "best_clock": {
+                "lead": -0.00324324324324321,
+                "method": "offset_smooth3",
+                "rate": 0.7945945945945946
+              },
+              "best_geometry_only": {
+                "lead": 0.42162162162162165,
+                "method": "geom_far",
+                "rate": 0.36972972972972973
+              },
+              "best_no_slot": {
+                "lead": 0.21513513513513516,
+                "method": "central2",
+                "rate": 0.5762162162162162
+              },
+              "best_nominal": {
+                "lead": 0.21513513513513516,
+                "method": "central2",
+                "rate": 0.5762162162162162
+              },
+              "contrast": 0.7394594594594595,
+              "foreign": 0.7859459459459459,
+              "foreign_clocks": 0.7967567567567567,
+              "foreign_geometry": 0.7794594594594595,
+              "from_bp02": 0.7859459459459459,
+              "from_bp05": 0.7005405405405405,
+              "peak_clocks": 0.7935135135135135,
+              "peak_pairs": 0.8,
+              "shuffled_fit": 0.7816216216216216,
+              "training_mode": 0.36,
+              "uniform": 0.7956756756756757
+            },
+            "files": 43,
+            "median_margin": 0.06520428150127519,
+            "median_nearest_mm": 118.79266341083525,
+            "n": 925,
+            "omit": {
+              "adaptive": 0.7457328637225684,
+              "best_clock": {
+                "lead": 0.005824979680303488,
+                "method": "offset_smooth3",
+                "rate": 0.7399078840422649
+              },
+              "best_geometry_only": {
+                "lead": 0.43077756705499864,
+                "method": "geom_isolated",
+                "rate": 0.3149552966675698
+              },
+              "best_no_slot": {
+                "lead": 0.17732321863993494,
+                "method": "fixed_peak2",
+                "rate": 0.5684096450826335
+              },
+              "best_nominal": {
+                "lead": 0.17732321863993494,
+                "method": "fixed_peak2",
+                "rate": 0.5684096450826335
+              },
+              "contrast": 0.6816580872392306,
+              "foreign": 0.7386887022487131,
+              "foreign_clocks": 0.7373340558114332,
+              "foreign_geometry": 0.7381468436738011,
+              "from_bp02": 0.7373340558114332,
+              "from_bp05": 0.6966946626930371,
+              "peak_clocks": 0.739636954754809,
+              "peak_pairs": 0.7353020861555134,
+              "shuffled_fit": 0.7331346518558656,
+              "training_mode": 0.27851530750474124,
+              "uniform": 0.7450555405039285
+            },
+            "predicted": [
+              139,
+              150,
+              279,
+              357
+            ],
+            "slot": {
+              "adaptive": 0.7738457218829621,
+              "best_clock": {
+                "lead": -0.0037101035414792705,
+                "method": "offset_smooth2",
+                "rate": 0.7775558254244413
+              },
+              "best_geometry_only": {
+                "lead": 0.431986918468384,
+                "method": "geom_far",
+                "rate": 0.3418588034145781
+              },
+              "best_no_slot": {
+                "lead": 0.2142482768286592,
+                "method": "central2",
+                "rate": 0.5595974450543029
+              },
+              "best_nominal": {
+                "lead": 0.2142482768286592,
+                "method": "central2",
+                "rate": 0.5595974450543029
+              },
+              "contrast": 0.7260697241584091,
+              "foreign": 0.7683947880831188,
+              "foreign_clocks": 0.7774872138422112,
+              "foreign_geometry": 0.7638481782534199,
+              "from_bp02": 0.7726237126262849,
+              "from_bp05": 0.6841262580709264,
+              "peak_clocks": 0.7759853296950672,
+              "peak_pairs": 0.7845223006023544,
+              "shuffled_fit": 0.7717174325143973,
+              "training_mode": 0.25,
+              "uniform": 0.7768487248859651
+            },
+            "slots": [
+              162,
+              109,
+              321,
+              333
+            ]
+          },
+          "2021-08-05": {
+            "call": {
+              "adaptive": 0.7492507492507493,
+              "best_clock": {
+                "lead": 0.012987012987012991,
+                "method": "offset_peak3",
+                "rate": 0.7362637362637363
+              },
+              "best_geometry_only": {
+                "lead": 0.33866133866133874,
+                "method": "geom_isolated",
+                "rate": 0.41058941058941056
+              },
+              "best_no_slot": {
+                "lead": 0.11288711288711295,
+                "method": "body20",
+                "rate": 0.6363636363636364
+              },
+              "best_nominal": {
+                "lead": 0.11288711288711295,
+                "method": "body20",
+                "rate": 0.6363636363636364
+              },
+              "contrast": 0.6433566433566433,
+              "foreign": 0.7432567432567433,
+              "foreign_clocks": 0.7322677322677322,
+              "foreign_geometry": 0.7422577422577422,
+              "from_bp02": 0.7392607392607392,
+              "from_bp05": 0.7012987012987013,
+              "peak_clocks": 0.7222777222777222,
+              "peak_pairs": 0.7222777222777222,
+              "shuffled_fit": 0.7662337662337663,
+              "training_mode": 0.16683316683316685,
+              "uniform": 0.7522477522477522
+            },
+            "files": 54,
+            "median_margin": 0.05044704002289274,
+            "median_nearest_mm": 149.9432428295458,
+            "n": 1001,
+            "omit": {
+              "adaptive": 0.7510265535176567,
+              "best_clock": {
+                "lead": 0.002053107035313362,
+                "method": "offset_smooth3",
+                "rate": 0.7489734464823433
+              },
+              "best_geometry_only": {
+                "lead": 0.4531891595948535,
+                "method": "geom_isolated",
+                "rate": 0.2978373939228032
+              },
+              "best_no_slot": {
+                "lead": 0.17971530249110312,
+                "method": "fixed_peak2",
+                "rate": 0.5713112510265536
+              },
+              "best_nominal": {
+                "lead": 0.17971530249110312,
+                "method": "fixed_peak2",
+                "rate": 0.5713112510265536
+              },
+              "contrast": 0.6942239255406515,
+              "foreign": 0.744045989597591,
+              "foreign_clocks": 0.7455516014234875,
+              "foreign_geometry": 0.742814125376403,
+              "from_bp02": 0.7432247467834656,
+              "from_bp05": 0.6965507801806734,
+              "peak_clocks": 0.748836572679989,
+              "peak_pairs": 0.7452778538187791,
+              "shuffled_fit": 0.7347385710375034,
+              "training_mode": 0.3041335888310977,
+              "uniform": 0.7504790583082398
+            },
+            "predicted": [
+              227,
+              199,
+              343,
+              232
+            ],
+            "slot": {
+              "adaptive": 0.7622601330854162,
+              "best_clock": {
+                "lead": 0.02035798958172319,
+                "method": "offset_smooth3",
+                "rate": 0.741902143503693
+              },
+              "best_geometry_only": {
+                "lead": 0.4409629287661411,
+                "method": "geom_isolated",
+                "rate": 0.32129720431927505
+              },
+              "best_no_slot": {
+                "lead": 0.2068729745081217,
+                "method": "body20",
+                "rate": 0.5553871585772945
+              },
+              "best_nominal": {
+                "lead": 0.2068729745081217,
+                "method": "body20",
+                "rate": 0.5553871585772945
+              },
+              "contrast": 0.682185290090012,
+              "foreign": 0.7599382935110097,
+              "foreign_clocks": 0.7474322634741324,
+              "foreign_geometry": 0.7594596818982624,
+              "from_bp02": 0.7549145552840211,
+              "from_bp05": 0.7068024099732455,
+              "peak_clocks": 0.7388991134192835,
+              "peak_pairs": 0.7393139384119123,
+              "shuffled_fit": 0.7775131095768334,
+              "training_mode": 0.25,
+              "uniform": 0.7657896593986433
+            },
+            "slots": [
+              246,
+              166,
+              422,
+              167
+            ]
+          },
+          "2021-08-06": {
+            "call": {
+              "adaptive": 0.8175925925925925,
+              "best_clock": {
+                "lead": 0.004629629629629539,
+                "method": "offset_smooth3",
+                "rate": 0.812962962962963
+              },
+              "best_geometry_only": {
+                "lead": 0.46388888888888885,
+                "method": "geom_isolated",
+                "rate": 0.3537037037037037
+              },
+              "best_no_slot": {
+                "lead": 0.19999999999999996,
+                "method": "fixed_peak2",
+                "rate": 0.6175925925925926
+              },
+              "best_nominal": {
+                "lead": 0.19999999999999996,
+                "method": "fixed_peak2",
+                "rate": 0.6175925925925926
+              },
+              "contrast": 0.7759259259259259,
+              "foreign": 0.8037037037037037,
+              "foreign_clocks": 0.8092592592592592,
+              "foreign_geometry": 0.8064814814814815,
+              "from_bp02": 0.812962962962963,
+              "from_bp05": 0.7703703703703704,
+              "peak_clocks": 0.8138888888888889,
+              "peak_pairs": 0.8055555555555556,
+              "shuffled_fit": 0.787962962962963,
+              "training_mode": 0.21851851851851853,
+              "uniform": 0.8166666666666667
+            },
+            "files": 49,
+            "median_margin": 0.07020771003162038,
+            "median_nearest_mm": 136.79101415580482,
+            "n": 1080,
+            "omit": {
+              "adaptive": 0.7408329874083299,
+              "best_clock": {
+                "lead": 0.004842950048429495,
+                "method": "offset_smooth3",
+                "rate": 0.7359900373599004
+              },
+              "best_geometry_only": {
+                "lead": 0.4357271343572714,
+                "method": "geom_isolated",
+                "rate": 0.30510585305105853
+              },
+              "best_no_slot": {
+                "lead": 0.18001937180019378,
+                "method": "fixed_peak2",
+                "rate": 0.5608136156081361
+              },
+              "best_nominal": {
+                "lead": 0.18001937180019378,
+                "method": "fixed_peak2",
+                "rate": 0.5608136156081361
+              },
+              "contrast": 0.6749688667496887,
+              "foreign": 0.7350214473502145,
+              "foreign_clocks": 0.7341912273419122,
+              "foreign_geometry": 0.7332226373322264,
+              "from_bp02": 0.7322540473225405,
+              "from_bp05": 0.6861768368617683,
+              "peak_clocks": 0.7354365573543655,
+              "peak_pairs": 0.7330842673308426,
+              "shuffled_fit": 0.7311470873114708,
+              "training_mode": 0.29791061297910615,
+              "uniform": 0.7408329874083299
+            },
+            "predicted": [
+              283,
+              247,
+              286,
+              264
+            ],
+            "slot": {
+              "adaptive": 0.817268071637008,
+              "best_clock": {
+                "lead": 0.003944772534988483,
+                "method": "offset_smooth3",
+                "rate": 0.8133232991020195
+              },
+              "best_geometry_only": {
+                "lead": 0.47213407722234507,
+                "method": "geom_isolated",
+                "rate": 0.3451339944146629
+              },
+              "best_no_slot": {
+                "lead": 0.19581999913372594,
+                "method": "fixed_peak2",
+                "rate": 0.621448072503282
+              },
+              "best_nominal": {
+                "lead": 0.19581999913372594,
+                "method": "fixed_peak2",
+                "rate": 0.621448072503282
+              },
+              "contrast": 0.7751593796504118,
+              "foreign": 0.8033955155660955,
+              "foreign_clocks": 0.8099439309113301,
+              "foreign_geometry": 0.8061602017983853,
+              "from_bp02": 0.8120341818797043,
+              "from_bp05": 0.7718352711869895,
+              "peak_clocks": 0.8142960617479339,
+              "peak_pairs": 0.8058856831194943,
+              "shuffled_fit": 0.7883396738674678,
+              "training_mode": 0.25,
+              "uniform": 0.8162953089910936
+            },
+            "slots": [
+              303,
+              257,
+              284,
+              236
+            ]
+          },
+          "2021-08-07": {
+            "call": {
+              "adaptive": 0.8355932203389831,
+              "best_clock": {
+                "lead": -0.013559322033898313,
+                "method": "offset_peak3",
+                "rate": 0.8491525423728814
+              },
+              "best_geometry_only": {
+                "lead": 0.535593220338983,
+                "method": "geom_isolated",
+                "rate": 0.3
+              },
+              "best_no_slot": {
+                "lead": 0.17796610169491534,
+                "method": "fixed_peak2",
+                "rate": 0.6576271186440678
+              },
+              "best_nominal": {
+                "lead": 0.17796610169491534,
+                "method": "fixed_peak2",
+                "rate": 0.6576271186440678
+              },
+              "contrast": 0.7457627118644068,
+              "foreign": 0.8491525423728814,
+              "foreign_clocks": 0.8338983050847457,
+              "foreign_geometry": 0.8457627118644068,
+              "from_bp02": 0.8305084745762712,
+              "from_bp05": 0.7915254237288135,
+              "peak_clocks": 0.8389830508474576,
+              "peak_pairs": 0.8305084745762712,
+              "shuffled_fit": 0.811864406779661,
+              "training_mode": 0.2864406779661017,
+              "uniform": 0.8322033898305085
+            },
+            "files": 40,
+            "median_margin": 0.06611684654049904,
+            "median_nearest_mm": 124.10523074592604,
+            "n": 590,
+            "omit": {
+              "adaptive": 0.74433069845795,
+              "best_clock": {
+                "lead": 0.0053129454451211755,
+                "method": "offset_smooth3",
+                "rate": 0.7390177530128288
+              },
+              "best_geometry_only": {
+                "lead": 0.43203317351302317,
+                "method": "geom_isolated",
+                "rate": 0.3122975249449268
+              },
+              "best_no_slot": {
+                "lead": 0.18297265776856286,
+                "method": "fixed_peak2",
+                "rate": 0.5613580406893871
+              },
+              "best_nominal": {
+                "lead": 0.18297265776856286,
+                "method": "fixed_peak2",
+                "rate": 0.5613580406893871
+              },
+              "contrast": 0.6836853699624206,
+              "foreign": 0.7359077361669042,
+              "foreign_clocks": 0.737073992484126,
+              "foreign_geometry": 0.7348710638849294,
+              "from_bp02": 0.7360373202021511,
+              "from_bp05": 0.6899054036542698,
+              "peak_clocks": 0.7384994168718414,
+              "peak_pairs": 0.7357781521316574,
+              "shuffled_fit": 0.7329273033562265,
+              "training_mode": 0.28767655824802385,
+              "uniform": 0.7444602824931968
+            },
+            "predicted": [
+              138,
+              133,
+              131,
+              188
+            ],
+            "slot": {
+              "adaptive": 0.8321522094853373,
+              "best_clock": {
+                "lead": -0.01501688652848121,
+                "method": "offset_peak3",
+                "rate": 0.8471690960138185
+              },
+              "best_geometry_only": {
+                "lead": 0.5287095700857836,
+                "method": "geom_isolated",
+                "rate": 0.30344263939955374
+              },
+              "best_no_slot": {
+                "lead": 0.1754138699413652,
+                "method": "fixed_peak2",
+                "rate": 0.6567383395439721
+              },
+              "best_nominal": {
+                "lead": 0.1754138699413652,
+                "method": "fixed_peak2",
+                "rate": 0.6567383395439721
+              },
+              "contrast": 0.7446321710766921,
+              "foreign": 0.8472499761429397,
+              "foreign_clocks": 0.8311706058191026,
+              "foreign_geometry": 0.8433937489108477,
+              "from_bp02": 0.8267902456817178,
+              "from_bp05": 0.7891576023342696,
+              "peak_clocks": 0.8363671876101988,
+              "peak_pairs": 0.8276282975424265,
+              "shuffled_fit": 0.8084764994900905,
+              "training_mode": 0.25,
+              "uniform": 0.8285290210795402
+            },
+            "slots": [
+              138,
+              146,
+              137,
+              169
+            ]
+          },
+          "2021-08-08": {
+            "call": {
+              "adaptive": 0.7884267631103075,
+              "best_clock": {
+                "lead": -0.0009041591320071429,
+                "method": "offset_smooth2",
+                "rate": 0.7893309222423146
+              },
+              "best_geometry_only": {
+                "lead": 0.46473779385171793,
+                "method": "geom_isolated",
+                "rate": 0.32368896925858953
+              },
+              "best_no_slot": {
+                "lead": 0.16907775768535271,
+                "method": "fixed_peak2",
+                "rate": 0.6193490054249547
+              },
+              "best_nominal": {
+                "lead": 0.16907775768535271,
+                "method": "fixed_peak2",
+                "rate": 0.6193490054249547
+              },
+              "contrast": 0.7396021699819169,
+              "foreign": 0.7839059674502713,
+              "foreign_clocks": 0.7920433996383364,
+              "foreign_geometry": 0.7857142857142857,
+              "from_bp02": 0.7658227848101266,
+              "from_bp05": 0.7576853526220615,
+              "peak_clocks": 0.786618444846293,
+              "peak_pairs": 0.7839059674502713,
+              "shuffled_fit": 0.7685352622061483,
+              "training_mode": 0.27486437613019893,
+              "uniform": 0.7893309222423146
+            },
+            "files": 42,
+            "median_margin": 0.07005458209781404,
+            "median_nearest_mm": 127.6835014719199,
+            "n": 1106,
+            "omit": {
+              "adaptive": 0.7450354117483683,
+              "best_clock": {
+                "lead": 0.004860436050548533,
+                "method": "offset_smooth3",
+                "rate": 0.7401749756978198
+              },
+              "best_geometry_only": {
+                "lead": 0.43549507012914873,
+                "method": "geom_isolated",
+                "rate": 0.30954034161921956
+              },
+              "best_no_slot": {
+                "lead": 0.18469656992084438,
+                "method": "fixed_peak2",
+                "rate": 0.5603388418275239
+              },
+              "best_nominal": {
+                "lead": 0.18469656992084438,
+                "method": "fixed_peak2",
+                "rate": 0.5603388418275239
+              },
+              "contrast": 0.6801833078739064,
+              "foreign": 0.7378141924732676,
+              "foreign_clocks": 0.7365643660602694,
+              "foreign_geometry": 0.7361477572559367,
+              "from_bp02": 0.73920288848771,
+              "from_bp05": 0.6878211359533398,
+              "peak_clocks": 0.7393417580891543,
+              "peak_pairs": 0.7361477572559367,
+              "shuffled_fit": 0.7339258436328288,
+              "training_mode": 0.28954311901124846,
+              "uniform": 0.7447576725454798
+            },
+            "predicted": [
+              248,
+              266,
+              270,
+              322
+            ],
+            "slot": {
+              "adaptive": 0.790987294848876,
+              "best_clock": {
+                "lead": -0.0012025052775482825,
+                "method": "offset_smooth2",
+                "rate": 0.7921898001264243
+              },
+              "best_geometry_only": {
+                "lead": 0.45949066828183416,
+                "method": "geom_isolated",
+                "rate": 0.3314966265670418
+              },
+              "best_no_slot": {
+                "lead": 0.16975735643216272,
+                "method": "fixed_peak2",
+                "rate": 0.6212299384167133
+              },
+              "best_nominal": {
+                "lead": 0.16975735643216272,
+                "method": "fixed_peak2",
+                "rate": 0.6212299384167133
+              },
+              "contrast": 0.7395468364873541,
+              "foreign": 0.7857752610071066,
+              "foreign_clocks": 0.7958844615125231,
+              "foreign_geometry": 0.7879457015188569,
+              "from_bp02": 0.7644401859593086,
+              "from_bp05": 0.7593748653600783,
+              "peak_clocks": 0.7895005718677695,
+              "peak_pairs": 0.7855708218843871,
+              "shuffled_fit": 0.7703741276237801,
+              "training_mode": 0.25,
+              "uniform": 0.7912984979590671
+            },
+            "slots": [
+              274,
+              299,
+              229,
+              304
+            ]
+          },
+          "2021-08-09": {
+            "call": {
+              "adaptive": 0.05973025048169557,
+              "best_clock": {
+                "lead": -0.07129094412331406,
+                "method": "offset_center",
+                "rate": 0.13102119460500963
+              },
+              "best_geometry_only": {
+                "lead": -0.6127167630057804,
+                "method": "geom_crowded",
+                "rate": 0.6724470134874759
+              },
+              "best_no_slot": {
+                "lead": -0.24084778420038538,
+                "method": "body20",
+                "rate": 0.30057803468208094
+              },
+              "best_nominal": {
+                "lead": -0.9402697495183044,
+                "method": "slot_0",
+                "rate": 1.0
+              },
+              "contrast": 0.05973025048169557,
+              "foreign": 0.055876685934489405,
+              "foreign_clocks": 0.07129094412331406,
+              "foreign_geometry": 0.057803468208092484,
+              "from_bp02": 0.057803468208092484,
+              "from_bp05": 0.05394990366088632,
+              "peak_clocks": 0.0789980732177264,
+              "peak_pairs": 0.0674373795761079,
+              "shuffled_fit": 0.057803468208092484,
+              "training_mode": 0.0,
+              "uniform": 0.05973025048169557
+            },
+            "files": 12,
+            "median_margin": 0.07114727318601727,
+            "median_nearest_mm": 180.5886903942488,
+            "n": 519,
+            "omit": {
+              "adaptive": 0.7968669748330766,
+              "best_clock": {
+                "lead": 0.006420133538777684,
+                "method": "offset_smooth3",
+                "rate": 0.7904468412942989
+              },
+              "best_geometry_only": {
+                "lead": 0.4772727272727273,
+                "method": "geom_isolated",
+                "rate": 0.31959424756034926
+              },
+              "best_no_slot": {
+                "lead": 0.19889573703133023,
+                "method": "fixed_peak2",
+                "rate": 0.5979712378017463
+              },
+              "best_nominal": {
+                "lead": 0.19889573703133023,
+                "method": "fixed_peak2",
+                "rate": 0.5979712378017463
+              },
+              "contrast": 0.7299691833590138,
+              "foreign": 0.7898048279404212,
+              "foreign_clocks": 0.7887776065742167,
+              "foreign_geometry": 0.7883923985618901,
+              "from_bp02": 0.7883923985618901,
+              "from_bp05": 0.7399845916795069,
+              "peak_clocks": 0.7900616332819723,
+              "peak_pairs": 0.7874935798664612,
+              "shuffled_fit": 0.7838983050847458,
+              "training_mode": 0.30675398048279406,
+              "uniform": 0.7967385721623009
+            },
+            "predicted": [
+              31,
+              18,
+              93,
+              377
+            ],
+            "slot": {
+              "adaptive": 0.05973025048169557,
+              "best_clock": {
+                "lead": -0.07129094412331406,
+                "method": "offset_center",
+                "rate": 0.13102119460500963
+              },
+              "best_geometry_only": {
+                "lead": -0.6127167630057804,
+                "method": "geom_crowded",
+                "rate": 0.6724470134874759
+              },
+              "best_no_slot": {
+                "lead": -0.24084778420038538,
+                "method": "body20",
+                "rate": 0.30057803468208094
+              },
+              "best_nominal": {
+                "lead": -0.9402697495183044,
+                "method": "slot_0",
+                "rate": 1.0
+              },
+              "contrast": 0.05973025048169557,
+              "foreign": 0.055876685934489405,
+              "foreign_clocks": 0.07129094412331406,
+              "foreign_geometry": 0.057803468208092484,
+              "from_bp02": 0.057803468208092484,
+              "from_bp05": 0.05394990366088632,
+              "peak_clocks": 0.0789980732177264,
+              "peak_pairs": 0.0674373795761079,
+              "shuffled_fit": 0.057803468208092484,
+              "training_mode": 0.0,
+              "uniform": 0.05973025048169557
+            },
+            "slots": [
+              519,
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "by_slot": {
+          "0": {
+            "days": 9,
+            "files": 193,
+            "n": 2393,
+            "recall": {
+              "adaptive": 0.62055996656916,
+              "best_clock": {
+                "lead": -0.008357709987463435,
+                "method": "offset_smooth3",
+                "rate": 0.6289176765566235
+              },
+              "best_geometry_only": {
+                "lead": 0.1667363142498955,
+                "method": "geom_crowded",
+                "rate": 0.4538236523192645
+              },
+              "best_no_slot": {
+                "lead": -0.08566652737150027,
+                "method": "body20",
+                "rate": 0.7062264939406603
+              },
+              "best_nominal": {
+                "lead": -0.37944003343084,
+                "method": "slot_0",
+                "rate": 1.0
+              },
+              "contrast": 0.5745925616381111,
+              "foreign": 0.6184705390722942,
+              "foreign_clocks": 0.6222315085666528,
+              "foreign_geometry": 0.6172168825741747,
+              "from_bp02": 0.6197241955704137,
+              "from_bp05": 0.5720852486418722,
+              "peak_clocks": 0.627664020058504,
+              "peak_pairs": 0.6255745925616382,
+              "shuffled_fit": 0.6201420810697869,
+              "training_mode": 0.0,
+              "uniform": 0.6218136230672796
+            }
+          },
+          "1": {
+            "days": 8,
+            "files": 156,
+            "n": 1419,
+            "recall": {
+              "adaptive": 0.780831571529246,
+              "best_clock": {
+                "lead": -0.002114164904862492,
+                "method": "offset_smooth1",
+                "rate": 0.7829457364341085
+              },
+              "best_geometry_only": {
+                "lead": 0.44820295983086683,
+                "method": "geom_high",
+                "rate": 0.33262861169837915
+              },
+              "best_no_slot": {
+                "lead": 0.20859760394644122,
+                "method": "fixed_peak2",
+                "rate": 0.5722339675828048
+              },
+              "best_nominal": {
+                "lead": -0.21916842847075402,
+                "method": "slot_1",
+                "rate": 1.0
+              },
+              "contrast": 0.7625088090204369,
+              "foreign": 0.7744890768146582,
+              "foreign_clocks": 0.766737138830162,
+              "foreign_geometry": 0.7716701902748414,
+              "from_bp02": 0.7730796335447498,
+              "from_bp05": 0.7040169133192389,
+              "peak_clocks": 0.7758985200845666,
+              "peak_pairs": 0.7730796335447498,
+              "shuffled_fit": 0.7639182522903453,
+              "training_mode": 0.0,
+              "uniform": 0.7787174066243834
+            }
+          },
+          "2": {
+            "days": 8,
+            "files": 219,
+            "n": 2106,
+            "recall": {
+              "adaptive": 0.7758784425451092,
+              "best_clock": {
+                "lead": -0.03656220322886994,
+                "method": "offset_peak5",
+                "rate": 0.8124406457739791
+              },
+              "best_geometry_only": {
+                "lead": 0.24643874643874641,
+                "method": "geom_isolated",
+                "rate": 0.5294396961063628
+              },
+              "best_no_slot": {
+                "lead": 0.06932573599240266,
+                "method": "central20",
+                "rate": 0.7065527065527065
+              },
+              "best_nominal": {
+                "lead": -0.22412155745489082,
+                "method": "slot_2",
+                "rate": 1.0
+              },
+              "contrast": 0.6780626780626781,
+              "foreign": 0.7635327635327636,
+              "foreign_clocks": 0.758309591642925,
+              "foreign_geometry": 0.7649572649572649,
+              "from_bp02": 0.7578347578347578,
+              "from_bp05": 0.7279202279202279,
+              "peak_clocks": 0.7540360873694207,
+              "peak_pairs": 0.7473884140550807,
+              "shuffled_fit": 0.7630579297245964,
+              "training_mode": 0.0,
+              "uniform": 0.7730294396961064
+            }
+          },
+          "3": {
+            "days": 8,
+            "files": 247,
+            "n": 2389,
+            "recall": {
+              "adaptive": 0.8413562159899539,
+              "best_clock": {
+                "lead": 0.0004185851820844855,
+                "method": "offset_smooth3",
+                "rate": 0.8409376308078694
+              },
+              "best_geometry_only": {
+                "lead": 0.46839681875261613,
+                "method": "geom_far",
+                "rate": 0.3729593972373378
+              },
+              "best_no_slot": {
+                "lead": 0.16952699874424437,
+                "method": "fixed_peak2",
+                "rate": 0.6718292172457095
+              },
+              "best_nominal": {
+                "lead": -0.15864378401004608,
+                "method": "slot_3",
+                "rate": 1.0
+              },
+              "contrast": 0.7664294683968188,
+              "foreign": 0.8342402678945166,
+              "foreign_clocks": 0.8396818752616158,
+              "foreign_geometry": 0.8317287568020092,
+              "from_bp02": 0.834658853076601,
+              "from_bp05": 0.7911259941398074,
+              "peak_clocks": 0.8384261197153621,
+              "peak_pairs": 0.8371703641691084,
+              "shuffled_fit": 0.8204269568857262,
+              "training_mode": 1.0,
+              "uniform": 0.8434491419003767
+            }
+          }
+        },
+        "date_resampling": {
+          "call": {
+            "accuracy": [
+              0.6319862138079669,
+              0.8077519506113667
+            ],
+            "clock": [
+              -0.0023615043759891013,
+              0.011148648648648729
+            ],
+            "nominal": [
+              0.12099664214329173,
+              0.21644831002972587
+            ]
+          },
+          "equal": {
+            "accuracy": [
+              0.5471200601296828,
+              0.8097414955938823
+            ],
+            "clock": [
+              -0.0051016975180428765,
+              0.010324193776413474
+            ],
+            "nominal": [
+              0.05079981463811329,
+              0.21377834726222508
+            ]
+          }
+        },
+        "fixed_contrasts": {
+          "foreign": {
+            "different_winners": 389,
+            "model_only": 176,
+            "other_only": 119
+          },
+          "from_bp02": {
+            "different_winners": 548,
+            "model_only": 247,
+            "other_only": 180
+          },
+          "from_bp05": {
+            "different_winners": 1030,
+            "model_only": 649,
+            "other_only": 203
+          },
+          "peak_pairs": {
+            "different_winners": 628,
+            "model_only": 280,
+            "other_only": 211
+          },
+          "shuffled_fit": {
+            "different_winners": 632,
+            "model_only": 305,
+            "other_only": 203
+          },
+          "training_mode": {
+            "different_winners": 5345,
+            "model_only": 4227,
+            "other_only": 379
+          },
+          "uniform": {
+            "different_winners": 73,
+            "model_only": 29,
+            "other_only": 28
+          }
+        },
+        "largest_recording": 301,
+        "leave_one_file": {
+          "accuracy": [
+            0.7452307692307693,
+            0.7672583826429981
+          ],
+          "clock": [
+            0.002747939045715686,
+            0.006057609098776062
+          ],
+          "nominal": [
+            0.18005338510070368,
+            0.18836291913214998
+          ],
+          "slot_macro": [
+            0.751342225324636,
+            0.7669414892722193
+          ]
+        },
+        "recording_weight_concentration": 92.90730306445164
+      },
+      "first_day": {
+        "foreign_offsets": [
+          0.0,
+          0.273914749983256,
+          8.116326046632595,
+          0.037105146830087365,
+          10.12021271503372
+        ],
+        "initial_ols": [
+          0.0,
+          0.8000000000000003,
+          9.0,
+          0.8000000000000003,
+          11.4
+        ],
+        "peaks": [
+          -1,
+          -9,
+          -1,
+          -11,
+          -9,
+          1,
+          -11,
+          8,
+          -3,
+          -10
+        ],
+        "train_counts": [
+          146,
+          83,
+          116,
+          167
+        ]
+      },
+      "verification": {
+        "accuracy_ci": {
+          "call": [
+            0.7014238884893907,
+            0.7928641630813583
+          ],
+          "recording": [
+            0.7292418497789588,
+            0.7930469238544916
+          ]
+        },
+        "candidates": 33228,
+        "checks": {
+          "accuracy": true,
+          "call_interval": true,
+          "complete": true,
+          "day_wins": true,
+          "gain": true,
+          "macro": true,
+          "recording_interval": true,
+          "reverse_loss": true,
+          "swap_loss": true
+        },
+        "clock_advantage": false,
+        "cm": [
+          [
+            1485,
+            244,
+            159,
+            505
+          ],
+          [
+            130,
+            1108,
+            72,
+            109
+          ],
+          [
+            53,
+            81,
+            1634,
+            338
+          ],
+          [
+            74,
+            47,
+            258,
+            2010
+          ]
+        ],
+        "correct": {
+          "adaptive": 6237,
+          "body20": 4445,
+          "central0": 3164,
+          "central10": 4247,
+          "central2": 4637,
+          "central20": 4411,
+          "central5": 3962,
+          "contrast": 5716,
+          "deranged": 2476,
+          "fixed_center": 3274,
+          "fixed_peak1": 4319,
+          "fixed_peak2": 4720,
+          "fixed_peak3": 4574,
+          "fixed_peak5": 3939,
+          "fixed_smooth1": 3706,
+          "fixed_smooth2": 3891,
+          "fixed_smooth3": 3590,
+          "foreign": 6180,
+          "foreign_clocks": 6180,
+          "foreign_geometry": 6170,
+          "from_bp02": 6170,
+          "from_bp05": 5791,
+          "geom_center": 1617,
+          "geom_crowded": 1903,
+          "geom_far": 2213,
+          "geom_high": 1921,
+          "geom_isolated": 2587,
+          "geom_near": 1997,
+          "loudest": 3001,
+          "median20": 4408,
+          "mixed20": 4412,
+          "nearest": 2006,
+          "offset_center": 5556,
+          "offset_peak1": 6075,
+          "offset_peak2": 6174,
+          "offset_peak3": 6125,
+          "offset_peak5": 5924,
+          "offset_smooth1": 5983,
+          "offset_smooth2": 6162,
+          "offset_smooth3": 6197,
+          "peak_clocks": 6194,
+          "peak_pairs": 6168,
+          "reverse": 1663,
+          "shuffled_fit": 6135,
+          "slot_0": 2393,
+          "slot_1": 1419,
+          "slot_2": 2106,
+          "slot_3": 2389,
+          "training_mode": 2389,
+          "uniform": 6236
+        },
+        "day_wins": 8,
+        "decision": "PASS",
+        "decisions_compared": 307359,
+        "files": 395,
+        "macro": 0.7546565491583672,
+        "max_abs_error": 2.0738583350610185e-09,
+        "min_winning_margin": 1.4452636318482148e-06,
+        "n": 8307,
+        "paired": {
+          "all_controls": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.7506921873119056,
+              "ci": [
+                -0.0038826266354573258,
+                0.001983640281549964
+              ],
+              "margin": 0.00012038040207063005,
+              "rival": "uniform"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.7615117989350773,
+              "ci": [
+                -0.02234826254117991,
+                0.0035650052508708627
+              ],
+              "margin": 0.00021048927038547216,
+              "rival": "foreign"
+            }
+          },
+          "clock": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.7459973516311544,
+              "ci": [
+                -0.0038759887635649998,
+                0.011835748672550864
+              ],
+              "margin": 0.0048152160828217605,
+              "rival": "offset_smooth3"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.7610746054428351,
+              "ci": [
+                -0.02234068538985108,
+                0.011842289538057231
+              ],
+              "margin": 0.0006476827626276105,
+              "rival": "offset_smooth2"
+            }
+          },
+          "foreign": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.7439508847959552,
+              "ci": [
+                0.0010772318524105652,
+                0.012642145898354043
+              ],
+              "margin": 0.006861682918021028,
+              "rival": "foreign"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.7615117989350773,
+              "ci": [
+                -0.011784446345725275,
+                0.011975079580608896
+              ],
+              "margin": 0.00021048927038547216,
+              "rival": "foreign"
+            }
+          },
+          "from_others": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.7427470807752498,
+              "ci": [
+                0.00010164720600500347,
+                0.01644415107716465
+              ],
+              "margin": 0.00806548693872644,
+              "rival": "from_bp02"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.7657095743219249,
+              "ci": [
+                -0.02037179826630412,
+                0.011341766605786603
+              ],
+              "margin": -0.003987286116462152,
+              "rival": "from_bp02"
+            }
+          },
+          "geometry_only": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.3114241001564945,
+              "ci": [
+                0.38123182122589966,
+                0.4864023359445351
+              ],
+              "margin": 0.4393884675574817,
+              "rival": "geom_isolated"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.31092269728866095,
+              "ci": [
+                0.39901454693046645,
+                0.48301664129756244
+              ],
+              "margin": 0.4507995909168018,
+              "rival": "geom_far"
+            }
+          },
+          "learned": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.6880943782352233,
+              "ci": [
+                0.04688063056651541,
+                0.08107847802217986
+              ],
+              "margin": 0.06271818947875285,
+              "rival": "contrast"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.6942226504789221,
+              "ci": [
+                0.04394823054660862,
+                0.09186201322066169
+              ],
+              "margin": 0.06749963772654066,
+              "rival": "contrast"
+            }
+          },
+          "no_slot": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.5681954977729625,
+              "ci": [
+                0.1539875980804278,
+                0.20769161428009392
+              ],
+              "margin": 0.18261706994101368,
+              "rival": "fixed_peak2"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.5786452276459207,
+              "ci": [
+                0.14607356922505568,
+                0.21574730847316678
+              ],
+              "margin": 0.18307706055954198,
+              "rival": "fixed_peak2"
+            }
+          },
+          "nominal": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.5681954977729625,
+              "ci": [
+                0.1539875980804278,
+                0.20769161428009392
+              ],
+              "margin": 0.18261706994101368,
+              "rival": "fixed_peak2"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.5786452276459207,
+              "ci": [
+                0.14607356922505568,
+                0.21574730847316678
+              ],
+              "margin": 0.18307706055954198,
+              "rival": "fixed_peak2"
+            }
+          },
+          "outside_offsets": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.7439508847959552,
+              "ci": [
+                -0.0020527281032421073,
+                0.016316420021891497
+              ],
+              "margin": 0.006861682918021028,
+              "rival": "foreign_clocks"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.7611139121877789,
+              "ci": [
+                -0.01409410557211627,
+                0.015048312561720381
+              ],
+              "margin": 0.0006083760176838204,
+              "rival": "foreign_clocks"
+            }
+          },
+          "outside_parameters": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.7427470807752498,
+              "ci": [
+                0.0018653609946440413,
+                0.01441899830281593
+              ],
+              "margin": 0.00806548693872644,
+              "rival": "foreign_geometry"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.760944292281508,
+              "ci": [
+                -0.009571535542539653,
+                0.010260574149630492
+              ],
+              "margin": 0.0007779959239547773,
+              "rival": "foreign_geometry"
+            }
+          },
+          "peak_clocks": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.7456362104249428,
+              "ci": [
+                -0.00311910816635399,
+                0.013904238614595459
+              ],
+              "margin": 0.005176357289033429,
+              "rival": "peak_clocks"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.7623848839558168,
+              "ci": [
+                -0.01742303846198039,
+                0.015321037975693877
+              ],
+              "margin": -0.0006625957503541002,
+              "rival": "peak_clocks"
+            }
+          },
+          "peak_pairs": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.7425063199711087,
+              "ci": [
+                -0.0006945853349684616,
+                0.01779361741761541
+              ],
+              "margin": 0.008306247742867479,
+              "rival": "peak_pairs"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.7576209241635508,
+              "ci": [
+                -0.012556214128261666,
+                0.02027660459280831
+              ],
+              "margin": 0.00410136404191197,
+              "rival": "peak_pairs"
+            }
+          },
+          "shuffled_fit": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.7385337667027808,
+              "ci": [
+                0.004084684938429609,
+                0.021142445256856896
+              ],
+              "margin": 0.012278801011195384,
+              "rival": "shuffled_fit"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.7450871602835459,
+              "ci": [
+                -0.0022014836459138013,
+                0.03581106530482322
+              ],
+              "margin": 0.016635127921916792,
+              "rival": "shuffled_fit"
+            }
+          },
+          "training_mode": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.28758878054652703,
+              "ci": [
+                0.4016274480346788,
+                0.5209524153745054
+              ],
+              "margin": 0.46322378716744916,
+              "rival": "training_mode"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.35633593671209735,
+              "ci": [
+                0.3598227337068379,
+                0.45078960373855637
+              ],
+              "margin": 0.4053863514933654,
+              "rival": "training_mode"
+            }
+          },
+          "uniform": {
+            "call": {
+              "accuracy": 0.7508125677139762,
+              "best": 0.7506921873119056,
+              "ci": [
+                -0.0017623756389707006,
+                0.0020578823413040454
+              ],
+              "margin": 0.00012038040207063005,
+              "rival": "uniform"
+            },
+            "recording": {
+              "accuracy": 0.7617222882054627,
+              "best": 0.7597661143066198,
+              "ci": [
+                -0.0007760102037646322,
+                0.005520353812887168
+              ],
+              "margin": 0.00195617389884295,
+              "rival": "uniform"
+            }
+          }
+        }
+      }
+    },
+    "2": {
+      "exploratory": {
+        "balance": {
+          "date": {
+            "adaptive": 0.8765232862375719,
+            "best_clock": {
+              "lead": 0.039907203907203925,
+              "method": "offset_peak3",
+              "rate": 0.836616082330368
+            },
+            "best_geometry_only": {
+              "lead": 0.42234781091923945,
+              "method": "geom_center",
+              "rate": 0.45417547531833247
+            },
+            "best_no_slot": {
+              "lead": 0.12331623931623936,
+              "method": "central10",
+              "rate": 0.7532070469213326
+            },
+            "best_nominal": {
+              "lead": 0.12331623931623936,
+              "method": "central10",
+              "rate": 0.7532070469213326
+            },
+            "contrast": 0.8702229199372057,
+            "foreign": 0.8613961276818419,
+            "foreign_clocks": 0.8166621315192744,
+            "foreign_geometry": 0.8597927786499215,
+            "from_bp01": 0.8683928135356707,
+            "from_bp05": 0.8377659166230595,
+            "peak_clocks": 0.8450054072911216,
+            "peak_pairs": 0.8582375719518576,
+            "shuffled_fit": 0.8434683411826269,
+            "training_mode": 0.3736800976800977,
+            "uniform": 0.8771386708529565
+          },
+          "date_then_slot": {
+            "adaptive": 0.8808055287563159,
+            "best_clock": {
+              "lead": 0.033361095849021916,
+              "method": "offset_peak3",
+              "rate": 0.847444432907294
+            },
+            "best_geometry_only": {
+              "lead": 0.46899180325202644,
+              "method": "geom_high",
+              "rate": 0.41181372550428946
+            },
+            "best_no_slot": {
+              "lead": 0.12568558734173696,
+              "method": "central10",
+              "rate": 0.7551199414145789
+            },
+            "best_nominal": {
+              "lead": 0.12568558734173696,
+              "method": "central10",
+              "rate": 0.7551199414145789
+            },
+            "contrast": 0.8774532516892697,
+            "foreign": 0.8647291463902791,
+            "foreign_clocks": 0.8253114329936847,
+            "foreign_geometry": 0.8639676913832244,
+            "from_bp01": 0.8721773657695868,
+            "from_bp05": 0.8417693117417069,
+            "peak_clocks": 0.8533085809324217,
+            "peak_pairs": 0.8664967437877076,
+            "shuffled_fit": 0.8484146818853318,
+            "training_mode": 0.3333333333333333,
+            "uniform": 0.8820991709562103
+          },
+          "file": {
+            "adaptive": 0.8696629925275247,
+            "best_clock": {
+              "lead": 0.055736656960058584,
+              "method": "offset_smooth2",
+              "rate": 0.8139263355674661
+            },
+            "best_geometry_only": {
+              "lead": 0.4084276250891114,
+              "method": "geom_center",
+              "rate": 0.46123536743841326
+            },
+            "best_no_slot": {
+              "lead": 0.1537263754016146,
+              "method": "central10",
+              "rate": 0.7159366171259101
+            },
+            "best_nominal": {
+              "lead": 0.1537263754016146,
+              "method": "central10",
+              "rate": 0.7159366171259101
+            },
+            "contrast": 0.84709381696047,
+            "foreign": 0.8518692589120078,
+            "foreign_clocks": 0.7919281838134484,
+            "foreign_geometry": 0.8488878737302403,
+            "from_bp01": 0.8541615801587885,
+            "from_bp05": 0.8261474773895948,
+            "peak_clocks": 0.8299571394096074,
+            "peak_pairs": 0.8459681555935384,
+            "shuffled_fit": 0.8228052816961537,
+            "training_mode": 0.3946933913454755,
+            "uniform": 0.870457673739168
+          },
+          "file_then_slot": {
+            "adaptive": 0.8551296643674834,
+            "best_clock": {
+              "lead": 0.050771337040938724,
+              "method": "offset_smooth2",
+              "rate": 0.8043583273265447
+            },
+            "best_geometry_only": {
+              "lead": 0.42386054451602,
+              "method": "geom_near",
+              "rate": 0.4312691198514634
+            },
+            "best_no_slot": {
+              "lead": 0.16457516260564642,
+              "method": "central10",
+              "rate": 0.690554501761837
+            },
+            "best_nominal": {
+              "lead": 0.16457516260564642,
+              "method": "central10",
+              "rate": 0.690554501761837
+            },
+            "contrast": 0.8334431743705828,
+            "foreign": 0.8375097655134526,
+            "foreign_clocks": 0.7835130000607534,
+            "foreign_geometry": 0.8347686859707828,
+            "from_bp01": 0.8377952788894493,
+            "from_bp05": 0.8130081171815196,
+            "peak_clocks": 0.8134527016070077,
+            "peak_pairs": 0.8338540500062858,
+            "shuffled_fit": 0.8105243477770676,
+            "training_mode": 0.3712871287128712,
+            "uniform": 0.8561438131358189
+          },
+          "slot": {
+            "adaptive": 0.879722625075721,
+            "best_clock": {
+              "lead": 0.03698428261416875,
+              "method": "offset_peak3",
+              "rate": 0.8427383424615522
+            },
+            "best_geometry_only": {
+              "lead": 0.4567923100960523,
+              "method": "geom_high",
+              "rate": 0.42293031497966865
+            },
+            "best_no_slot": {
+              "lead": 0.132416642669261,
+              "method": "central10",
+              "rate": 0.74730598240646
+            },
+            "best_nominal": {
+              "lead": 0.132416642669261,
+              "method": "central10",
+              "rate": 0.74730598240646
+            },
+            "contrast": 0.874650052586377,
+            "foreign": 0.8641371814244363,
+            "foreign_clocks": 0.8189325672372824,
+            "foreign_geometry": 0.8634535463583736,
+            "from_bp01": 0.8710593630623865,
+            "from_bp05": 0.8397628586090179,
+            "peak_clocks": 0.8495484794754553,
+            "peak_pairs": 0.8621600067592187,
+            "shuffled_fit": 0.8482444811595293,
+            "training_mode": 0.3333333333333333,
+            "uniform": 0.8805570013794338
+          }
+        },
+        "by_date": {
+          "2022-05-25": {
+            "call": {
+              "adaptive": 0.8625850340136054,
+              "best_clock": {
+                "lead": 0.053968253968254,
+                "method": "offset_peak3",
+                "rate": 0.8086167800453514
+              },
+              "best_geometry_only": {
+                "lead": 0.39183673469387753,
+                "method": "geom_high",
+                "rate": 0.4707482993197279
+              },
+              "best_no_slot": {
+                "lead": 0.15555555555555556,
+                "method": "central10",
+                "rate": 0.7070294784580499
+              },
+              "best_nominal": {
+                "lead": 0.15555555555555556,
+                "method": "central10",
+                "rate": 0.7070294784580499
+              },
+              "contrast": 0.8530612244897959,
+              "foreign": 0.8421768707482993,
+              "foreign_clocks": 0.7773242630385487,
+              "foreign_geometry": 0.8408163265306122,
+              "from_bp01": 0.8512471655328798,
+              "from_bp05": 0.8090702947845805,
+              "peak_clocks": 0.816780045351474,
+              "peak_pairs": 0.8340136054421768,
+              "shuffled_fit": 0.8340136054421768,
+              "training_mode": 0.3492063492063492,
+              "uniform": 0.8625850340136054
+            },
+            "files": 61,
+            "median_margin": 0.09010120935474235,
+            "median_nearest_mm": 234.5849956990424,
+            "n": 2205,
+            "omit": {
+              "adaptive": 0.8904615384615384,
+              "best_clock": {
+                "lead": 0.021538461538461506,
+                "method": "offset_peak2",
+                "rate": 0.8689230769230769
+              },
+              "best_geometry_only": {
+                "lead": 0.4492307692307692,
+                "method": "geom_center",
+                "rate": 0.4412307692307692
+              },
+              "best_no_slot": {
+                "lead": 0.09107692307692306,
+                "method": "central10",
+                "rate": 0.7993846153846154
+              },
+              "best_nominal": {
+                "lead": 0.09107692307692306,
+                "method": "central10",
+                "rate": 0.7993846153846154
+              },
+              "contrast": 0.8873846153846154,
+              "foreign": 0.8806153846153846,
+              "foreign_clocks": 0.856,
+              "foreign_geometry": 0.8787692307692307,
+              "from_bp01": 0.8855384615384615,
+              "from_bp05": 0.8664615384615385,
+              "peak_clocks": 0.8732307692307693,
+              "peak_pairs": 0.8824615384615384,
+              "shuffled_fit": 0.8529230769230769,
+              "training_mode": 0.39815384615384614,
+              "uniform": 0.8916923076923077
+            },
+            "predicted": [
+              600,
+              731,
+              874
+            ],
+            "slot": {
+              "adaptive": 0.8670793337272679,
+              "best_clock": {
+                "lead": 0.05036776850803948,
+                "method": "offset_peak3",
+                "rate": 0.8167115652192284
+              },
+              "best_geometry_only": {
+                "lead": 0.40528885254239905,
+                "method": "geom_high",
+                "rate": 0.4617904811848688
+              },
+              "best_no_slot": {
+                "lead": 0.15958370198730853,
+                "method": "central10",
+                "rate": 0.7074956317399593
+              },
+              "best_nominal": {
+                "lead": 0.15958370198730853,
+                "method": "central10",
+                "rate": 0.7074956317399593
+              },
+              "contrast": 0.8581012277887936,
+              "foreign": 0.8485367171846265,
+              "foreign_clocks": 0.7845078858723319,
+              "foreign_geometry": 0.8477247062140639,
+              "from_bp01": 0.8561842950929037,
+              "from_bp05": 0.8161775354901061,
+              "peak_clocks": 0.8227907213700778,
+              "peak_pairs": 0.8389992052797886,
+              "shuffled_fit": 0.8383400849758704,
+              "training_mode": 0.3333333333333333,
+              "uniform": 0.8670197069039233
+            },
+            "slots": [
+              542,
+              770,
+              893
+            ]
+          },
+          "2022-05-26": {
+            "call": {
+              "adaptive": 0.8904615384615384,
+              "best_clock": {
+                "lead": 0.021538461538461506,
+                "method": "offset_peak2",
+                "rate": 0.8689230769230769
+              },
+              "best_geometry_only": {
+                "lead": 0.4492307692307692,
+                "method": "geom_center",
+                "rate": 0.4412307692307692
+              },
+              "best_no_slot": {
+                "lead": 0.09107692307692306,
+                "method": "central10",
+                "rate": 0.7993846153846154
+              },
+              "best_nominal": {
+                "lead": 0.09107692307692306,
+                "method": "central10",
+                "rate": 0.7993846153846154
+              },
+              "contrast": 0.8873846153846154,
+              "foreign": 0.8806153846153846,
+              "foreign_clocks": 0.856,
+              "foreign_geometry": 0.8787692307692307,
+              "from_bp01": 0.8855384615384615,
+              "from_bp05": 0.8664615384615385,
+              "peak_clocks": 0.8732307692307693,
+              "peak_pairs": 0.8824615384615384,
+              "shuffled_fit": 0.8529230769230769,
+              "training_mode": 0.39815384615384614,
+              "uniform": 0.8916923076923077
+            },
+            "files": 40,
+            "median_margin": 0.1024107484293487,
+            "median_nearest_mm": 296.18771612878584,
+            "n": 1625,
+            "omit": {
+              "adaptive": 0.8625850340136054,
+              "best_clock": {
+                "lead": 0.053968253968254,
+                "method": "offset_peak3",
+                "rate": 0.8086167800453514
+              },
+              "best_geometry_only": {
+                "lead": 0.39183673469387753,
+                "method": "geom_high",
+                "rate": 0.4707482993197279
+              },
+              "best_no_slot": {
+                "lead": 0.15555555555555556,
+                "method": "central10",
+                "rate": 0.7070294784580499
+              },
+              "best_nominal": {
+                "lead": 0.15555555555555556,
+                "method": "central10",
+                "rate": 0.7070294784580499
+              },
+              "contrast": 0.8530612244897959,
+              "foreign": 0.8421768707482993,
+              "foreign_clocks": 0.7773242630385487,
+              "foreign_geometry": 0.8408163265306122,
+              "from_bp01": 0.8512471655328798,
+              "from_bp05": 0.8090702947845805,
+              "peak_clocks": 0.816780045351474,
+              "peak_pairs": 0.8340136054421768,
+              "shuffled_fit": 0.8340136054421768,
+              "training_mode": 0.3492063492063492,
+              "uniform": 0.8625850340136054
+            },
+            "predicted": [
+              290,
+              613,
+              722
+            ],
+            "slot": {
+              "adaptive": 0.8945317237853638,
+              "best_clock": {
+                "lead": 0.012019093721288399,
+                "method": "offset_peak2",
+                "rate": 0.8825126300640754
+              },
+              "best_geometry_only": {
+                "lead": 0.5213050048170713,
+                "method": "geom_center",
+                "rate": 0.3732267189682925
+              },
+              "best_no_slot": {
+                "lead": 0.09178747269616527,
+                "method": "central10",
+                "rate": 0.8027442510891986
+              },
+              "best_nominal": {
+                "lead": 0.09178747269616527,
+                "method": "central10",
+                "rate": 0.8027442510891986
+              },
+              "contrast": 0.8968052755897458,
+              "foreign": 0.8809215755959318,
+              "foreign_clocks": 0.8661149801150375,
+              "foreign_geometry": 0.8802106765523848,
+              "from_bp01": 0.8881704364462698,
+              "from_bp05": 0.8673610879933077,
+              "peak_clocks": 0.8838264404947656,
+              "peak_pairs": 0.8939942822956266,
+              "shuffled_fit": 0.858489278794793,
+              "training_mode": 0.3333333333333333,
+              "uniform": 0.8971786350084971
+            },
+            "slots": [
+              257,
+              647,
+              721
+            ]
+          }
+        },
+        "by_slot": {
+          "0": {
+            "days": 2,
+            "files": 69,
+            "n": 799,
+            "recall": {
+              "adaptive": 0.9173967459324155,
+              "best_clock": {
+                "lead": 0.01001251564455563,
+                "method": "offset_smooth3",
+                "rate": 0.9073842302878599
+              },
+              "best_geometry_only": {
+                "lead": 0.3566958698372966,
+                "method": "geom_crowded",
+                "rate": 0.5607008760951189
+              },
+              "best_no_slot": {
+                "lead": 0.005006257822277815,
+                "method": "body20",
+                "rate": 0.9123904881101377
+              },
+              "best_nominal": {
+                "lead": -0.08260325406758451,
+                "method": "slot_0",
+                "rate": 1.0
+              },
+              "contrast": 0.9224030037546934,
+              "foreign": 0.9023779724655819,
+              "foreign_clocks": 0.8723404255319149,
+              "foreign_geometry": 0.9073842302878599,
+              "from_bp01": 0.9086357947434293,
+              "from_bp05": 0.8823529411764706,
+              "peak_clocks": 0.9098873591989988,
+              "peak_pairs": 0.9136420525657072,
+              "shuffled_fit": 0.8936170212765957,
+              "training_mode": 0.0,
+              "uniform": 0.9198998748435544
+            }
+          },
+          "1": {
+            "days": 2,
+            "files": 83,
+            "n": 1417,
+            "recall": {
+              "adaptive": 0.8270995059985886,
+              "best_clock": {
+                "lead": 0.04516584333098095,
+                "method": "offset_peak3",
+                "rate": 0.7819336626676077
+              },
+              "best_geometry_only": {
+                "lead": 0.20606916019760058,
+                "method": "geom_high",
+                "rate": 0.621030345800988
+              },
+              "best_no_slot": {
+                "lead": 0.14608327452364156,
+                "method": "central10",
+                "rate": 0.681016231474947
+              },
+              "best_nominal": {
+                "lead": -0.1729004940014114,
+                "method": "slot_1",
+                "rate": 1.0
+              },
+              "contrast": 0.8136908962597036,
+              "foreign": 0.8158080451658434,
+              "foreign_clocks": 0.757939308398024,
+              "foreign_geometry": 0.8087508821453776,
+              "from_bp01": 0.817925194071983,
+              "from_bp05": 0.7868736767819337,
+              "peak_clocks": 0.771347918136909,
+              "peak_pairs": 0.7967537050105857,
+              "shuffled_fit": 0.781227946365561,
+              "training_mode": 1.0,
+              "uniform": 0.8270995059985886
+            }
+          },
+          "2": {
+            "days": 2,
+            "files": 79,
+            "n": 1614,
+            "recall": {
+              "adaptive": 0.8946716232961586,
+              "best_clock": {
+                "lead": 0.047087980173482036,
+                "method": "offset_smooth3",
+                "rate": 0.8475836431226765
+              },
+              "best_geometry_only": {
+                "lead": 0.4584882280049566,
+                "method": "geom_center",
+                "rate": 0.436183395291202
+              },
+              "best_no_slot": {
+                "lead": 0.1022304832713754,
+                "method": "central10",
+                "rate": 0.7924411400247832
+              },
+              "best_nominal": {
+                "lead": -0.10532837670384143,
+                "method": "slot_2",
+                "rate": 1.0
+              },
+              "contrast": 0.8878562577447335,
+              "foreign": 0.8742255266418835,
+              "foreign_clocks": 0.8265179677819083,
+              "foreign_geometry": 0.8742255266418835,
+              "from_bp01": 0.8866171003717472,
+              "from_bp05": 0.8500619578686494,
+              "peak_clocks": 0.8674101610904585,
+              "peak_pairs": 0.8760842627013631,
+              "shuffled_fit": 0.8698884758364313,
+              "training_mode": 0.0,
+              "uniform": 0.8946716232961586
+            }
+          }
+        },
+        "date_resampling": {
+          "call": {
+            "accuracy": [
+              0.8625850340136054,
+              0.8904615384615384
+            ],
+            "clock": [
+              0.021538461538461506,
+              0.053968253968254
+            ],
+            "nominal": [
+              0.09107692307692306,
+              0.15555555555555556
+            ]
+          },
+          "equal": {
+            "accuracy": [
+              0.8625850340136054,
+              0.8904615384615384
+            ],
+            "clock": [
+              0.021538461538461506,
+              0.053968253968254
+            ],
+            "nominal": [
+              0.09107692307692306,
+              0.15555555555555556
+            ]
+          }
+        },
+        "fixed_contrasts": {
+          "foreign": {
+            "different_winners": 226,
+            "model_only": 133,
+            "other_only": 72
+          },
+          "from_bp01": {
+            "different_winners": 132,
+            "model_only": 76,
+            "other_only": 43
+          },
+          "from_bp05": {
+            "different_winners": 359,
+            "model_only": 239,
+            "other_only": 82
+          },
+          "peak_pairs": {
+            "different_winners": 329,
+            "model_only": 187,
+            "other_only": 111
+          },
+          "reuse_clocks": {
+            "different_winners": 127,
+            "model_only": 72,
+            "other_only": 42
+          },
+          "reuse_pairs": {
+            "different_winners": 134,
+            "model_only": 73,
+            "other_only": 50
+          },
+          "shuffled_fit": {
+            "different_winners": 338,
+            "model_only": 213,
+            "other_only": 89
+          },
+          "training_mode": {
+            "different_winners": 2486,
+            "model_only": 2177,
+            "other_only": 245
+          },
+          "uniform": {
+            "different_winners": 9,
+            "model_only": 3,
+            "other_only": 5
+          }
+        },
+        "largest_recording": 161,
+        "leave_one_file": {
+          "accuracy": [
+            0.869896570495373,
+            0.8782445812148783
+          ],
+          "clock": [
+            0.0364725095264018,
+            0.04497991967871484
+          ],
+          "nominal": [
+            0.12248230811105065,
+            0.13246116107931316
+          ],
+          "slot_macro": [
+            0.8754164648851231,
+            0.8838658644194971
+          ]
+        },
+        "recording_weight_concentration": 49.51026056433104
+      },
+      "first_day": {
+        "foreign_offsets": [
+          0.0,
+          0.37835394579293224,
+          7.680425500982668,
+          -0.7398843623991389,
+          9.661310846562149
+        ],
+        "initial_ols": [
+          0.0,
+          -1.4000000000000004,
+          8.8,
+          1.4,
+          11.2
+        ],
+        "peaks": [
+          4,
+          -10,
+          -2,
+          -12,
+          -9,
+          -2,
+          -12,
+          7,
+          -2,
+          -10
+        ],
+        "reuse_clocks": [
+          0.0,
+          -0.6,
+          -0.4,
+          0.8,
+          0.2
+        ],
+        "reuse_peaks": [
+          1,
+          0,
+          -1,
+          0,
+          0,
+          -1,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "train_counts": [
+          105,
+          208,
+          199
+        ]
+      },
+      "verification": {
+        "accuracy_ci": {
+          "call": [
+            0.8494361518815964,
+            0.8985241466305496
+          ],
+          "recording": [
+            0.8346350896125281,
+            0.8993462468150017
+          ]
+        },
+        "candidates": 11490,
+        "checks": {
+          "accuracy": true,
+          "call_interval": true,
+          "complete": true,
+          "day_wins": true,
+          "gain": true,
+          "macro": true,
+          "recording_interval": true,
+          "reverse_loss": true,
+          "swap_loss": true
+        },
+        "clock_advantage": true,
+        "cm": [
+          [
+            733,
+            43,
+            23
+          ],
+          [
+            116,
+            1172,
+            129
+          ],
+          [
+            41,
+            129,
+            1444
+          ]
+        ],
+        "correct": {
+          "adaptive": 3349,
+          "body20": 2525,
+          "central0": 1470,
+          "central10": 2858,
+          "central2": 2416,
+          "central20": 2486,
+          "central5": 2743,
+          "contrast": 3323,
+          "deranged": 1451,
+          "fixed_center": 1419,
+          "fixed_peak1": 2078,
+          "fixed_peak2": 2391,
+          "fixed_peak3": 2632,
+          "fixed_peak5": 2739,
+          "fixed_smooth1": 1645,
+          "fixed_smooth2": 1939,
+          "fixed_smooth3": 2187,
+          "foreign": 3288,
+          "foreign_clocks": 3105,
+          "foreign_geometry": 3282,
+          "from_bp01": 3316,
+          "from_bp05": 3192,
+          "geom_center": 1747,
+          "geom_crowded": 1033,
+          "geom_far": 900,
+          "geom_high": 1697,
+          "geom_isolated": 1363,
+          "geom_near": 1659,
+          "loudest": 1778,
+          "median20": 2482,
+          "mixed20": 2498,
+          "nearest": 1654,
+          "offset_center": 2770,
+          "offset_peak1": 3095,
+          "offset_peak2": 3172,
+          "offset_peak3": 3188,
+          "offset_peak5": 3117,
+          "offset_smooth1": 3037,
+          "offset_smooth2": 3149,
+          "offset_smooth3": 3174,
+          "peak_clocks": 3220,
+          "peak_pairs": 3273,
+          "reuse_clocks": 3319,
+          "reuse_pairs": 3326,
+          "reverse": 1520,
+          "shuffled_fit": 3225,
+          "slot_0": 799,
+          "slot_1": 1417,
+          "slot_2": 1614,
+          "training_mode": 1417,
+          "uniform": 3351
+        },
+        "day_wins": 2,
+        "decision": "PASS",
+        "decisions_compared": 137880,
+        "files": 101,
+        "macro": 0.879722625075721,
+        "max_abs_error": 3.0499281294948943e-09,
+        "min_winning_margin": 1.3404861679888747e-05,
+        "n": 3830,
+        "paired": {
+          "all_controls": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.874934725848564,
+              "ci": [
+                -0.003816299242235429,
+                0.0008837858444276783
+              ],
+              "margin": -0.0005221932114882755,
+              "rival": "uniform"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.870457673739168,
+              "ci": [
+                -0.002797158122186852,
+                0.000833666834338925
+              ],
+              "margin": -0.0007946812116433888,
+              "rival": "uniform"
+            }
+          },
+          "clock": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.8323759791122716,
+              "ci": [
+                0.021667753266061122,
+                0.060982893146615716
+              ],
+              "margin": 0.04203655352480418,
+              "rival": "offset_peak3"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.8139263355674661,
+              "ci": [
+                0.029641811911781814,
+                0.07992162053375754
+              ],
+              "margin": 0.055736656960058584,
+              "rival": "offset_smooth2"
+            }
+          },
+          "foreign": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.8584856396866841,
+              "ci": [
+                0.003602979555227756,
+                0.028563955572911654
+              ],
+              "margin": 0.015926892950391625,
+              "rival": "foreign"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.8518692589120078,
+              "ci": [
+                0.003483080450685991,
+                0.0341162235269104
+              ],
+              "margin": 0.017793733615516838,
+              "rival": "foreign"
+            }
+          },
+          "from_others": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.8657963446475195,
+              "ci": [
+                0.0014913042128671423,
+                0.016147360606859874
+              ],
+              "margin": 0.008616187989556212,
+              "rival": "from_bp01"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.8541615801587885,
+              "ci": [
+                0.0019456500891525566,
+                0.03143808745093277
+              ],
+              "margin": 0.015501412368736145,
+              "rival": "from_bp01"
+            }
+          },
+          "geometry_only": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.45613577023498697,
+              "ci": [
+                0.3585270411181705,
+                0.47422406531458544
+              ],
+              "margin": 0.4182767624020888,
+              "rival": "geom_center"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.46123536743841326,
+              "ci": [
+                0.3366237153923821,
+                0.4635582740908569
+              ],
+              "margin": 0.4084276250891114,
+              "rival": "geom_center"
+            }
+          },
+          "learned": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.8676240208877285,
+              "ci": [
+                -0.003742093163647744,
+                0.016875464889056918
+              ],
+              "margin": 0.006788511749347248,
+              "rival": "contrast"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.84709381696047,
+              "ci": [
+                0.004156599134516275,
+                0.048392656473403864
+              ],
+              "margin": 0.022569175567054622,
+              "rival": "contrast"
+            }
+          },
+          "no_slot": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.7462140992167102,
+              "ci": [
+                0.10018564814309398,
+                0.15899358736059477
+              ],
+              "margin": 0.12819843342036552,
+              "rival": "central10"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.7159366171259101,
+              "ci": [
+                0.1050578229370909,
+                0.19925153172057503
+              ],
+              "margin": 0.1537263754016146,
+              "rival": "central10"
+            }
+          },
+          "nominal": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.7462140992167102,
+              "ci": [
+                0.10018564814309398,
+                0.15899358736059477
+              ],
+              "margin": 0.12819843342036552,
+              "rival": "central10"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.7159366171259101,
+              "ci": [
+                0.1050578229370909,
+                0.19925153172057503
+              ],
+              "margin": 0.1537263754016146,
+              "rival": "central10"
+            }
+          },
+          "outside_offsets": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.8107049608355091,
+              "ci": [
+                0.04079523548150464,
+                0.09065652945737328
+              ],
+              "margin": 0.06370757180156661,
+              "rival": "foreign_clocks"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.7919281838134484,
+              "ci": [
+                0.04750757824103689,
+                0.11347928766979229
+              ],
+              "margin": 0.07773480871407623,
+              "rival": "foreign_clocks"
+            }
+          },
+          "outside_parameters": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.8569190600522193,
+              "ci": [
+                0.005150860397762152,
+                0.030441044595338074
+              ],
+              "margin": 0.01749347258485645,
+              "rival": "foreign_geometry"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.8488878737302403,
+              "ci": [
+                0.0055023579595748,
+                0.03818509438158112
+              ],
+              "margin": 0.02077511879728433,
+              "rival": "foreign_geometry"
+            }
+          },
+          "peak_clocks": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.8407310704960835,
+              "ci": [
+                0.015384521484374946,
+                0.052925645483296896
+              ],
+              "margin": 0.03368146214099221,
+              "rival": "peak_clocks"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.8299571394096074,
+              "ci": [
+                0.021499920221660817,
+                0.06017119624031239
+              ],
+              "margin": 0.0397058531179173,
+              "rival": "peak_clocks"
+            }
+          },
+          "peak_pairs": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.8545691906005222,
+              "ci": [
+                0.0026069059849422762,
+                0.037416431955911676
+              ],
+              "margin": 0.01984334203655358,
+              "rival": "peak_pairs"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.8459681555935384,
+              "ci": [
+                0.0070536800212028855,
+                0.04201899203200506
+              ],
+              "margin": 0.02369483693398622,
+              "rival": "peak_pairs"
+            }
+          },
+          "reuse_clocks": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.866579634464752,
+              "ci": [
+                0.0016583747927031434,
+                0.014017457354621066
+              ],
+              "margin": 0.007832898172323799,
+              "rival": "reuse_clocks"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.8539301980982485,
+              "ci": [
+                0.003996568351774979,
+                0.030635957477930124
+              ],
+              "margin": 0.01573279442927611,
+              "rival": "reuse_clocks"
+            }
+          },
+          "reuse_pairs": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.8684073107049608,
+              "ci": [
+                -0.0011425388664463465,
+                0.013054136748647773
+              ],
+              "margin": 0.006005221932114946,
+              "rival": "reuse_pairs"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.8535228425692138,
+              "ci": [
+                0.003884656652354543,
+                0.031227038154461047
+              ],
+              "margin": 0.016140149958310812,
+              "rival": "reuse_pairs"
+            }
+          },
+          "shuffled_fit": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.8420365535248042,
+              "ci": [
+                0.015965630585136076,
+                0.04864891704017814
+              ],
+              "margin": 0.032375979112271525,
+              "rival": "shuffled_fit"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.8228052816961537,
+              "ci": [
+                0.0226027490745481,
+                0.07668396303356373
+              ],
+              "margin": 0.04685771083137091,
+              "rival": "shuffled_fit"
+            }
+          },
+          "training_mode": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.36997389033942557,
+              "ci": [
+                0.42701522473128267,
+                0.5794677435600433
+              ],
+              "margin": 0.5044386422976501,
+              "rival": "training_mode"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.3946933913454755,
+              "ci": [
+                0.399685878616115,
+                0.5453066067458637
+              ],
+              "margin": 0.4749696011820492,
+              "rival": "training_mode"
+            }
+          },
+          "uniform": {
+            "call": {
+              "accuracy": 0.8744125326370757,
+              "best": 0.874934725848564,
+              "ci": [
+                -0.0019851292610386594,
+                0.0009319881834999775
+              ],
+              "margin": -0.0005221932114882755,
+              "rival": "uniform"
+            },
+            "recording": {
+              "accuracy": 0.8696629925275247,
+              "best": 0.870457673739168,
+              "ci": [
+                -0.002756584313280075,
+                0.0008435773882074746
+              ],
+              "margin": -0.0007946812116433888,
+              "rival": "uniform"
+            }
+          }
+        }
+      }
+    },
+    "5": {
+      "exploratory": {
+        "balance": {
+          "date": {
+            "adaptive": 0.8059692184888623,
+            "best_clock": {
+              "lead": 0.01807228915662651,
+              "method": "offset_smooth3",
+              "rate": 0.7878969293322358
+            },
+            "best_geometry_only": {
+              "lead": 0.4237496570131457,
+              "method": "geom_isolated",
+              "rate": 0.38221956147571656
+            },
+            "best_no_slot": {
+              "lead": 0.12220060365686347,
+              "method": "central10",
+              "rate": 0.6837686148319988
+            },
+            "best_nominal": {
+              "lead": -0.11522362742897063,
+              "method": "slot_2",
+              "rate": 0.9211928459178329
+            },
+            "contrast": 0.7811943425877423,
+            "foreign": 0.7075955997904662,
+            "foreign_clocks": 0.7023422884082915,
+            "foreign_geometry": 0.7075955997904662,
+            "from_bp01": 0.7315547905909352,
+            "from_bp02": 0.6893886103419891,
+            "peak_clocks": 0.78848561949662,
+            "peak_pairs": 0.786130858839083,
+            "shuffled_fit": 0.7854523684801318,
+            "training_mode": 0.9211928459178329,
+            "uniform": 0.7987677417745516
+          },
+          "date_then_slot": {
+            "adaptive": 0.7660383831255391,
+            "best_clock": {
+              "lead": 0.025853720693170157,
+              "method": "offset_peak5",
+              "rate": 0.7401846624323689
+            },
+            "best_geometry_only": {
+              "lead": 0.43763232180663375,
+              "method": "geom_isolated",
+              "rate": 0.3284060613189053
+            },
+            "best_no_slot": {
+              "lead": 0.14617933035364228,
+              "method": "central10",
+              "rate": 0.6198590527718968
+            },
+            "best_nominal": {
+              "lead": 0.14617933035364228,
+              "method": "central10",
+              "rate": 0.6198590527718968
+            },
+            "contrast": 0.7530365404218615,
+            "foreign": 0.6119560103505057,
+            "foreign_clocks": 0.6005430094879636,
+            "foreign_geometry": 0.6119560103505057,
+            "from_bp01": 0.6353152199482475,
+            "from_bp02": 0.6108817533129459,
+            "peak_clocks": 0.6799096291068768,
+            "peak_pairs": 0.6796077393554458,
+            "shuffled_fit": 0.6924213910452441,
+            "training_mode": 0.41666666666666663,
+            "uniform": 0.7691621579236259
+          },
+          "file": {
+            "adaptive": 0.7525143888410871,
+            "best_clock": {
+              "lead": -0.015378816745318047,
+              "method": "offset_peak3",
+              "rate": 0.7678932055864052
+            },
+            "best_geometry_only": {
+              "lead": 0.36631698754604275,
+              "method": "geom_isolated",
+              "rate": 0.3861974012950444
+            },
+            "best_no_slot": {
+              "lead": 0.06348563716522371,
+              "method": "central10",
+              "rate": 0.6890287516758634
+            },
+            "best_nominal": {
+              "lead": -0.11131011203582863,
+              "method": "slot_2",
+              "rate": 0.8638245008769158
+            },
+            "contrast": 0.7461602832335641,
+            "foreign": 0.6997103540455115,
+            "foreign_clocks": 0.7031614736832988,
+            "foreign_geometry": 0.700260564906685,
+            "from_bp01": 0.6801512277303928,
+            "from_bp02": 0.6906995243537309,
+            "peak_clocks": 0.7329831207273807,
+            "peak_pairs": 0.7326703995509891,
+            "shuffled_fit": 0.7339352756005585,
+            "training_mode": 0.8638245008769158,
+            "uniform": 0.7483241683351413
+          },
+          "file_then_slot": {
+            "adaptive": 0.7624432240512286,
+            "best_clock": {
+              "lead": -0.02698627650670915,
+              "method": "offset_peak3",
+              "rate": 0.7894295005579377
+            },
+            "best_geometry_only": {
+              "lead": 0.4041124522923831,
+              "method": "geom_isolated",
+              "rate": 0.3583307717588455
+            },
+            "best_no_slot": {
+              "lead": 0.05475467105826237,
+              "method": "body20",
+              "rate": 0.7076885529929662
+            },
+            "best_nominal": {
+              "lead": 0.05475467105826237,
+              "method": "body20",
+              "rate": 0.7076885529929662
+            },
+            "contrast": 0.7679759628830958,
+            "foreign": 0.6976364473406629,
+            "foreign_clocks": 0.6817422712173847,
+            "foreign_geometry": 0.6979491950724056,
+            "from_bp01": 0.6749867273866212,
+            "from_bp02": 0.6975581689855556,
+            "peak_clocks": 0.6915598132247268,
+            "peak_pairs": 0.6909527164502823,
+            "shuffled_fit": 0.7274785305495274,
+            "training_mode": 0.5333333333333333,
+            "uniform": 0.7639718347074343
+          },
+          "slot": {
+            "adaptive": 0.6801857548648681,
+            "best_clock": {
+              "lead": 0.021763728298150764,
+              "method": "offset_peak5",
+              "rate": 0.6584220265667173
+            },
+            "best_geometry_only": {
+              "lead": 0.3514550404865458,
+              "method": "geom_high",
+              "rate": 0.3287307143783223
+            },
+            "best_no_slot": {
+              "lead": 0.12009829921148485,
+              "method": "central10",
+              "rate": 0.5600874556533832
+            },
+            "best_nominal": {
+              "lead": 0.12009829921148485,
+              "method": "central10",
+              "rate": 0.5600874556533832
+            },
+            "contrast": 0.6708508657166767,
+            "foreign": 0.49289275485308154,
+            "foreign_clocks": 0.4827917447520715,
+            "foreign_geometry": 0.49289275485308154,
+            "from_bp01": 0.5103838855297432,
+            "from_bp02": 0.49172000047145903,
+            "peak_clocks": 0.5426493641196092,
+            "peak_pairs": 0.5426493641196092,
+            "shuffled_fit": 0.5535282816496352,
+            "training_mode": 0.3333333333333333,
+            "uniform": 0.6821246301993092
+          }
+        },
+        "by_date": {
+          "2023-07-11": {
+            "call": {
+              "adaptive": 0.8115942028985508,
+              "best_clock": {
+                "lead": -0.008695652173912993,
+                "method": "offset_smooth2",
+                "rate": 0.8202898550724638
+              },
+              "best_geometry_only": {
+                "lead": 0.455072463768116,
+                "method": "geom_isolated",
+                "rate": 0.3565217391304348
+              },
+              "best_no_slot": {
+                "lead": 0.05507246376811603,
+                "method": "central10",
+                "rate": 0.7565217391304347
+              },
+              "best_nominal": {
+                "lead": -0.09275362318840574,
+                "method": "slot_2",
+                "rate": 0.9043478260869565
+              },
+              "contrast": 0.7913043478260869,
+              "foreign": 0.7043478260869566,
+              "foreign_clocks": 0.6869565217391305,
+              "foreign_geometry": 0.7043478260869566,
+              "from_bp01": 0.7333333333333333,
+              "from_bp02": 0.6782608695652174,
+              "peak_clocks": 0.8144927536231884,
+              "peak_pairs": 0.8028985507246377,
+              "shuffled_fit": 0.782608695652174,
+              "training_mode": 0.9043478260869565,
+              "uniform": 0.8057971014492754
+            },
+            "files": 7,
+            "median_margin": 0.07087232209103114,
+            "median_nearest_mm": 180.91206469877048,
+            "n": 345,
+            "omit": {
+              "adaptive": 0.8003442340791739,
+              "best_clock": {
+                "lead": 0.030981067125645523,
+                "method": "offset_peak5",
+                "rate": 0.7693631669535284
+              },
+              "best_geometry_only": {
+                "lead": 0.3924268502581756,
+                "method": "geom_isolated",
+                "rate": 0.4079173838209983
+              },
+              "best_no_slot": {
+                "lead": 0.1807228915662651,
+                "method": "body20",
+                "rate": 0.6196213425129088
+              },
+              "best_nominal": {
+                "lead": -0.1376936316695353,
+                "method": "slot_2",
+                "rate": 0.9380378657487092
+              },
+              "contrast": 0.7710843373493976,
+              "foreign": 0.7108433734939759,
+              "foreign_clocks": 0.7177280550774526,
+              "foreign_geometry": 0.7108433734939759,
+              "from_bp01": 0.729776247848537,
+              "from_bp02": 0.7005163511187608,
+              "peak_clocks": 0.7624784853700516,
+              "peak_pairs": 0.7693631669535284,
+              "shuffled_fit": 0.7882960413080895,
+              "training_mode": 0.9380378657487092,
+              "uniform": 0.7917383820998278
+            },
+            "predicted": [
+              51,
+              15,
+              252,
+              27
+            ],
+            "slot": {
+              "adaptive": 0.6903846153846155,
+              "best_clock": {
+                "lead": 0.018589743589743746,
+                "method": "offset_peak3",
+                "rate": 0.6717948717948717
+              },
+              "best_geometry_only": {
+                "lead": 0.3809829059829061,
+                "method": "geom_near",
+                "rate": 0.3094017094017094
+              },
+              "best_no_slot": {
+                "lead": 0.10064102564102573,
+                "method": "central10",
+                "rate": 0.5897435897435898
+              },
+              "best_nominal": {
+                "lead": 0.10064102564102573,
+                "method": "central10",
+                "rate": 0.5897435897435898
+              },
+              "contrast": 0.692948717948718,
+              "foreign": 0.5207264957264958,
+              "foreign_clocks": 0.49423076923076925,
+              "foreign_geometry": 0.5207264957264958,
+              "from_bp01": 0.5314102564102564,
+              "from_bp02": 0.5111111111111111,
+              "peak_clocks": 0.5512820512820512,
+              "peak_pairs": 0.547008547008547,
+              "shuffled_fit": 0.5495726495726495,
+              "training_mode": 0.3333333333333333,
+              "uniform": 0.6882478632478634
+            },
+            "slots": [
+              30,
+              0,
+              312,
+              3
+            ]
+          },
+          "2023-07-12": {
+            "call": {
+              "adaptive": 0.8003442340791739,
+              "best_clock": {
+                "lead": 0.030981067125645523,
+                "method": "offset_peak5",
+                "rate": 0.7693631669535284
+              },
+              "best_geometry_only": {
+                "lead": 0.3924268502581756,
+                "method": "geom_isolated",
+                "rate": 0.4079173838209983
+              },
+              "best_no_slot": {
+                "lead": 0.1807228915662651,
+                "method": "body20",
+                "rate": 0.6196213425129088
+              },
+              "best_nominal": {
+                "lead": -0.1376936316695353,
+                "method": "slot_2",
+                "rate": 0.9380378657487092
+              },
+              "contrast": 0.7710843373493976,
+              "foreign": 0.7108433734939759,
+              "foreign_clocks": 0.7177280550774526,
+              "foreign_geometry": 0.7108433734939759,
+              "from_bp01": 0.729776247848537,
+              "from_bp02": 0.7005163511187608,
+              "peak_clocks": 0.7624784853700516,
+              "peak_pairs": 0.7693631669535284,
+              "shuffled_fit": 0.7882960413080895,
+              "training_mode": 0.9380378657487092,
+              "uniform": 0.7917383820998278
+            },
+            "files": 8,
+            "median_margin": 0.06916920309295452,
+            "median_nearest_mm": 150.5333815649804,
+            "n": 581,
+            "omit": {
+              "adaptive": 0.8115942028985508,
+              "best_clock": {
+                "lead": -0.008695652173912993,
+                "method": "offset_smooth2",
+                "rate": 0.8202898550724638
+              },
+              "best_geometry_only": {
+                "lead": 0.455072463768116,
+                "method": "geom_isolated",
+                "rate": 0.3565217391304348
+              },
+              "best_no_slot": {
+                "lead": 0.05507246376811603,
+                "method": "central10",
+                "rate": 0.7565217391304347
+              },
+              "best_nominal": {
+                "lead": -0.09275362318840574,
+                "method": "slot_2",
+                "rate": 0.9043478260869565
+              },
+              "contrast": 0.7913043478260869,
+              "foreign": 0.7043478260869566,
+              "foreign_clocks": 0.6869565217391305,
+              "foreign_geometry": 0.7043478260869566,
+              "from_bp01": 0.7333333333333333,
+              "from_bp02": 0.6782608695652174,
+              "peak_clocks": 0.8144927536231884,
+              "peak_pairs": 0.8028985507246377,
+              "shuffled_fit": 0.782608695652174,
+              "training_mode": 0.9043478260869565,
+              "uniform": 0.8057971014492754
+            },
+            "predicted": [
+              48,
+              24,
+              435,
+              74
+            ],
+            "slot": {
+              "adaptive": 0.8416921508664628,
+              "best_clock": {
+                "lead": 0.02948521916411817,
+                "method": "offset_peak5",
+                "rate": 0.8122069317023446
+              },
+              "best_geometry_only": {
+                "lead": 0.4167176350662589,
+                "method": "geom_isolated",
+                "rate": 0.42497451580020384
+              },
+              "best_no_slot": {
+                "lead": 0.08335881753312946,
+                "method": "body20",
+                "rate": 0.7583333333333333
+              },
+              "best_nominal": {
+                "lead": 0.08335881753312946,
+                "method": "body20",
+                "rate": 0.7583333333333333
+              },
+              "contrast": 0.8131243628950051,
+              "foreign": 0.7031855249745158,
+              "foreign_clocks": 0.706855249745158,
+              "foreign_geometry": 0.7031855249745158,
+              "from_bp01": 0.7392201834862385,
+              "from_bp02": 0.7106523955147808,
+              "peak_clocks": 0.8085372069317024,
+              "peak_pairs": 0.8122069317023446,
+              "shuffled_fit": 0.8352701325178389,
+              "training_mode": 0.5,
+              "uniform": 0.8500764525993884
+            },
+            "slots": [
+              36,
+              0,
+              545,
+              0
+            ]
+          }
+        },
+        "by_slot": {
+          "0": {
+            "days": 2,
+            "files": 13,
+            "n": 66,
+            "recall": {
+              "adaptive": 0.9090909090909091,
+              "best_clock": {
+                "lead": 0.030303030303030276,
+                "method": "offset_peak3",
+                "rate": 0.8787878787878788
+              },
+              "best_geometry_only": {
+                "lead": 0.40909090909090906,
+                "method": "geom_high",
+                "rate": 0.5
+              },
+              "best_no_slot": {
+                "lead": 0.030303030303030276,
+                "method": "central20",
+                "rate": 0.8787878787878788
+              },
+              "best_nominal": {
+                "lead": -0.09090909090909094,
+                "method": "slot_0",
+                "rate": 1.0
+              },
+              "contrast": 0.9090909090909091,
+              "foreign": 0.7727272727272727,
+              "foreign_clocks": 0.7424242424242424,
+              "foreign_geometry": 0.7727272727272727,
+              "from_bp01": 0.803030303030303,
+              "from_bp02": 0.7878787878787878,
+              "peak_clocks": 0.8484848484848485,
+              "peak_pairs": 0.8484848484848485,
+              "shuffled_fit": 0.8787878787878788,
+              "training_mode": 0.0,
+              "uniform": 0.9242424242424242
+            }
+          },
+          "2": {
+            "days": 2,
+            "files": 15,
+            "n": 857,
+            "recall": {
+              "adaptive": 0.7981330221703618,
+              "best_clock": {
+                "lead": 0.018669778296382722,
+                "method": "offset_smooth3",
+                "rate": 0.779463243873979
+              },
+              "best_geometry_only": {
+                "lead": 0.40840140023337224,
+                "method": "geom_isolated",
+                "rate": 0.3897316219369895
+              },
+              "best_no_slot": {
+                "lead": 0.13302217036172703,
+                "method": "central10",
+                "rate": 0.6651108518086347
+              },
+              "best_nominal": {
+                "lead": -0.20186697782963825,
+                "method": "slot_2",
+                "rate": 1.0
+              },
+              "contrast": 0.7701283547257877,
+              "foreign": 0.705950991831972,
+              "foreign_clocks": 0.705950991831972,
+              "foreign_geometry": 0.705950991831972,
+              "from_bp01": 0.7281213535589265,
+              "from_bp02": 0.6872812135355892,
+              "peak_clocks": 0.779463243873979,
+              "peak_pairs": 0.779463243873979,
+              "shuffled_fit": 0.7817969661610268,
+              "training_mode": 1.0,
+              "uniform": 0.7887981330221704
+            }
+          },
+          "3": {
+            "days": 1,
+            "files": 3,
+            "n": 3,
+            "recall": {
+              "adaptive": 0.3333333333333333,
+              "best_clock": {
+                "lead": 0.0,
+                "method": "offset_center",
+                "rate": 0.3333333333333333
+              },
+              "best_geometry_only": {
+                "lead": 0.0,
+                "method": "geom_center",
+                "rate": 0.3333333333333333
+              },
+              "best_no_slot": {
+                "lead": 0.0,
+                "method": "central0",
+                "rate": 0.3333333333333333
+              },
+              "best_nominal": {
+                "lead": -0.6666666666666667,
+                "method": "slot_3",
+                "rate": 1.0
+              },
+              "contrast": 0.3333333333333333,
+              "foreign": 0.0,
+              "foreign_clocks": 0.0,
+              "foreign_geometry": 0.0,
+              "from_bp01": 0.0,
+              "from_bp02": 0.0,
+              "peak_clocks": 0.0,
+              "peak_pairs": 0.0,
+              "shuffled_fit": 0.0,
+              "training_mode": 0.0,
+              "uniform": 0.3333333333333333
+            }
+          }
+        },
+        "date_resampling": {
+          "call": {
+            "accuracy": [
+              0.8003442340791739,
+              0.8115942028985508
+            ],
+            "clock": [
+              -0.008695652173912993,
+              0.030981067125645523
+            ],
+            "nominal": [
+              -0.1376936316695353,
+              -0.09275362318840574
+            ]
+          },
+          "equal": {
+            "accuracy": [
+              0.8003442340791739,
+              0.8115942028985508
+            ],
+            "clock": [
+              -0.008695652173912993,
+              0.030981067125645523
+            ],
+            "nominal": [
+              -0.1376936316695353,
+              -0.09275362318840574
+            ]
+          }
+        },
+        "fixed_contrasts": {
+          "foreign": {
+            "different_winners": 148,
+            "model_only": 106,
+            "other_only": 17
+          },
+          "from_bp01": {
+            "different_winners": 129,
+            "model_only": 89,
+            "other_only": 21
+          },
+          "from_bp02": {
+            "different_winners": 178,
+            "model_only": 124,
+            "other_only": 20
+          },
+          "peak_pairs": {
+            "different_winners": 94,
+            "model_only": 46,
+            "other_only": 25
+          },
+          "reuse_clocks": {
+            "different_winners": 36,
+            "model_only": 16,
+            "other_only": 12
+          },
+          "reuse_pairs": {
+            "different_winners": 37,
+            "model_only": 16,
+            "other_only": 11
+          },
+          "shuffled_fit": {
+            "different_winners": 67,
+            "model_only": 33,
+            "other_only": 16
+          },
+          "training_mode": {
+            "different_winners": 239,
+            "model_only": 61,
+            "other_only": 173
+          },
+          "uniform": {
+            "different_winners": 17,
+            "model_only": 10,
+            "other_only": 3
+          }
+        },
+        "largest_recording": 129,
+        "leave_one_file": {
+          "accuracy": [
+            0.7936507936507936,
+            0.8193473193473193
+          ],
+          "clock": [
+            0.011961722488038284,
+            0.02662037037037046
+          ],
+          "nominal": [
+            -0.13882618510158007,
+            -0.10023310023310028
+          ],
+          "slot_macro": [
+            0.561143400226633,
+            0.7411821355483328
+          ]
+        },
+        "recording_weight_concentration": 11.111520020733446
+      },
+      "first_day": {
+        "foreign_offsets": [
+          0.0,
+          0.3105670217266937,
+          9.336354848067117,
+          1.3108804271490841,
+          11.502006535551304
+        ],
+        "initial_ols": [
+          0.0,
+          0.3999999999999999,
+          6.6,
+          -1.9999999999999996,
+          8.0
+        ],
+        "peaks": [
+          0,
+          -6,
+          2,
+          -9,
+          -6,
+          2,
+          -7,
+          9,
+          -1,
+          -10
+        ],
+        "reuse_clocks": [
+          0.0,
+          1.0,
+          -1.4,
+          -1.8,
+          -1.8
+        ],
+        "reuse_peaks": [
+          -1,
+          2,
+          2,
+          1,
+          2,
+          3,
+          3,
+          0,
+          1,
+          0
+        ],
+        "train_counts": [
+          153,
+          19,
+          282,
+          58
+        ]
+      },
+      "verification": {
+        "accuracy_ci": {
+          "call": [
+            0.7446325405503917,
+            0.8615827769217599
+          ],
+          "recording": [
+            0.6546309450091832,
+            0.8415047222576806
+          ]
+        },
+        "candidates": 3704,
+        "checks": {
+          "accuracy": true,
+          "call_interval": false,
+          "complete": true,
+          "day_wins": false,
+          "gain": false,
+          "macro": true,
+          "recording_interval": false,
+          "reverse_loss": true,
+          "swap_loss": true
+        },
+        "clock_advantage": false,
+        "cm": [
+          [
+            60,
+            4,
+            2,
+            0
+          ],
+          [
+            0,
+            0,
+            0,
+            0
+          ],
+          [
+            38,
+            35,
+            684,
+            100
+          ],
+          [
+            1,
+            0,
+            1,
+            1
+          ]
+        ],
+        "correct": {
+          "adaptive": 745,
+          "body20": 572,
+          "central0": 354,
+          "central10": 616,
+          "central2": 559,
+          "central20": 552,
+          "central5": 535,
+          "contrast": 721,
+          "deranged": 279,
+          "fixed_center": 351,
+          "fixed_peak1": 482,
+          "fixed_peak2": 570,
+          "fixed_peak3": 580,
+          "fixed_peak5": 548,
+          "fixed_smooth1": 404,
+          "fixed_smooth2": 474,
+          "fixed_smooth3": 487,
+          "foreign": 656,
+          "foreign_clocks": 654,
+          "foreign_geometry": 656,
+          "from_bp01": 677,
+          "from_bp02": 641,
+          "geom_center": 195,
+          "geom_crowded": 257,
+          "geom_far": 198,
+          "geom_high": 165,
+          "geom_isolated": 360,
+          "geom_near": 168,
+          "loudest": 197,
+          "median20": 553,
+          "mixed20": 557,
+          "nearest": 170,
+          "offset_center": 614,
+          "offset_peak1": 694,
+          "offset_peak2": 709,
+          "offset_peak3": 711,
+          "offset_peak5": 725,
+          "offset_smooth1": 669,
+          "offset_smooth2": 721,
+          "offset_smooth3": 724,
+          "peak_clocks": 724,
+          "peak_pairs": 724,
+          "reuse_clocks": 741,
+          "reuse_pairs": 740,
+          "reverse": 216,
+          "shuffled_fit": 728,
+          "slot_0": 66,
+          "slot_1": 0,
+          "slot_2": 857,
+          "slot_3": 3,
+          "training_mode": 857,
+          "uniform": 738
+        },
+        "day_wins": 0,
+        "decision": "STOP",
+        "decisions_compared": 34262,
+        "files": 15,
+        "macro": 0.6801857548648681,
+        "max_abs_error": 1.4288860095135192e-09,
+        "min_winning_margin": 1.1048841916966312e-05,
+        "n": 926,
+        "paired": {
+          "all_controls": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.9254859611231101,
+              "ci": [
+                -0.1914136212624585,
+                -0.03632179607482454
+              ],
+              "margin": -0.12095032397408201,
+              "rival": "slot_2"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.8638245008769158,
+              "ci": [
+                -0.20579461814790162,
+                -0.02295678601681203
+              ],
+              "margin": -0.11131011203582863,
+              "rival": "slot_2"
+            }
+          },
+          "clock": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.7829373650107991,
+              "ci": [
+                -0.015000133976420162,
+                0.03301898962166786
+              ],
+              "margin": 0.021598272138228958,
+              "rival": "offset_peak5"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.7678932055864052,
+              "ci": [
+                -0.10027111939311184,
+                0.020606715110587058
+              ],
+              "margin": -0.015378816745318047,
+              "rival": "offset_peak3"
+            }
+          },
+          "foreign": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.7084233261339092,
+              "ci": [
+                0.05647773550530493,
+                0.1440113210264249
+              ],
+              "margin": 0.09611231101511886,
+              "rival": "foreign"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.6997103540455115,
+              "ci": [
+                -0.04795010109123772,
+                0.13379963267972866
+              ],
+              "margin": 0.052804034795575605,
+              "rival": "foreign"
+            }
+          },
+          "from_others": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.7311015118790497,
+              "ci": [
+                0.04441994241117375,
+                0.10874017435466131
+              ],
+              "margin": 0.07343412526997839,
+              "rival": "from_bp01"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.6906995243537309,
+              "ci": [
+                -0.03971033113435076,
+                0.11067914132424592
+              ],
+              "margin": 0.06181486448735618,
+              "rival": "from_bp02"
+            }
+          },
+          "geometry_only": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.38876889848812096,
+              "ci": [
+                0.26812157862124547,
+                0.5346092500607478
+              ],
+              "margin": 0.41576673866090713,
+              "rival": "geom_isolated"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.3861974012950444,
+              "ci": [
+                0.24885004031509128,
+                0.4764627436722463
+              ],
+              "margin": 0.36631698754604275,
+              "rival": "geom_isolated"
+            }
+          },
+          "learned": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.7786177105831533,
+              "ci": [
+                0.005649717514124242,
+                0.04321608040200997
+              ],
+              "margin": 0.02591792656587477,
+              "rival": "contrast"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.7461602832335641,
+              "ci": [
+                -0.023178052614331934,
+                0.03155840517148245
+              ],
+              "margin": 0.006354105607523031,
+              "rival": "contrast"
+            }
+          },
+          "no_slot": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.6652267818574514,
+              "ci": [
+                0.06040251843976335,
+                0.1982922706877648
+              ],
+              "margin": 0.13930885529157666,
+              "rival": "central10"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.6890287516758634,
+              "ci": [
+                -0.05547010255267414,
+                0.15943487015380553
+              ],
+              "margin": 0.06348563716522371,
+              "rival": "central10"
+            }
+          },
+          "nominal": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.9254859611231101,
+              "ci": [
+                -0.1914136212624585,
+                -0.03632179607482454
+              ],
+              "margin": -0.12095032397408201,
+              "rival": "slot_2"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.8638245008769158,
+              "ci": [
+                -0.20578442379316741,
+                -0.014121842295945562
+              ],
+              "margin": -0.11131011203582863,
+              "rival": "slot_2"
+            }
+          },
+          "outside_offsets": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.7062634989200864,
+              "ci": [
+                0.07835811759030503,
+                0.12074577230054129
+              ],
+              "margin": 0.09827213822894165,
+              "rival": "foreign_clocks"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.7031614736832988,
+              "ci": [
+                -0.03798827607479186,
+                0.10480852805824294
+              ],
+              "margin": 0.04935291515778828,
+              "rival": "foreign_clocks"
+            }
+          },
+          "outside_parameters": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.7084233261339092,
+              "ci": [
+                0.05601645579665774,
+                0.14431250230383771
+              ],
+              "margin": 0.09611231101511886,
+              "rival": "foreign_geometry"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.700260564906685,
+              "ci": [
+                -0.04836471280341937,
+                0.13291472995691567
+              ],
+              "margin": 0.052253823934402144,
+              "rival": "foreign_geometry"
+            }
+          },
+          "peak_clocks": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.7818574514038877,
+              "ci": [
+                -0.010234360948970705,
+                0.05656114633686987
+              ],
+              "margin": 0.022678185745140356,
+              "rival": "peak_clocks"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.7329831207273807,
+              "ci": [
+                -0.004739830282990834,
+                0.0457871497629678
+              ],
+              "margin": 0.019531268113706424,
+              "rival": "peak_clocks"
+            }
+          },
+          "peak_pairs": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.7818574514038877,
+              "ci": [
+                -0.0037429663803610893,
+                0.047813034119889374
+              ],
+              "margin": 0.022678185745140356,
+              "rival": "peak_pairs"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.7326703995509891,
+              "ci": [
+                -0.0006658823756743537,
+                0.04077703539414701
+              ],
+              "margin": 0.019843989290098007,
+              "rival": "peak_pairs"
+            }
+          },
+          "reuse_clocks": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.8002159827213823,
+              "ci": [
+                -0.011970671915836858,
+                0.016008680311587344
+              ],
+              "margin": 0.004319654427645814,
+              "rival": "reuse_clocks"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.7530465524108222,
+              "ci": [
+                -0.012228889837567985,
+                0.010145046613820569
+              ],
+              "margin": -0.0005321635697350668,
+              "rival": "reuse_clocks"
+            }
+          },
+          "reuse_pairs": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.7991360691144709,
+              "ci": [
+                -0.008989270169045493,
+                0.017838431035684135
+              ],
+              "margin": 0.005399568034557212,
+              "rival": "reuse_pairs"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.7514818182620286,
+              "ci": [
+                -0.009824537705267176,
+                0.011899274484457443
+              ],
+              "margin": 0.0010325705790584783,
+              "rival": "reuse_pairs"
+            }
+          },
+          "shuffled_fit": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.7861771058315334,
+              "ci": [
+                0.0012391573729864103,
+                0.03414123362122067
+              ],
+              "margin": 0.018358531317494653,
+              "rival": "shuffled_fit"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.7339352756005585,
+              "ci": [
+                0.004006390122601802,
+                0.032672984889049496
+              ],
+              "margin": 0.018579113240528633,
+              "rival": "shuffled_fit"
+            }
+          },
+          "training_mode": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.9254859611231101,
+              "ci": [
+                -0.1914136212624585,
+                -0.03632179607482454
+              ],
+              "margin": -0.12095032397408201,
+              "rival": "training_mode"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.8638245008769158,
+              "ci": [
+                -0.20578442379316741,
+                -0.013420256841527482
+              ],
+              "margin": -0.11131011203582863,
+              "rival": "training_mode"
+            }
+          },
+          "uniform": {
+            "call": {
+              "accuracy": 0.8045356371490281,
+              "best": 0.796976241900648,
+              "ci": [
+                -0.0012515644555695093,
+                0.014957398171238506
+              ],
+              "margin": 0.0075593952483801186,
+              "rival": "uniform"
+            },
+            "recording": {
+              "accuracy": 0.7525143888410871,
+              "best": 0.7483241683351413,
+              "ci": [
+                -0.0033331415219638753,
+                0.011617790536258358
+              ],
+              "margin": 0.004190220505945863,
+              "rival": "uniform"
+            }
+          }
+        }
+      }
+    }
+  }
+}

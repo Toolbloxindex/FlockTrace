@@ -1,0 +1,18 @@
+{
+  "bench/crosswalk.npz": "6cdb21de020db15013da64f1ec0eaf78992c5eed3445d78cae2fbbfbfba8a236",
+  "calibrate/PROTOCOL.md": "21d889167f341f68ebbcc02a03943d6b206b54e561d386112db634bca7ba68b2",
+  "calibrate/bp01.reference.npy": "2f6cf700176fd8d9d88802a9c19f9046222c5dcdc8ccccecc8a2634cc4f46f16",
+  "calibrate/bp01.result.json": "ba5175cb6b1e9eec09b93ba995c9d83620bd0849e8cf58367762a5ff0574ead6",
+  "calibrate/bp02.reference.npy": "f9cdd1977c9609cfe59dd106d012e7f9b4d4d9740e5031fd1856e8d039c36fa2",
+  "calibrate/bp02.result.json": "0c900d2d92bff0bbae520f4b192bb9f3b445c7d423f0ff8ac3f391e2412162a7",
+  "calibrate/bp05.reference.npy": "41ffc56a034f465a293bab99826db4b94575445897ba8de42f5b7cc5b4929013",
+  "calibrate/bp05.result.json": "fe4ad68bc2edc4683228ab632425429ea31b6a032c7c0660f8163fb70eb31f4b",
+  "calibrate/forecasts/bp01.output.npz": "c3f18e90da7633ab424ab1e439f1c80197994e6be0c2fafc0f421492061cd7ff",
+  "calibrate/forecasts/bp02.output.npz": "4ef86985209954200d504975e813aaabedae11c12419530acc122825d0b32d88",
+  "calibrate/forecasts/bp05.output.npz": "06fad79d9914f291b1f749c7fb2c2b8b42c102ca23dcdd112388fef025c32b23",
+  "calibrate/forecasts/configuration.json": "7ace8ae3ef58eb668864cf8935c42d5067c57b35549c3eaa9b6e80ac505cb605",
+  "calibrate/inputs/bp01.npz": "6a8f449f67a59246f4192bbda268084f560367730176f0a45269fba261dc8f6b",
+  "calibrate/inputs/bp02.npz": "3cb61be702c66eab20b13441210ec90580a370f692fe34f6f4b2d6819b394d67",
+  "calibrate/inputs/bp05.npz": "f5ee88a30dd5075880d3bdcc3cbe3961c980c78c0bff078a5203a166a9776b56",
+  "calibrate/predictions.json": "6902bd0744c2844ec826e780dfe23344dd9afb4c77c00ed64572cba9e5b270a8"
+}
