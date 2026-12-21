@@ -1,0 +1,144 @@
+{
+  "files": [
+    {
+      "changed": false,
+      "name": "v33da-00000.parquet",
+      "sha256": "08b9021f6a23a060eb3bbef044790b35c568de518f1de205ef9e239b62455aac",
+      "size": 9972719
+    },
+    {
+      "changed": false,
+      "name": "v33da-00001.parquet",
+      "sha256": "31ecac261d27a74e7b4a9e5276c1ae3503c656569ed21df0eef59d7f2bdbb8e6",
+      "size": 9703003
+    },
+    {
+      "changed": false,
+      "name": "v33da-00002.parquet",
+      "sha256": "79dda94a4314ef4aab3272dd27d0684dcd8efd157a7afb393eaee4f784aadbd0",
+      "size": 9549263
+    },
+    {
+      "changed": false,
+      "name": "v33da-00003.parquet",
+      "sha256": "2bdb4cb4771485916c624de785d4bf66e566cffeaf94da0c6da89f0b8a763bed",
+      "size": 9964742
+    },
+    {
+      "changed": false,
+      "name": "v33da-00004.parquet",
+      "sha256": "7cc83e18c75e4b5be5815a6861e2f0d3780e95f41fff9cc42a915d50604d1dd2",
+      "size": 9855533
+    },
+    {
+      "changed": false,
+      "name": "v33da-00005.parquet",
+      "sha256": "ebc2726dcfd440276b4faf154cd72b6bde54280aae1e5174e59af2c6c2d98ac3",
+      "size": 9264048
+    },
+    {
+      "changed": false,
+      "name": "v33da-00006.parquet",
+      "sha256": "a4e5a9d15c89dcca61af7889264ec42913ff43ee85fc6fb0391b9e096fadf52e",
+      "size": 9149458
+    },
+    {
+      "changed": false,
+      "name": "v33da-00007.parquet",
+      "sha256": "f202e76a1d5ea63149b0b3c0528f9302832f42bdfe54bf01b055d87b69f6b690",
+      "size": 9439792
+    },
+    {
+      "changed": false,
+      "name": "v33da-00008.parquet",
+      "sha256": "728c89d83a7ca06c4c0b586c46defac3911a1cd75e4dc761d250ddcf34e16645",
+      "size": 9546991
+    },
+    {
+      "changed": false,
+      "name": "v33da-00009.parquet",
+      "sha256": "62be196899f5b7fbb8b53c465d47a2ae7b0cdf95f972da3cb42d124402721e73",
+      "size": 9584691
+    },
+    {
+      "changed": false,
+      "name": "v33da-00010.parquet",
+      "sha256": "fe45009e7de78302bbd5c9e2f3aea5bd8f683aa746e4c6b45df7adb613a69ac9",
+      "size": 8817532
+    },
+    {
+      "changed": false,
+      "name": "v33da-00011.parquet",
+      "sha256": "ca712c7f045cfe72be83015b7b0e2f56089713fb818b9f7b5e4bfd6b2c66ca1d",
+      "size": 8115680
+    },
+    {
+      "changed": false,
+      "name": "v33da-00012.parquet",
+      "sha256": "04c7af53f3279da3c48540a5688aaa90ea07a49eb7f6ab7283a43f085c5ebb5c",
+      "size": 8230560
+    },
+    {
+      "changed": false,
+      "name": "v33da-00013.parquet",
+      "sha256": "026ef093ffb9cc669188ab19bcb71317e4771aad8c1c3bb40b18e3e1f7b9123e",
+      "size": 8298225
+    },
+    {
+      "changed": false,
+      "name": "v33da-00014.parquet",
+      "sha256": "51d0af6c6c78ef2d694560585e096519e49ff4c398a7fa9fd2a26832066f5c62",
+      "size": 8199565
+    },
+    {
+      "changed": false,
+      "name": "v33da-00015.parquet",
+      "sha256": "2bd363ea064be44c32a3024d9f97e14578ac64e8dea63f88bd6c7d1ae2f1e5ed",
+      "size": 7914450
+    },
+    {
+      "changed": false,
+      "name": "v33da-00016.parquet",
+      "sha256": "5123831c5e8e4036353c2319418e72f021b4e5208ff6f6cde1eb2f56879ead27",
+      "size": 8533793
+    },
+    {
+      "changed": false,
+      "name": "v33da-00017.parquet",
+      "sha256": "aad9e54928d27ebd4b70fefda69619f4901343a088666e23ed4ee95cfa5480b6",
+      "size": 8599665
+    },
+    {
+      "changed": true,
+      "name": "v33da-00018.parquet",
+      "sha256": "77698eea4abf0156b004084b301aed61777ac27fd4e21138e98b17352e251f9d",
+      "size": 9725539
+    },
+    {
+      "changed": true,
+      "name": "v33da-00019.parquet",
+      "sha256": "dbce6d0256fba55a74c07d6ed41e8fa66173c0e5797ea5c8946513c0f904502a",
+      "size": 9774223
+    },
+    {
+      "changed": true,
+      "name": "v33da-00020.parquet",
+      "sha256": "39cb0d0be41642699ef688c249080f2e40d48786298b709bb3b38af5fe7d9e50",
+      "size": 9556463
+    },
+    {
+      "changed": true,
+      "name": "v33da-00021.parquet",
+      "sha256": "6fd0617f7d1d7152f12b729abd207c15d2c1fb62524c84e4f81bc9fad308db67",
+      "size": 8989385
+    },
+    {
+      "changed": true,
+      "name": "v33da-00022.parquet",
+      "sha256": "dc1f1666421c2d580708406db7fab42617e49e79d7ca29c719106b5f2d78532f",
+      "size": 3850927
+    }
+  ],
+  "revision": "ece7b1ba74437972cce1578f32d0d1efd3518c46",
+  "source": "https://huggingface.co/datasets/songbirdini/v33da"
+}

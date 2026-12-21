@@ -1,0 +1,66 @@
+{
+  "columns": [
+    "id",
+    "experiment",
+    "date",
+    "video_stem",
+    "bird_name",
+    "bird_color",
+    "vocalizer_idx",
+    "n_frames",
+    "keypoints_3d",
+    "keypoints_2d_top",
+    "keypoints_2d_back",
+    "audio",
+    "audio_path",
+    "accelerometer",
+    "accelerometer_path",
+    "video_path",
+    "radio_frq",
+    "radio_thetaS",
+    "radio_thetaA",
+    "radio_thetaB",
+    "radio_thetaC",
+    "radio_thetaD",
+    "radio_phiA",
+    "radio_phiB",
+    "radio_phiC",
+    "radio_phiD",
+    "radio_phiM",
+    "radio_powRA",
+    "radio_powRB",
+    "radio_powRC",
+    "radio_powRD",
+    "radio_powRM",
+    "radio_powNA",
+    "radio_powNB",
+    "radio_powNC",
+    "radio_powND",
+    "radio_powNM"
+  ],
+  "file": "03a76b19abae68dc4d17b7c1da73ea067ce908ca2681aa5c5b9dc750caab08f3",
+  "revisions": {
+    "before": {
+      "different": {
+        "bird_color": 16,
+        "vocalizer_idx": 16
+      },
+      "n": 100,
+      "same_slot": {
+        "juvExpBP01": 34,
+        "juvExpBP02": 33,
+        "juvExpBP05": 17
+      }
+    },
+    "current": {
+      "different": {},
+      "n": 100,
+      "same_slot": {
+        "juvExpBP01": 34,
+        "juvExpBP02": 33,
+        "juvExpBP05": 33
+      }
+    }
+  },
+  "sample": "119b59088cba9b4b873a081152d7bb8bacb21f65"
+}

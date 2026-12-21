@@ -1,0 +1,105 @@
+{
+  "before": "ece7b1ba74437972cce1578f32d0d1efd3518c46",
+  "changes": {
+    "bird_color": 3689,
+    "vocalizer_idx": 3689
+  },
+  "current": "d8c4d256864474d1d58810c25ac9c9c4b01d8db2",
+  "different": 3689,
+  "fields": {
+    "accelerometer": 33625,
+    "accelerometer_path": 33625,
+    "audio": 33625,
+    "audio_path": 33625,
+    "bird_color": 33625,
+    "bird_name": 33625,
+    "date": 33625,
+    "experiment": 33625,
+    "id": 33625,
+    "keypoints_2d_back": 33625,
+    "keypoints_2d_top": 33625,
+    "keypoints_3d": 33625,
+    "n_frames": 33625,
+    "radio_frq": 33625,
+    "radio_phiA": 33625,
+    "radio_phiB": 33625,
+    "radio_phiC": 33625,
+    "radio_phiD": 33625,
+    "radio_phiM": 33625,
+    "radio_powNA": 33625,
+    "radio_powNB": 33625,
+    "radio_powNC": 33625,
+    "radio_powND": 33625,
+    "radio_powNM": 33625,
+    "radio_powRA": 33625,
+    "radio_powRB": 33625,
+    "radio_powRC": 33625,
+    "radio_powRD": 33625,
+    "radio_powRM": 33625,
+    "radio_thetaA": 33625,
+    "radio_thetaB": 33625,
+    "radio_thetaC": 33625,
+    "radio_thetaD": 33625,
+    "radio_thetaS": 33625,
+    "video_path": 33625,
+    "video_stem": 33625,
+    "vocalizer_idx": 33625
+  },
+  "outcomes": {
+    "1": {
+      "body": [
+        511,
+        511
+      ],
+      "body_n": 711,
+      "changed": 0,
+      "n": 8307,
+      "sealed": [
+        6237,
+        6237
+      ]
+    },
+    "2": {
+      "body": [
+        67,
+        67
+      ],
+      "body_n": 72,
+      "changed": 0,
+      "n": 3830,
+      "sealed": [
+        3349,
+        3349
+      ]
+    },
+    "5": {
+      "body": [
+        38,
+        25
+      ],
+      "body_n": 51,
+      "changed": 860,
+      "n": 926,
+      "sealed": [
+        161,
+        745
+      ]
+    }
+  },
+  "rows": 33625,
+  "sha256": "2a20d0d2aa303ad986ea9db18b5f87a763796df7d86c9a6bb2627bf9ca3ac65a",
+  "swaps": {
+    "juvExpBP05/juv1/yellow/2 -> juvExpBP05/juv1/brown/3": 56,
+    "juvExpBP05/juv2/brown/3 -> juvExpBP05/juv2/yellow/2": 3633
+  },
+  "unchanged": {
+    "juvExpBP01/b14o14_j/blue/3": 5735,
+    "juvExpBP01/b14p13_m/red/0": 3963,
+    "juvExpBP01/b14p2_f/peach/1": 2277,
+    "juvExpBP01/b15o13_j/white/2": 4244,
+    "juvExpBP02/JU3a/blue/2": 4923,
+    "juvExpBP02/JU3c/peach/1": 4589,
+    "juvExpBP02/b14k7_m/red/0": 2065,
+    "juvExpBP05/b16k1_m/purple/0": 2140
+  }
+}

@@ -1,0 +1,7 @@
+# Scope fixed before measuring new pixel scores
+
+The published paired summaries and examples of the measured tables were visible beforehand. This audit reproduces ranks and conditional permutations from those tables. It adds a caller-free test without RGB conversion, daily background subtraction, smoothing by a Gaussian or loader boxes.
+
+Read raw Y at the protocol frame. Use a 4-pixel lattice, measuring edge energy as the sum of absolute two-sided horizontal and vertical differences at ±2 pixels, capped at 80. Average over a square of lattice points extending 24 pixels in either direction around each landmark. Average the five landmarks available within each track, weight tracks and clips equally, and rank the true frame against the other eleven. Compare the declared origins to treating points as unshifted composite coordinates. Use common full-image support for this contrast and all 8-pixel translations within ±96 pixels in each coordinate of the declared origin. Retain all possible tracks, record any omissions and do not give credit for border clipping.
+
+Report same-day maxima descriptively and also choose shifts on the other two dates only. Test a strong displaced rival at least 64 pixels from the declared origin as well as unconstrained shifts. This is exploratory replication of approximate spatial association only. No temporal offset, individual identity, loader crop implementation, caller label or upstream experimental claim can be verified here.
