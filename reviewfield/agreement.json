@@ -1,0 +1,48 @@
+{
+  "bp02": {
+    "checks": {
+      "complete": true,
+      "days": true,
+      "edge": false,
+      "per_file": true,
+      "positive": false,
+      "raw": false,
+      "reverse": true,
+      "shift": false
+    },
+    "clock_max_error_us": 0.49937499613239567,
+    "coordinate_max_error_mm": 0.0049999999999954525,
+    "days_checked": 3,
+    "decision": "STOP",
+    "different_valid_winners": 1,
+    "intervals_checked": 10,
+    "method_totals_checked": 304,
+    "n": 1820,
+    "per_window_totals_checked": 23978,
+    "result_sha256": "c3f5d387e60adf9933e1a4f466c2edc7c967f555f5d4e1eb8d6d3b53c2408725",
+    "windows": 631
+  },
+  "pilot": {
+    "checks": {
+      "complete": true,
+      "days": true,
+      "edge": true,
+      "per_file": true,
+      "positive": true,
+      "raw": true,
+      "reverse": true,
+      "shift": true
+    },
+    "clock_max_error_us": 0.49937499602137336,
+    "coordinate_max_error_mm": 0.004997558593743179,
+    "days_checked": 3,
+    "decision": "GO",
+    "different_valid_winners": 0,
+    "intervals_checked": 10,
+    "method_totals_checked": 304,
+    "n": 524,
+    "per_window_totals_checked": 6004,
+    "result_sha256": "aa20d2f5a6eb39da8e36241a8e7404a442ae55133803f5990ed6c24e8760defa",
+    "windows": 158
+  }
+}

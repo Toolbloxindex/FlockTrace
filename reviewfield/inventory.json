@@ -1,0 +1,134 @@
+{
+  "bp02": {
+    "ambiguous_anchor_ties": 0,
+    "appearances": 2595,
+    "distinct_seconds": 1902.5837761770322,
+    "duration": {
+      "max": 0.5800018310546875,
+      "mean": 0.13365974842192052,
+      "median": 0.11199951171875,
+      "min": 0.04000091552734375,
+      "n": 1820
+    },
+    "files": 113,
+    "frame_length_checks": 1820,
+    "frame_midpoint_checks": 2451,
+    "frames": {
+      "max": 30,
+      "mean": 9.287912087912089,
+      "median": 8.0,
+      "min": 4,
+      "n": 1820
+    },
+    "gap": {
+      "max": 1.7849998474121094,
+      "mean": 0.7882142241184528,
+      "median": 0.7089996337890625,
+      "min": 0.201995849609375,
+      "n": 1820
+    },
+    "max_motion": {
+      "max": 101.58444213277343,
+      "mean": 7.880645474070329,
+      "median": 4.325257847759532,
+      "min": 0.0777404140637767,
+      "n": 1820
+    },
+    "motion_over_75": 2,
+    "n": 1820,
+    "origins_us": {
+      "max": 0.6400000001072215,
+      "mean": -0.4092472157609279,
+      "median": 0.6400000001072215,
+      "min": -40.320000000093614,
+      "n": 631
+    },
+    "outside_75": 0,
+    "outside_grid": 29,
+    "prior_window_overlap": 258,
+    "repeated_targets": 647,
+    "targets_per_window": {
+      "max": 12,
+      "mean": 2.884310618066561,
+      "median": 2.0,
+      "min": 1,
+      "n": 631
+    },
+    "temporal_intersections": 0,
+    "total_seconds": 2579.16952576,
+    "window_seconds": {
+      "max": 4.30997504,
+      "mean": 4.087431895023772,
+      "median": 4.08498176,
+      "min": 2.4139776,
+      "n": 631
+    },
+    "windows": 631
+  },
+  "pilot": {
+    "ambiguous_anchor_ties": 0,
+    "appearances": 720,
+    "distinct_seconds": 475.1966564489591,
+    "duration": {
+      "max": 0.47100019454956055,
+      "mean": 0.1169291596205635,
+      "median": 0.09799957275390625,
+      "min": 0.048999786376953125,
+      "n": 524
+    },
+    "files": 26,
+    "frame_length_checks": 524,
+    "frame_midpoint_checks": 682,
+    "frames": {
+      "max": 25,
+      "mean": 8.501908396946565,
+      "median": 8.0,
+      "min": 5,
+      "n": 524
+    },
+    "gap": {
+      "max": 1.7750015258789062,
+      "mean": 0.7914889971547909,
+      "median": 0.7165069580078125,
+      "min": 0.20000076293945312,
+      "n": 524
+    },
+    "max_motion": {
+      "max": 64.3897128463545,
+      "mean": 7.286754079691172,
+      "median": 3.807411629892256,
+      "min": 0.12268315402868042,
+      "n": 524
+    },
+    "motion_over_75": 0,
+    "n": 524,
+    "origins_us": {
+      "max": 0.6400000001072215,
+      "mean": 0.23880022856183927,
+      "median": 0.6400000001072215,
+      "min": -35.19237060545244,
+      "n": 158
+    },
+    "outside_75": 0,
+    "outside_grid": 0,
+    "prior_window_overlap": 65,
+    "repeated_targets": 167,
+    "targets_per_window": {
+      "max": 13,
+      "mean": 3.3164556962025316,
+      "median": 3.0,
+      "min": 1,
+      "n": 158
+    },
+    "temporal_intersections": 0,
+    "total_seconds": 641.06856448,
+    "window_seconds": {
+      "max": 4.29797376,
+      "mean": 4.0573959777215185,
+      "median": 4.0824832,
+      "min": 2.0324352,
+      "n": 158
+    },
+    "windows": 158
+  }
+}

@@ -1,0 +1,4817 @@
+{
+  "bp02": {
+    "conflicts": 0,
+    "days": {
+      "2022-05-24": {
+        "counts": {
+          "boost_field": 186,
+          "boost_peak": 129,
+          "boost_phase": 160,
+          "boost_posterior": 200,
+          "boost_prior": 25,
+          "boost_window": 172,
+          "delayed_field": 155,
+          "delayed_peak": 124,
+          "delayed_phase": 152,
+          "delayed_posterior": 189,
+          "delayed_prior": 20,
+          "delayed_window": 176,
+          "flux_field": 33,
+          "flux_peak": 25,
+          "flux_phase": 34,
+          "flux_posterior": 34,
+          "flux_prior": 2,
+          "flux_window": 44,
+          "intensity_field": 104,
+          "intensity_peak": 76,
+          "intensity_phase": 96,
+          "intensity_posterior": 127,
+          "intensity_prior": 11,
+          "intensity_window": 114,
+          "learn_field": 184,
+          "learn_peak": 141,
+          "learn_phase": 178,
+          "learn_posterior": 215,
+          "learn_prior": 21,
+          "learn_window": 181,
+          "phase_field": 108,
+          "phase_peak": 80,
+          "phase_phase": 97,
+          "phase_posterior": 122,
+          "phase_prior": 13,
+          "phase_window": 118,
+          "reverse": 9,
+          "shift": 63
+        },
+        "files": 45,
+        "hit": 184,
+        "hybrid": {
+          "gap": -0.04317548746518102,
+          "name": "learn_posterior",
+          "rate": 0.2994428969359331,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 718,
+        "omit": 0.017241379310344807,
+        "principal": {
+          "gap": -0.02228412256267409,
+          "name": "boost_posterior",
+          "rate": 0.2785515320334262,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.2562674094707521,
+        "windows": 238
+      },
+      "2022-05-25": {
+        "counts": {
+          "boost_field": 152,
+          "boost_peak": 85,
+          "boost_phase": 105,
+          "boost_posterior": 142,
+          "boost_prior": 19,
+          "boost_window": 144,
+          "delayed_field": 132,
+          "delayed_peak": 84,
+          "delayed_phase": 98,
+          "delayed_posterior": 131,
+          "delayed_prior": 17,
+          "delayed_window": 125,
+          "flux_field": 26,
+          "flux_peak": 14,
+          "flux_phase": 16,
+          "flux_posterior": 26,
+          "flux_prior": 7,
+          "flux_window": 25,
+          "intensity_field": 102,
+          "intensity_peak": 62,
+          "intensity_phase": 73,
+          "intensity_posterior": 96,
+          "intensity_prior": 16,
+          "intensity_window": 98,
+          "learn_field": 156,
+          "learn_peak": 93,
+          "learn_phase": 122,
+          "learn_posterior": 155,
+          "learn_prior": 19,
+          "learn_window": 135,
+          "phase_field": 96,
+          "phase_peak": 54,
+          "phase_phase": 69,
+          "phase_posterior": 101,
+          "phase_prior": 8,
+          "phase_window": 90,
+          "reverse": 6,
+          "shift": 59
+        },
+        "files": 40,
+        "hit": 156,
+        "hybrid": {
+          "gap": 0.0015197568389057892,
+          "name": "learn_posterior",
+          "rate": 0.23556231003039513,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 658,
+        "omit": -0.006884681583476798,
+        "principal": {
+          "gap": 0.018237082066869303,
+          "name": "boost_window",
+          "rate": 0.2188449848024316,
+          "ties": [
+            "boost_window"
+          ]
+        },
+        "rate": 0.23708206686930092,
+        "windows": 234
+      },
+      "2022-05-26": {
+        "counts": {
+          "boost_field": 96,
+          "boost_peak": 47,
+          "boost_phase": 66,
+          "boost_posterior": 91,
+          "boost_prior": 32,
+          "boost_window": 92,
+          "delayed_field": 92,
+          "delayed_peak": 45,
+          "delayed_phase": 62,
+          "delayed_posterior": 83,
+          "delayed_prior": 32,
+          "delayed_window": 73,
+          "flux_field": 14,
+          "flux_peak": 8,
+          "flux_phase": 11,
+          "flux_posterior": 18,
+          "flux_prior": 9,
+          "flux_window": 18,
+          "intensity_field": 69,
+          "intensity_peak": 28,
+          "intensity_phase": 40,
+          "intensity_posterior": 64,
+          "intensity_prior": 27,
+          "intensity_window": 48,
+          "learn_field": 99,
+          "learn_peak": 53,
+          "learn_phase": 72,
+          "learn_posterior": 100,
+          "learn_prior": 34,
+          "learn_window": 90,
+          "phase_field": 82,
+          "phase_peak": 38,
+          "phase_phase": 52,
+          "phase_posterior": 81,
+          "phase_prior": 26,
+          "phase_window": 70,
+          "reverse": 7,
+          "shift": 49
+        },
+        "files": 28,
+        "hit": 99,
+        "hybrid": {
+          "gap": -0.002252252252252257,
+          "name": "learn_posterior",
+          "rate": 0.22522522522522523,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 444,
+        "omit": -0.0014534883720930258,
+        "principal": {
+          "gap": 0.01576576576576577,
+          "name": "boost_window",
+          "rate": 0.2072072072072072,
+          "ties": [
+            "boost_window"
+          ]
+        },
+        "rate": 0.22297297297297297,
+        "windows": 159
+      }
+    },
+    "decision": false,
+    "first_hit": [
+      1381,
+      62,
+      49,
+      50,
+      49,
+      36,
+      29,
+      31,
+      31,
+      29,
+      31,
+      21,
+      21
+    ],
+    "lock": {
+      "accuracy": 0.2412087912087912,
+      "accuracy_ci": [
+        0.2125517472315294,
+        0.2708124613073671
+      ],
+      "both": {
+        "ci": [
+          -0.041589184200449686,
+          0.004048641569200784
+        ],
+        "equal": {
+          "gap": -0.02665574054762046,
+          "name": "learn_posterior",
+          "rate": 0.2742354951197352,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "equal_ci": [
+          -0.07018182883076989,
+          0.009315623272883758
+        ],
+        "fixed_ci": [
+          -0.041569120454754416,
+          0.007780133442045973
+        ],
+        "gap": -0.017032967032967056,
+        "leave_max": -0.012707182320442018,
+        "leave_min": -0.022133938706015877,
+        "name": "learn_posterior",
+        "rate": 0.25824175824175827,
+        "ties": [
+          "learn_posterior"
+        ],
+        "wtl": [
+          26,
+          47,
+          40
+        ]
+      },
+      "effective_count": 52.529417361793904,
+      "equal_accuracy": 0.2475797545721148,
+      "equal_accuracy_ci": [
+        0.20573205469602995,
+        0.2926866400033514
+      ],
+      "files": 113,
+      "hybrid": {
+        "ci": [
+          -0.04157090470681501,
+          0.0040722164582294345
+        ],
+        "equal": {
+          "gap": -0.02665574054762046,
+          "name": "learn_posterior",
+          "rate": 0.2742354951197352,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "equal_ci": [
+          -0.07018182883076989,
+          0.009315623272883758
+        ],
+        "fixed_ci": [
+          -0.041569120454754416,
+          0.007780133442045973
+        ],
+        "gap": -0.017032967032967056,
+        "leave_max": -0.012707182320442018,
+        "leave_min": -0.022133938706015877,
+        "name": "learn_posterior",
+        "rate": 0.25824175824175827,
+        "ties": [
+          "learn_posterior"
+        ],
+        "wtl": [
+          26,
+          47,
+          40
+        ]
+      },
+      "largest": 84,
+      "principal": {
+        "ci": [
+          -0.023284568611138298,
+          0.027185962645417547
+        ],
+        "equal": {
+          "gap": 0.009935065543979715,
+          "name": "boost_posterior",
+          "rate": 0.23764468902813504,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "equal_ci": [
+          -0.033788838168697446,
+          0.051719663937614256
+        ],
+        "fixed_ci": [
+          -0.02188060424670044,
+          0.02890869750821062
+        ],
+        "gap": 0.0032967032967033127,
+        "leave_max": 0.0071823204419889375,
+        "leave_min": -0.0022701475595913734,
+        "name": "boost_posterior",
+        "rate": 0.2379120879120879,
+        "ties": [
+          "boost_posterior"
+        ],
+        "wtl": [
+          38,
+          41,
+          34
+        ]
+      },
+      "specific": {
+        "boost_field": {
+          "ci": [
+            -0.010666768292682918,
+            0.01601118991996728
+          ],
+          "gap": 0.0027472527472527375
+        },
+        "learn_peak": {
+          "ci": [
+            0.052718701585499114,
+            0.11620981682490501
+          ],
+          "gap": 0.08351648351648353
+        },
+        "learn_phase": {
+          "ci": [
+            0.004451678723798916,
+            0.06997745678262045
+          ],
+          "gap": 0.03681318681318682
+        },
+        "learn_posterior": {
+          "ci": [
+            -0.041569120454754416,
+            0.007780133442045973
+          ],
+          "gap": -0.017032967032967056
+        }
+      }
+    },
+    "negative": {
+      "reverse": 0.2291208791208791,
+      "shift": 0.14725274725274726
+    },
+    "paired": {
+      "boost_posterior": {
+        "both": 265,
+        "model_only": 174,
+        "neither": 1213,
+        "rival_only": 168
+      },
+      "hybrid": {
+        "both": 322,
+        "model_only": 117,
+        "neither": 1233,
+        "rival_only": 148
+      },
+      "learn_posterior": {
+        "both": 322,
+        "model_only": 117,
+        "neither": 1233,
+        "rival_only": 148
+      },
+      "principal": {
+        "both": 265,
+        "model_only": 174,
+        "neither": 1213,
+        "rival_only": 168
+      }
+    },
+    "parallel": {
+      "accuracy": 0.2412087912087912,
+      "accuracy_ci": [
+        0.2126167906674188,
+        0.27082343927585645
+      ],
+      "both": {
+        "ci": [
+          -0.04166666666666666,
+          0.0036861910629377285
+        ],
+        "equal": {
+          "gap": -0.02665574054762046,
+          "name": "learn_posterior",
+          "rate": 0.2742354951197352,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "equal_ci": [
+          -0.07053170251237723,
+          0.008916526029518416
+        ],
+        "fixed_ci": [
+          -0.04166666666666666,
+          0.007121178804522445
+        ],
+        "gap": -0.017032967032967056,
+        "leave_max": -0.012707182320442018,
+        "leave_min": -0.022133938706015877,
+        "name": "learn_posterior",
+        "rate": 0.25824175824175827,
+        "ties": [
+          "learn_posterior"
+        ],
+        "wtl": [
+          26,
+          47,
+          40
+        ]
+      },
+      "effective_count": 52.529417361793904,
+      "equal_accuracy": 0.2475797545721148,
+      "equal_accuracy_ci": [
+        0.20495212401651397,
+        0.2925261570970937
+      ],
+      "files": 113,
+      "hybrid": {
+        "ci": [
+          -0.04166666666666666,
+          0.0037175874251662725
+        ],
+        "equal": {
+          "gap": -0.02665574054762046,
+          "name": "learn_posterior",
+          "rate": 0.2742354951197352,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "equal_ci": [
+          -0.07053170251237723,
+          0.00893244455786156
+        ],
+        "fixed_ci": [
+          -0.04166666666666666,
+          0.007121178804522445
+        ],
+        "gap": -0.017032967032967056,
+        "leave_max": -0.012707182320442018,
+        "leave_min": -0.022133938706015877,
+        "name": "learn_posterior",
+        "rate": 0.25824175824175827,
+        "ties": [
+          "learn_posterior"
+        ],
+        "wtl": [
+          26,
+          47,
+          40
+        ]
+      },
+      "largest": 84,
+      "principal": {
+        "ci": [
+          -0.023088041597533658,
+          0.02647255953840995
+        ],
+        "equal": {
+          "gap": 0.009935065543979715,
+          "name": "boost_posterior",
+          "rate": 0.23764468902813504,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "equal_ci": [
+          -0.03325412843471327,
+          0.051510772840271606
+        ],
+        "fixed_ci": [
+          -0.021905912721365554,
+          0.0282886200947158
+        ],
+        "gap": 0.0032967032967033127,
+        "leave_max": 0.0071823204419889375,
+        "leave_min": -0.0022701475595913734,
+        "name": "boost_posterior",
+        "rate": 0.2379120879120879,
+        "ties": [
+          "boost_posterior"
+        ],
+        "wtl": [
+          38,
+          41,
+          34
+        ]
+      },
+      "specific": {
+        "boost_field": {
+          "ci": [
+            -0.010830376365110809,
+            0.016093453137700633
+          ],
+          "gap": 0.0027472527472527375
+        },
+        "learn_peak": {
+          "ci": [
+            0.05254887712491369,
+            0.11533019024058368
+          ],
+          "gap": 0.08351648351648353
+        },
+        "learn_phase": {
+          "ci": [
+            0.004257778201523707,
+            0.06895036596167887
+          ],
+          "gap": 0.03681318681318682
+        },
+        "learn_posterior": {
+          "ci": [
+            -0.04166666666666666,
+            0.007121178804522445
+          ],
+          "gap": -0.017032967032967056
+        }
+      }
+    },
+    "strict": {
+      "counts": {
+        "boost_field": 434,
+        "boost_peak": 261,
+        "boost_phase": 331,
+        "boost_posterior": 433,
+        "boost_prior": 76,
+        "boost_window": 408,
+        "delayed_field": 379,
+        "delayed_peak": 253,
+        "delayed_phase": 312,
+        "delayed_posterior": 403,
+        "delayed_prior": 69,
+        "delayed_window": 374,
+        "flux_field": 73,
+        "flux_peak": 47,
+        "flux_phase": 61,
+        "flux_posterior": 78,
+        "flux_prior": 18,
+        "flux_window": 87,
+        "intensity_field": 275,
+        "intensity_peak": 166,
+        "intensity_phase": 209,
+        "intensity_posterior": 287,
+        "intensity_prior": 54,
+        "intensity_window": 260,
+        "learn_field": 439,
+        "learn_peak": 287,
+        "learn_phase": 372,
+        "learn_posterior": 470,
+        "learn_prior": 74,
+        "learn_window": 406,
+        "phase_field": 286,
+        "phase_peak": 172,
+        "phase_phase": 218,
+        "phase_posterior": 304,
+        "phase_prior": 47,
+        "phase_window": 278,
+        "reverse": 22,
+        "shift": 171
+      },
+      "hit": 439,
+      "hybrid": {
+        "gap": -0.017032967032967056,
+        "name": "learn_posterior",
+        "rate": 0.25824175824175827,
+        "ties": [
+          "learn_posterior"
+        ]
+      },
+      "n": 1820,
+      "principal": {
+        "gap": 0.0032967032967033127,
+        "name": "boost_posterior",
+        "rate": 0.2379120879120879,
+        "ties": [
+          "boost_posterior"
+        ]
+      },
+      "rate": 0.2412087912087912
+    },
+    "variants": {
+      "any_closest": {
+        "counts": {
+          "boost_field": 915,
+          "boost_peak": 971,
+          "boost_phase": 986,
+          "boost_posterior": 929,
+          "boost_prior": 468,
+          "boost_window": 1037,
+          "delayed_field": 770,
+          "delayed_peak": 835,
+          "delayed_phase": 846,
+          "delayed_posterior": 813,
+          "delayed_prior": 394,
+          "delayed_window": 878,
+          "flux_field": 180,
+          "flux_peak": 207,
+          "flux_phase": 208,
+          "flux_posterior": 184,
+          "flux_prior": 113,
+          "flux_window": 221,
+          "intensity_field": 564,
+          "intensity_peak": 593,
+          "intensity_phase": 601,
+          "intensity_posterior": 588,
+          "intensity_prior": 322,
+          "intensity_window": 620,
+          "learn_field": 936,
+          "learn_peak": 1009,
+          "learn_phase": 1019,
+          "learn_posterior": 943,
+          "learn_prior": 477,
+          "learn_window": 1043,
+          "phase_field": 554,
+          "phase_peak": 581,
+          "phase_phase": 584,
+          "phase_posterior": 600,
+          "phase_prior": 260,
+          "phase_window": 599,
+          "reverse": 423,
+          "shift": 339
+        },
+        "hit": 936,
+        "hybrid": {
+          "gap": -0.058791208791208804,
+          "name": "learn_window",
+          "rate": 0.573076923076923,
+          "ties": [
+            "learn_window"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": -0.05549450549450552,
+          "name": "boost_window",
+          "rate": 0.5697802197802198,
+          "ties": [
+            "boost_window"
+          ]
+        },
+        "rate": 0.5142857142857142
+      },
+      "broad": {
+        "counts": {
+          "boost_field": 770,
+          "boost_peak": 664,
+          "boost_phase": 710,
+          "boost_posterior": 745,
+          "boost_prior": 193,
+          "boost_window": 837,
+          "delayed_field": 662,
+          "delayed_peak": 584,
+          "delayed_phase": 623,
+          "delayed_posterior": 659,
+          "delayed_prior": 166,
+          "delayed_window": 731,
+          "flux_field": 131,
+          "flux_peak": 136,
+          "flux_phase": 143,
+          "flux_posterior": 136,
+          "flux_prior": 49,
+          "flux_window": 177,
+          "intensity_field": 458,
+          "intensity_peak": 409,
+          "intensity_phase": 434,
+          "intensity_posterior": 473,
+          "intensity_prior": 137,
+          "intensity_window": 502,
+          "learn_field": 800,
+          "learn_peak": 706,
+          "learn_phase": 749,
+          "learn_posterior": 776,
+          "learn_prior": 193,
+          "learn_window": 854,
+          "phase_field": 482,
+          "phase_peak": 416,
+          "phase_phase": 447,
+          "phase_posterior": 509,
+          "phase_prior": 108,
+          "phase_window": 517,
+          "reverse": 133,
+          "shift": 278
+        },
+        "hit": 800,
+        "hybrid": {
+          "gap": -0.029670329670329676,
+          "name": "learn_window",
+          "rate": 0.46923076923076923,
+          "ties": [
+            "learn_window"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": -0.020329670329670313,
+          "name": "boost_window",
+          "rate": 0.45989010989010987,
+          "ties": [
+            "boost_window"
+          ]
+        },
+        "rate": 0.43956043956043955
+      },
+      "budget1": {
+        "counts": {
+          "boost_field": 52,
+          "boost_peak": 34,
+          "boost_phase": 50,
+          "boost_posterior": 60,
+          "boost_prior": 15,
+          "boost_window": 58,
+          "delayed_field": 49,
+          "delayed_peak": 32,
+          "delayed_phase": 43,
+          "delayed_posterior": 55,
+          "delayed_prior": 6,
+          "delayed_window": 56,
+          "flux_field": 2,
+          "flux_peak": 1,
+          "flux_phase": 2,
+          "flux_posterior": 3,
+          "flux_prior": 0,
+          "flux_window": 5,
+          "intensity_field": 20,
+          "intensity_peak": 13,
+          "intensity_phase": 17,
+          "intensity_posterior": 21,
+          "intensity_prior": 2,
+          "intensity_window": 17,
+          "learn_field": 62,
+          "learn_peak": 35,
+          "learn_phase": 52,
+          "learn_posterior": 72,
+          "learn_prior": 9,
+          "learn_window": 60,
+          "phase_field": 14,
+          "phase_peak": 5,
+          "phase_phase": 9,
+          "phase_posterior": 17,
+          "phase_prior": 3,
+          "phase_window": 16,
+          "reverse": 3,
+          "shift": 16
+        },
+        "hit": 62,
+        "hybrid": {
+          "gap": -0.005494505494505496,
+          "name": "learn_posterior",
+          "rate": 0.03956043956043956,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.001098901098901095,
+          "name": "boost_posterior",
+          "rate": 0.03296703296703297,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.03406593406593406
+      },
+      "budget3": {
+        "counts": {
+          "boost_field": 162,
+          "boost_peak": 91,
+          "boost_phase": 121,
+          "boost_posterior": 172,
+          "boost_prior": 34,
+          "boost_window": 145,
+          "delayed_field": 142,
+          "delayed_peak": 87,
+          "delayed_phase": 108,
+          "delayed_posterior": 151,
+          "delayed_prior": 25,
+          "delayed_window": 129,
+          "flux_field": 8,
+          "flux_peak": 6,
+          "flux_phase": 8,
+          "flux_posterior": 12,
+          "flux_prior": 1,
+          "flux_window": 14,
+          "intensity_field": 60,
+          "intensity_peak": 35,
+          "intensity_phase": 45,
+          "intensity_posterior": 58,
+          "intensity_prior": 9,
+          "intensity_window": 54,
+          "learn_field": 161,
+          "learn_peak": 82,
+          "learn_phase": 122,
+          "learn_posterior": 166,
+          "learn_prior": 31,
+          "learn_window": 140,
+          "phase_field": 55,
+          "phase_peak": 29,
+          "phase_phase": 41,
+          "phase_posterior": 62,
+          "phase_prior": 13,
+          "phase_window": 59,
+          "reverse": 9,
+          "shift": 42
+        },
+        "hit": 161,
+        "hybrid": {
+          "gap": -0.0027472527472527375,
+          "name": "learn_posterior",
+          "rate": 0.0912087912087912,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": -0.006043956043956036,
+          "name": "boost_posterior",
+          "rate": 0.0945054945054945,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.08846153846153847
+      },
+      "budget6": {
+        "counts": {
+          "boost_field": 273,
+          "boost_peak": 155,
+          "boost_phase": 204,
+          "boost_posterior": 290,
+          "boost_prior": 54,
+          "boost_window": 255,
+          "delayed_field": 247,
+          "delayed_peak": 158,
+          "delayed_phase": 200,
+          "delayed_posterior": 265,
+          "delayed_prior": 46,
+          "delayed_window": 234,
+          "flux_field": 38,
+          "flux_peak": 24,
+          "flux_phase": 30,
+          "flux_posterior": 39,
+          "flux_prior": 11,
+          "flux_window": 47,
+          "intensity_field": 133,
+          "intensity_peak": 84,
+          "intensity_phase": 103,
+          "intensity_posterior": 140,
+          "intensity_prior": 25,
+          "intensity_window": 122,
+          "learn_field": 275,
+          "learn_peak": 169,
+          "learn_phase": 228,
+          "learn_posterior": 303,
+          "learn_prior": 48,
+          "learn_window": 251,
+          "phase_field": 144,
+          "phase_peak": 84,
+          "phase_phase": 109,
+          "phase_posterior": 153,
+          "phase_prior": 27,
+          "phase_window": 138,
+          "reverse": 14,
+          "shift": 84
+        },
+        "hit": 275,
+        "hybrid": {
+          "gap": -0.015384615384615385,
+          "name": "learn_posterior",
+          "rate": 0.16648351648351647,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": -0.00824175824175824,
+          "name": "boost_posterior",
+          "rate": 0.15934065934065933,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.1510989010989011
+      },
+      "budget9": {
+        "counts": {
+          "boost_field": 364,
+          "boost_peak": 213,
+          "boost_phase": 275,
+          "boost_posterior": 375,
+          "boost_prior": 68,
+          "boost_window": 343,
+          "delayed_field": 340,
+          "delayed_peak": 220,
+          "delayed_phase": 272,
+          "delayed_posterior": 354,
+          "delayed_prior": 65,
+          "delayed_window": 323,
+          "flux_field": 63,
+          "flux_peak": 40,
+          "flux_phase": 50,
+          "flux_posterior": 65,
+          "flux_prior": 16,
+          "flux_window": 73,
+          "intensity_field": 208,
+          "intensity_peak": 127,
+          "intensity_phase": 160,
+          "intensity_posterior": 215,
+          "intensity_prior": 39,
+          "intensity_window": 188,
+          "learn_field": 366,
+          "learn_peak": 227,
+          "learn_phase": 297,
+          "learn_posterior": 394,
+          "learn_prior": 61,
+          "learn_window": 335,
+          "phase_field": 215,
+          "phase_peak": 123,
+          "phase_phase": 158,
+          "phase_posterior": 225,
+          "phase_prior": 34,
+          "phase_window": 203,
+          "reverse": 20,
+          "shift": 129
+        },
+        "hit": 366,
+        "hybrid": {
+          "gap": -0.015384615384615385,
+          "name": "learn_posterior",
+          "rate": 0.2164835164835165,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": -0.0049450549450549275,
+          "name": "boost_posterior",
+          "rate": 0.20604395604395603,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.2010989010989011
+      },
+      "early_20ms": {
+        "counts": {
+          "boost_field": 369,
+          "boost_peak": 231,
+          "boost_phase": 291,
+          "boost_posterior": 377,
+          "boost_prior": 68,
+          "boost_window": 356,
+          "delayed_field": 104,
+          "delayed_peak": 66,
+          "delayed_phase": 83,
+          "delayed_posterior": 106,
+          "delayed_prior": 21,
+          "delayed_window": 127,
+          "flux_field": 49,
+          "flux_peak": 34,
+          "flux_phase": 43,
+          "flux_posterior": 57,
+          "flux_prior": 14,
+          "flux_window": 67,
+          "intensity_field": 213,
+          "intensity_peak": 139,
+          "intensity_phase": 171,
+          "intensity_posterior": 230,
+          "intensity_prior": 41,
+          "intensity_window": 207,
+          "learn_field": 402,
+          "learn_peak": 264,
+          "learn_phase": 346,
+          "learn_posterior": 436,
+          "learn_prior": 72,
+          "learn_window": 369,
+          "phase_field": 233,
+          "phase_peak": 144,
+          "phase_phase": 182,
+          "phase_posterior": 251,
+          "phase_prior": 37,
+          "phase_window": 235,
+          "reverse": 22,
+          "shift": 172
+        },
+        "hit": 402,
+        "hybrid": {
+          "gap": -0.018681318681318698,
+          "name": "learn_posterior",
+          "rate": 0.23956043956043957,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.013736263736263715,
+          "name": "boost_posterior",
+          "rate": 0.20714285714285716,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.22087912087912087
+      },
+      "early_sample": {
+        "counts": {
+          "boost_field": 434,
+          "boost_peak": 261,
+          "boost_phase": 331,
+          "boost_posterior": 433,
+          "boost_prior": 76,
+          "boost_window": 408,
+          "delayed_field": 379,
+          "delayed_peak": 253,
+          "delayed_phase": 312,
+          "delayed_posterior": 403,
+          "delayed_prior": 69,
+          "delayed_window": 374,
+          "flux_field": 73,
+          "flux_peak": 47,
+          "flux_phase": 61,
+          "flux_posterior": 78,
+          "flux_prior": 18,
+          "flux_window": 87,
+          "intensity_field": 275,
+          "intensity_peak": 166,
+          "intensity_phase": 209,
+          "intensity_posterior": 287,
+          "intensity_prior": 54,
+          "intensity_window": 260,
+          "learn_field": 439,
+          "learn_peak": 287,
+          "learn_phase": 372,
+          "learn_posterior": 470,
+          "learn_prior": 74,
+          "learn_window": 406,
+          "phase_field": 286,
+          "phase_peak": 172,
+          "phase_phase": 218,
+          "phase_posterior": 304,
+          "phase_prior": 47,
+          "phase_window": 278,
+          "reverse": 22,
+          "shift": 171
+        },
+        "hit": 439,
+        "hybrid": {
+          "gap": -0.017032967032967056,
+          "name": "learn_posterior",
+          "rate": 0.25824175824175827,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.0032967032967033127,
+          "name": "boost_posterior",
+          "rate": 0.2379120879120879,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.2412087912087912
+      },
+      "early_tick": {
+        "counts": {
+          "boost_field": 424,
+          "boost_peak": 257,
+          "boost_phase": 325,
+          "boost_posterior": 426,
+          "boost_prior": 76,
+          "boost_window": 401,
+          "delayed_field": 329,
+          "delayed_peak": 219,
+          "delayed_phase": 271,
+          "delayed_posterior": 346,
+          "delayed_prior": 65,
+          "delayed_window": 329,
+          "flux_field": 42,
+          "flux_peak": 29,
+          "flux_phase": 35,
+          "flux_posterior": 50,
+          "flux_prior": 14,
+          "flux_window": 56,
+          "intensity_field": 258,
+          "intensity_peak": 158,
+          "intensity_phase": 201,
+          "intensity_posterior": 272,
+          "intensity_prior": 49,
+          "intensity_window": 239,
+          "learn_field": 426,
+          "learn_peak": 280,
+          "learn_phase": 365,
+          "learn_posterior": 462,
+          "learn_prior": 74,
+          "learn_window": 396,
+          "phase_field": 248,
+          "phase_peak": 150,
+          "phase_phase": 187,
+          "phase_posterior": 266,
+          "phase_prior": 41,
+          "phase_window": 243,
+          "reverse": 22,
+          "shift": 174
+        },
+        "hit": 426,
+        "hybrid": {
+          "gap": -0.019780219780219765,
+          "name": "learn_posterior",
+          "rate": 0.25384615384615383,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.0,
+          "name": "boost_posterior",
+          "rate": 0.23406593406593407,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.23406593406593407
+      },
+      "first": {
+        "counts": {
+          "boost_field": 425,
+          "boost_peak": 259,
+          "boost_phase": 334,
+          "boost_posterior": 431,
+          "boost_prior": 79,
+          "boost_window": 400,
+          "delayed_field": 379,
+          "delayed_peak": 253,
+          "delayed_phase": 308,
+          "delayed_posterior": 406,
+          "delayed_prior": 73,
+          "delayed_window": 370,
+          "flux_field": 70,
+          "flux_peak": 48,
+          "flux_phase": 62,
+          "flux_posterior": 80,
+          "flux_prior": 19,
+          "flux_window": 87,
+          "intensity_field": 275,
+          "intensity_peak": 160,
+          "intensity_phase": 207,
+          "intensity_posterior": 289,
+          "intensity_prior": 56,
+          "intensity_window": 262,
+          "learn_field": 438,
+          "learn_peak": 287,
+          "learn_phase": 372,
+          "learn_posterior": 471,
+          "learn_prior": 77,
+          "learn_window": 403,
+          "phase_field": 285,
+          "phase_peak": 174,
+          "phase_phase": 215,
+          "phase_posterior": 296,
+          "phase_prior": 48,
+          "phase_window": 276,
+          "reverse": 23,
+          "shift": 168
+        },
+        "hit": 438,
+        "hybrid": {
+          "gap": -0.01813186813186815,
+          "name": "learn_posterior",
+          "rate": 0.2587912087912088,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.0038461538461538602,
+          "name": "boost_posterior",
+          "rate": 0.2368131868131868,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.24065934065934066
+      },
+      "grace": {
+        "counts": {
+          "boost_field": 786,
+          "boost_peak": 684,
+          "boost_phase": 730,
+          "boost_posterior": 757,
+          "boost_prior": 197,
+          "boost_window": 853,
+          "delayed_field": 715,
+          "delayed_peak": 627,
+          "delayed_phase": 672,
+          "delayed_posterior": 706,
+          "delayed_prior": 177,
+          "delayed_window": 789,
+          "flux_field": 643,
+          "flux_peak": 611,
+          "flux_phase": 659,
+          "flux_posterior": 623,
+          "flux_prior": 168,
+          "flux_window": 743,
+          "intensity_field": 479,
+          "intensity_peak": 425,
+          "intensity_phase": 451,
+          "intensity_posterior": 489,
+          "intensity_prior": 143,
+          "intensity_window": 524,
+          "learn_field": 816,
+          "learn_peak": 721,
+          "learn_phase": 765,
+          "learn_posterior": 788,
+          "learn_prior": 194,
+          "learn_window": 870,
+          "phase_field": 772,
+          "phase_peak": 685,
+          "phase_phase": 741,
+          "phase_posterior": 793,
+          "phase_prior": 172,
+          "phase_window": 843,
+          "reverse": 137,
+          "shift": 349
+        },
+        "hit": 816,
+        "hybrid": {
+          "gap": -0.029670329670329676,
+          "name": "learn_window",
+          "rate": 0.47802197802197804,
+          "ties": [
+            "learn_window"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": -0.020329670329670313,
+          "name": "boost_window",
+          "rate": 0.4686813186813187,
+          "ties": [
+            "boost_window"
+          ]
+        },
+        "rate": 0.44835164835164837
+      },
+      "grace75": {
+        "counts": {
+          "boost_field": 441,
+          "boost_peak": 269,
+          "boost_phase": 339,
+          "boost_posterior": 438,
+          "boost_prior": 77,
+          "boost_window": 414,
+          "delayed_field": 408,
+          "delayed_peak": 276,
+          "delayed_phase": 342,
+          "delayed_posterior": 435,
+          "delayed_prior": 71,
+          "delayed_window": 409,
+          "flux_field": 339,
+          "flux_peak": 252,
+          "flux_phase": 331,
+          "flux_posterior": 386,
+          "flux_prior": 70,
+          "flux_window": 352,
+          "intensity_field": 289,
+          "intensity_peak": 175,
+          "intensity_phase": 222,
+          "intensity_posterior": 299,
+          "intensity_prior": 54,
+          "intensity_window": 271,
+          "learn_field": 446,
+          "learn_peak": 294,
+          "learn_phase": 381,
+          "learn_posterior": 479,
+          "learn_prior": 75,
+          "learn_window": 414,
+          "phase_field": 446,
+          "phase_peak": 282,
+          "phase_phase": 363,
+          "phase_posterior": 465,
+          "phase_prior": 72,
+          "phase_window": 428,
+          "reverse": 22,
+          "shift": 206
+        },
+        "hit": 446,
+        "hybrid": {
+          "gap": -0.01813186813186815,
+          "name": "learn_posterior",
+          "rate": 0.2631868131868132,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": -0.01043956043956043,
+          "name": "phase_posterior",
+          "rate": 0.2554945054945055,
+          "ties": [
+            "phase_posterior"
+          ]
+        },
+        "rate": 0.24505494505494504
+      },
+      "last": {
+        "counts": {
+          "boost_field": 433,
+          "boost_peak": 259,
+          "boost_phase": 341,
+          "boost_posterior": 431,
+          "boost_prior": 76,
+          "boost_window": 401,
+          "delayed_field": 374,
+          "delayed_peak": 251,
+          "delayed_phase": 319,
+          "delayed_posterior": 398,
+          "delayed_prior": 70,
+          "delayed_window": 373,
+          "flux_field": 74,
+          "flux_peak": 48,
+          "flux_phase": 63,
+          "flux_posterior": 78,
+          "flux_prior": 17,
+          "flux_window": 90,
+          "intensity_field": 273,
+          "intensity_peak": 169,
+          "intensity_phase": 217,
+          "intensity_posterior": 292,
+          "intensity_prior": 53,
+          "intensity_window": 261,
+          "learn_field": 439,
+          "learn_peak": 287,
+          "learn_phase": 380,
+          "learn_posterior": 471,
+          "learn_prior": 74,
+          "learn_window": 404,
+          "phase_field": 286,
+          "phase_peak": 178,
+          "phase_phase": 224,
+          "phase_posterior": 301,
+          "phase_prior": 45,
+          "phase_window": 283,
+          "reverse": 22,
+          "shift": 174
+        },
+        "hit": 439,
+        "hybrid": {
+          "gap": -0.017582417582417603,
+          "name": "learn_posterior",
+          "rate": 0.2587912087912088,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.004395604395604408,
+          "name": "boost_posterior",
+          "rate": 0.2368131868131868,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.2412087912087912
+      },
+      "late_20ms": {
+        "counts": {
+          "boost_field": 435,
+          "boost_peak": 264,
+          "boost_phase": 333,
+          "boost_posterior": 431,
+          "boost_prior": 77,
+          "boost_window": 405,
+          "delayed_field": 408,
+          "delayed_peak": 276,
+          "delayed_phase": 342,
+          "delayed_posterior": 435,
+          "delayed_prior": 71,
+          "delayed_window": 409,
+          "flux_field": 333,
+          "flux_peak": 247,
+          "flux_phase": 324,
+          "flux_posterior": 380,
+          "flux_prior": 70,
+          "flux_window": 340,
+          "intensity_field": 286,
+          "intensity_peak": 171,
+          "intensity_phase": 218,
+          "intensity_posterior": 296,
+          "intensity_prior": 54,
+          "intensity_window": 267,
+          "learn_field": 435,
+          "learn_peak": 283,
+          "learn_phase": 368,
+          "learn_posterior": 463,
+          "learn_prior": 74,
+          "learn_window": 400,
+          "phase_field": 438,
+          "phase_peak": 277,
+          "phase_phase": 357,
+          "phase_posterior": 458,
+          "phase_prior": 72,
+          "phase_window": 418,
+          "reverse": 21,
+          "shift": 164
+        },
+        "hit": 435,
+        "hybrid": {
+          "gap": -0.015384615384615358,
+          "name": "learn_posterior",
+          "rate": 0.2543956043956044,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": -0.01263736263736262,
+          "name": "phase_posterior",
+          "rate": 0.25164835164835164,
+          "ties": [
+            "phase_posterior"
+          ]
+        },
+        "rate": 0.23901098901098902
+      },
+      "late_sample": {
+        "counts": {
+          "boost_field": 434,
+          "boost_peak": 261,
+          "boost_phase": 331,
+          "boost_posterior": 433,
+          "boost_prior": 76,
+          "boost_window": 408,
+          "delayed_field": 379,
+          "delayed_peak": 253,
+          "delayed_phase": 312,
+          "delayed_posterior": 403,
+          "delayed_prior": 69,
+          "delayed_window": 374,
+          "flux_field": 74,
+          "flux_peak": 47,
+          "flux_phase": 62,
+          "flux_posterior": 79,
+          "flux_prior": 18,
+          "flux_window": 88,
+          "intensity_field": 275,
+          "intensity_peak": 166,
+          "intensity_phase": 209,
+          "intensity_posterior": 287,
+          "intensity_prior": 54,
+          "intensity_window": 260,
+          "learn_field": 439,
+          "learn_peak": 287,
+          "learn_phase": 372,
+          "learn_posterior": 470,
+          "learn_prior": 74,
+          "learn_window": 406,
+          "phase_field": 286,
+          "phase_peak": 172,
+          "phase_phase": 218,
+          "phase_posterior": 304,
+          "phase_prior": 47,
+          "phase_window": 278,
+          "reverse": 22,
+          "shift": 171
+        },
+        "hit": 439,
+        "hybrid": {
+          "gap": -0.017032967032967056,
+          "name": "learn_posterior",
+          "rate": 0.25824175824175827,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.0032967032967033127,
+          "name": "boost_posterior",
+          "rate": 0.2379120879120879,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.2412087912087912
+      },
+      "late_tick": {
+        "counts": {
+          "boost_field": 433,
+          "boost_peak": 261,
+          "boost_phase": 330,
+          "boost_posterior": 432,
+          "boost_prior": 76,
+          "boost_window": 408,
+          "delayed_field": 392,
+          "delayed_peak": 265,
+          "delayed_phase": 327,
+          "delayed_posterior": 419,
+          "delayed_prior": 69,
+          "delayed_window": 391,
+          "flux_field": 290,
+          "flux_peak": 214,
+          "flux_phase": 279,
+          "flux_posterior": 325,
+          "flux_prior": 66,
+          "flux_window": 300,
+          "intensity_field": 283,
+          "intensity_peak": 170,
+          "intensity_phase": 215,
+          "intensity_posterior": 293,
+          "intensity_prior": 54,
+          "intensity_window": 266,
+          "learn_field": 444,
+          "learn_peak": 293,
+          "learn_phase": 378,
+          "learn_posterior": 475,
+          "learn_prior": 74,
+          "learn_window": 409,
+          "phase_field": 418,
+          "phase_peak": 266,
+          "phase_phase": 340,
+          "phase_posterior": 434,
+          "phase_prior": 71,
+          "phase_window": 394,
+          "reverse": 22,
+          "shift": 170
+        },
+        "hit": 444,
+        "hybrid": {
+          "gap": -0.017032967032967056,
+          "name": "learn_posterior",
+          "rate": 0.260989010989011,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.005494505494505475,
+          "name": "phase_posterior",
+          "rate": 0.23846153846153847,
+          "ties": [
+            "phase_posterior"
+          ]
+        },
+        "rate": 0.24395604395604395
+      },
+      "mean": {
+        "counts": {
+          "boost_field": 432,
+          "boost_peak": 261,
+          "boost_phase": 332,
+          "boost_posterior": 431,
+          "boost_prior": 76,
+          "boost_window": 405,
+          "delayed_field": 377,
+          "delayed_peak": 254,
+          "delayed_phase": 313,
+          "delayed_posterior": 405,
+          "delayed_prior": 69,
+          "delayed_window": 375,
+          "flux_field": 73,
+          "flux_peak": 49,
+          "flux_phase": 63,
+          "flux_posterior": 80,
+          "flux_prior": 18,
+          "flux_window": 89,
+          "intensity_field": 276,
+          "intensity_peak": 167,
+          "intensity_phase": 209,
+          "intensity_posterior": 287,
+          "intensity_prior": 54,
+          "intensity_window": 261,
+          "learn_field": 437,
+          "learn_peak": 288,
+          "learn_phase": 371,
+          "learn_posterior": 469,
+          "learn_prior": 74,
+          "learn_window": 403,
+          "phase_field": 286,
+          "phase_peak": 173,
+          "phase_phase": 217,
+          "phase_posterior": 305,
+          "phase_prior": 47,
+          "phase_window": 279,
+          "reverse": 22,
+          "shift": 172
+        },
+        "hit": 437,
+        "hybrid": {
+          "gap": -0.017582417582417548,
+          "name": "learn_posterior",
+          "rate": 0.25769230769230766,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.0032967032967033127,
+          "name": "boost_posterior",
+          "rate": 0.2368131868131868,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.24010989010989012
+      },
+      "mm100": {
+        "counts": {
+          "boost_field": 586,
+          "boost_peak": 445,
+          "boost_phase": 510,
+          "boost_posterior": 589,
+          "boost_prior": 127,
+          "boost_window": 592,
+          "delayed_field": 499,
+          "delayed_peak": 397,
+          "delayed_phase": 463,
+          "delayed_posterior": 531,
+          "delayed_prior": 110,
+          "delayed_window": 523,
+          "flux_field": 93,
+          "flux_peak": 77,
+          "flux_phase": 91,
+          "flux_posterior": 100,
+          "flux_prior": 26,
+          "flux_window": 125,
+          "intensity_field": 356,
+          "intensity_peak": 270,
+          "intensity_phase": 311,
+          "intensity_posterior": 371,
+          "intensity_prior": 88,
+          "intensity_window": 367,
+          "learn_field": 604,
+          "learn_peak": 472,
+          "learn_phase": 549,
+          "learn_posterior": 615,
+          "learn_prior": 127,
+          "learn_window": 586,
+          "phase_field": 363,
+          "phase_peak": 273,
+          "phase_phase": 315,
+          "phase_posterior": 423,
+          "phase_prior": 68,
+          "phase_window": 377,
+          "reverse": 46,
+          "shift": 219
+        },
+        "hit": 604,
+        "hybrid": {
+          "gap": -0.006043956043956078,
+          "name": "learn_posterior",
+          "rate": 0.33791208791208793,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.00659340659340657,
+          "name": "boost_window",
+          "rate": 0.3252747252747253,
+          "ties": [
+            "boost_window"
+          ]
+        },
+        "rate": 0.33186813186813185
+      },
+      "mm125": {
+        "counts": {
+          "boost_field": 693,
+          "boost_peak": 574,
+          "boost_phase": 626,
+          "boost_posterior": 684,
+          "boost_prior": 167,
+          "boost_window": 723,
+          "delayed_field": 593,
+          "delayed_peak": 506,
+          "delayed_phase": 549,
+          "delayed_posterior": 612,
+          "delayed_prior": 145,
+          "delayed_window": 645,
+          "flux_field": 111,
+          "flux_peak": 113,
+          "flux_phase": 124,
+          "flux_posterior": 123,
+          "flux_prior": 39,
+          "flux_window": 160,
+          "intensity_field": 412,
+          "intensity_peak": 358,
+          "intensity_phase": 382,
+          "intensity_posterior": 440,
+          "intensity_prior": 120,
+          "intensity_window": 443,
+          "learn_field": 710,
+          "learn_peak": 615,
+          "learn_phase": 672,
+          "learn_posterior": 708,
+          "learn_prior": 168,
+          "learn_window": 731,
+          "phase_field": 437,
+          "phase_peak": 356,
+          "phase_phase": 386,
+          "phase_posterior": 473,
+          "phase_prior": 93,
+          "phase_window": 452,
+          "reverse": 82,
+          "shift": 250
+        },
+        "hit": 710,
+        "hybrid": {
+          "gap": -0.011538461538461553,
+          "name": "learn_window",
+          "rate": 0.40164835164835166,
+          "ties": [
+            "learn_window"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": -0.0071428571428571175,
+          "name": "boost_window",
+          "rate": 0.39725274725274723,
+          "ties": [
+            "boost_window"
+          ]
+        },
+        "rate": 0.3901098901098901
+      },
+      "mm200": {
+        "counts": {
+          "boost_field": 865,
+          "boost_peak": 805,
+          "boost_phase": 854,
+          "boost_posterior": 842,
+          "boost_prior": 283,
+          "boost_window": 962,
+          "delayed_field": 739,
+          "delayed_peak": 693,
+          "delayed_phase": 734,
+          "delayed_posterior": 738,
+          "delayed_prior": 241,
+          "delayed_window": 835,
+          "flux_field": 153,
+          "flux_peak": 169,
+          "flux_phase": 180,
+          "flux_posterior": 156,
+          "flux_prior": 64,
+          "flux_window": 203,
+          "intensity_field": 527,
+          "intensity_peak": 494,
+          "intensity_phase": 523,
+          "intensity_posterior": 524,
+          "intensity_prior": 193,
+          "intensity_window": 584,
+          "learn_field": 897,
+          "learn_peak": 836,
+          "learn_phase": 876,
+          "learn_posterior": 866,
+          "learn_prior": 287,
+          "learn_window": 972,
+          "phase_field": 529,
+          "phase_peak": 494,
+          "phase_phase": 524,
+          "phase_posterior": 556,
+          "phase_prior": 155,
+          "phase_window": 580,
+          "reverse": 228,
+          "shift": 326
+        },
+        "hit": 897,
+        "hybrid": {
+          "gap": -0.04120879120879117,
+          "name": "learn_window",
+          "rate": 0.5340659340659341,
+          "ties": [
+            "learn_window"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": -0.0357142857142857,
+          "name": "boost_window",
+          "rate": 0.5285714285714286,
+          "ties": [
+            "boost_window"
+          ]
+        },
+        "rate": 0.4928571428571429
+      },
+      "mm25": {
+        "counts": {
+          "boost_field": 26,
+          "boost_peak": 39,
+          "boost_phase": 49,
+          "boost_posterior": 55,
+          "boost_prior": 1,
+          "boost_window": 40,
+          "delayed_field": 27,
+          "delayed_peak": 29,
+          "delayed_phase": 39,
+          "delayed_posterior": 55,
+          "delayed_prior": 1,
+          "delayed_window": 48,
+          "flux_field": 7,
+          "flux_peak": 4,
+          "flux_phase": 7,
+          "flux_posterior": 11,
+          "flux_prior": 0,
+          "flux_window": 8,
+          "intensity_field": 24,
+          "intensity_peak": 20,
+          "intensity_phase": 28,
+          "intensity_posterior": 26,
+          "intensity_prior": 1,
+          "intensity_window": 30,
+          "learn_field": 38,
+          "learn_peak": 41,
+          "learn_phase": 53,
+          "learn_posterior": 63,
+          "learn_prior": 1,
+          "learn_window": 42,
+          "phase_field": 26,
+          "phase_peak": 28,
+          "phase_phase": 40,
+          "phase_posterior": 43,
+          "phase_prior": 0,
+          "phase_window": 31,
+          "reverse": 1,
+          "shift": 16
+        },
+        "hit": 38,
+        "hybrid": {
+          "gap": -0.01373626373626374,
+          "name": "learn_posterior",
+          "rate": 0.03461538461538462,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": -0.009340659340659342,
+          "name": "delayed_posterior",
+          "rate": 0.03021978021978022,
+          "ties": [
+            "delayed_posterior",
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.020879120879120878
+      },
+      "mm50": {
+        "counts": {
+          "boost_field": 197,
+          "boost_peak": 121,
+          "boost_phase": 169,
+          "boost_posterior": 233,
+          "boost_prior": 13,
+          "boost_window": 185,
+          "delayed_field": 186,
+          "delayed_peak": 113,
+          "delayed_phase": 157,
+          "delayed_posterior": 206,
+          "delayed_prior": 12,
+          "delayed_window": 162,
+          "flux_field": 33,
+          "flux_peak": 21,
+          "flux_phase": 32,
+          "flux_posterior": 45,
+          "flux_prior": 1,
+          "flux_window": 36,
+          "intensity_field": 143,
+          "intensity_peak": 74,
+          "intensity_phase": 103,
+          "intensity_posterior": 148,
+          "intensity_prior": 9,
+          "intensity_window": 120,
+          "learn_field": 213,
+          "learn_peak": 130,
+          "learn_phase": 182,
+          "learn_posterior": 252,
+          "learn_prior": 12,
+          "learn_window": 195,
+          "phase_field": 140,
+          "phase_peak": 84,
+          "phase_phase": 118,
+          "phase_posterior": 161,
+          "phase_prior": 3,
+          "phase_window": 137,
+          "reverse": 7,
+          "shift": 89
+        },
+        "hit": 213,
+        "hybrid": {
+          "gap": -0.021428571428571436,
+          "name": "learn_posterior",
+          "rate": 0.13846153846153847,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": -0.010989010989010978,
+          "name": "boost_posterior",
+          "rate": 0.128021978021978,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.11703296703296703
+      },
+      "mm65": {
+        "counts": {
+          "boost_field": 339,
+          "boost_peak": 196,
+          "boost_phase": 261,
+          "boost_posterior": 354,
+          "boost_prior": 53,
+          "boost_window": 317,
+          "delayed_field": 301,
+          "delayed_peak": 186,
+          "delayed_phase": 244,
+          "delayed_posterior": 328,
+          "delayed_prior": 47,
+          "delayed_window": 288,
+          "flux_field": 58,
+          "flux_peak": 33,
+          "flux_phase": 46,
+          "flux_posterior": 60,
+          "flux_prior": 12,
+          "flux_window": 65,
+          "intensity_field": 221,
+          "intensity_peak": 118,
+          "intensity_phase": 160,
+          "intensity_posterior": 232,
+          "intensity_prior": 39,
+          "intensity_window": 210,
+          "learn_field": 350,
+          "learn_peak": 221,
+          "learn_phase": 290,
+          "learn_posterior": 387,
+          "learn_prior": 48,
+          "learn_window": 323,
+          "phase_field": 234,
+          "phase_peak": 133,
+          "phase_phase": 170,
+          "phase_posterior": 249,
+          "phase_prior": 28,
+          "phase_window": 222,
+          "reverse": 16,
+          "shift": 145
+        },
+        "hit": 350,
+        "hybrid": {
+          "gap": -0.020329670329670313,
+          "name": "learn_posterior",
+          "rate": 0.21263736263736263,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": -0.00219780219780219,
+          "name": "boost_posterior",
+          "rate": 0.1945054945054945,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.19230769230769232
+      },
+      "mm70": {
+        "counts": {
+          "boost_field": 395,
+          "boost_peak": 224,
+          "boost_phase": 299,
+          "boost_posterior": 399,
+          "boost_prior": 66,
+          "boost_window": 363,
+          "delayed_field": 346,
+          "delayed_peak": 212,
+          "delayed_phase": 285,
+          "delayed_posterior": 365,
+          "delayed_prior": 61,
+          "delayed_window": 339,
+          "flux_field": 64,
+          "flux_peak": 38,
+          "flux_phase": 54,
+          "flux_posterior": 68,
+          "flux_prior": 15,
+          "flux_window": 75,
+          "intensity_field": 251,
+          "intensity_peak": 133,
+          "intensity_phase": 185,
+          "intensity_posterior": 255,
+          "intensity_prior": 46,
+          "intensity_window": 241,
+          "learn_field": 401,
+          "learn_peak": 251,
+          "learn_phase": 331,
+          "learn_posterior": 427,
+          "learn_prior": 63,
+          "learn_window": 367,
+          "phase_field": 264,
+          "phase_peak": 147,
+          "phase_phase": 191,
+          "phase_posterior": 276,
+          "phase_prior": 37,
+          "phase_window": 256,
+          "reverse": 20,
+          "shift": 161
+        },
+        "hit": 401,
+        "hybrid": {
+          "gap": -0.01428571428571429,
+          "name": "learn_posterior",
+          "rate": 0.23461538461538461,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.001098901098901095,
+          "name": "boost_posterior",
+          "rate": 0.21923076923076923,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.22032967032967032
+      },
+      "mm80": {
+        "counts": {
+          "boost_field": 468,
+          "boost_peak": 291,
+          "boost_phase": 372,
+          "boost_posterior": 464,
+          "boost_prior": 85,
+          "boost_window": 437,
+          "delayed_field": 409,
+          "delayed_peak": 281,
+          "delayed_phase": 343,
+          "delayed_posterior": 434,
+          "delayed_prior": 75,
+          "delayed_window": 407,
+          "flux_field": 76,
+          "flux_peak": 52,
+          "flux_phase": 67,
+          "flux_posterior": 87,
+          "flux_prior": 19,
+          "flux_window": 94,
+          "intensity_field": 296,
+          "intensity_peak": 184,
+          "intensity_phase": 230,
+          "intensity_posterior": 306,
+          "intensity_prior": 60,
+          "intensity_window": 274,
+          "learn_field": 480,
+          "learn_peak": 322,
+          "learn_phase": 409,
+          "learn_posterior": 499,
+          "learn_prior": 84,
+          "learn_window": 440,
+          "phase_field": 303,
+          "phase_peak": 191,
+          "phase_phase": 237,
+          "phase_posterior": 322,
+          "phase_prior": 50,
+          "phase_window": 300,
+          "reverse": 28,
+          "shift": 186
+        },
+        "hit": 480,
+        "hybrid": {
+          "gap": -0.010439560439560458,
+          "name": "learn_posterior",
+          "rate": 0.2741758241758242,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.008791208791208815,
+          "name": "boost_posterior",
+          "rate": 0.2549450549450549,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.26373626373626374
+      },
+      "mm85": {
+        "counts": {
+          "boost_field": 502,
+          "boost_peak": 328,
+          "boost_phase": 420,
+          "boost_posterior": 506,
+          "boost_prior": 100,
+          "boost_window": 481,
+          "delayed_field": 437,
+          "delayed_peak": 308,
+          "delayed_phase": 376,
+          "delayed_posterior": 466,
+          "delayed_prior": 90,
+          "delayed_window": 439,
+          "flux_field": 80,
+          "flux_peak": 57,
+          "flux_phase": 73,
+          "flux_posterior": 93,
+          "flux_prior": 23,
+          "flux_window": 102,
+          "intensity_field": 312,
+          "intensity_peak": 204,
+          "intensity_phase": 256,
+          "intensity_posterior": 326,
+          "intensity_prior": 72,
+          "intensity_window": 299,
+          "learn_field": 523,
+          "learn_peak": 356,
+          "learn_phase": 442,
+          "learn_posterior": 533,
+          "learn_prior": 102,
+          "learn_window": 473,
+          "phase_field": 319,
+          "phase_peak": 210,
+          "phase_phase": 253,
+          "phase_posterior": 349,
+          "phase_prior": 60,
+          "phase_window": 324,
+          "reverse": 30,
+          "shift": 194
+        },
+        "hit": 523,
+        "hybrid": {
+          "gap": -0.0054945054945055305,
+          "name": "learn_posterior",
+          "rate": 0.29285714285714287,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.009340659340659307,
+          "name": "boost_posterior",
+          "rate": 0.27802197802197803,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.28736263736263734
+      },
+      "strict_closest": {
+        "counts": {
+          "boost_field": 426,
+          "boost_peak": 254,
+          "boost_phase": 321,
+          "boost_posterior": 425,
+          "boost_prior": 72,
+          "boost_window": 402,
+          "delayed_field": 370,
+          "delayed_peak": 247,
+          "delayed_phase": 305,
+          "delayed_posterior": 395,
+          "delayed_prior": 66,
+          "delayed_window": 367,
+          "flux_field": 71,
+          "flux_peak": 46,
+          "flux_phase": 61,
+          "flux_posterior": 76,
+          "flux_prior": 18,
+          "flux_window": 86,
+          "intensity_field": 274,
+          "intensity_peak": 162,
+          "intensity_phase": 205,
+          "intensity_posterior": 283,
+          "intensity_prior": 49,
+          "intensity_window": 258,
+          "learn_field": 432,
+          "learn_peak": 282,
+          "learn_phase": 362,
+          "learn_posterior": 462,
+          "learn_prior": 69,
+          "learn_window": 400,
+          "phase_field": 280,
+          "phase_peak": 170,
+          "phase_phase": 213,
+          "phase_posterior": 300,
+          "phase_prior": 42,
+          "phase_window": 273,
+          "reverse": 21,
+          "shift": 164
+        },
+        "hit": 432,
+        "hybrid": {
+          "gap": -0.01648351648351648,
+          "name": "learn_posterior",
+          "rate": 0.25384615384615383,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.0038461538461538325,
+          "name": "boost_posterior",
+          "rate": 0.23351648351648352,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.23736263736263735
+      },
+      "time": {
+        "counts": {
+          "boost_field": 1301,
+          "boost_peak": 1301,
+          "boost_phase": 1301,
+          "boost_posterior": 1301,
+          "boost_prior": 1301,
+          "boost_window": 1301,
+          "delayed_field": 1072,
+          "delayed_peak": 1072,
+          "delayed_phase": 1072,
+          "delayed_posterior": 1072,
+          "delayed_prior": 1072,
+          "delayed_window": 1072,
+          "flux_field": 282,
+          "flux_peak": 282,
+          "flux_phase": 282,
+          "flux_posterior": 282,
+          "flux_prior": 282,
+          "flux_window": 282,
+          "intensity_field": 835,
+          "intensity_peak": 835,
+          "intensity_phase": 835,
+          "intensity_posterior": 835,
+          "intensity_prior": 835,
+          "intensity_window": 835,
+          "learn_field": 1319,
+          "learn_peak": 1319,
+          "learn_phase": 1319,
+          "learn_posterior": 1319,
+          "learn_prior": 1319,
+          "learn_window": 1319,
+          "phase_field": 732,
+          "phase_peak": 732,
+          "phase_phase": 732,
+          "phase_posterior": 732,
+          "phase_prior": 732,
+          "phase_window": 732,
+          "reverse": 1290,
+          "shift": 623
+        },
+        "hit": 1319,
+        "hybrid": {
+          "gap": 0.0,
+          "name": "learn_phase",
+          "rate": 0.7247252747252747,
+          "ties": [
+            "learn_phase",
+            "learn_peak",
+            "learn_posterior",
+            "learn_prior",
+            "learn_window"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.009890109890109855,
+          "name": "boost_phase",
+          "rate": 0.7148351648351648,
+          "ties": [
+            "boost_phase",
+            "boost_peak",
+            "boost_posterior",
+            "boost_prior",
+            "boost_window"
+          ]
+        },
+        "rate": 0.7247252747252747
+      },
+      "unpadded": {
+        "counts": {
+          "boost_field": 434,
+          "boost_peak": 261,
+          "boost_phase": 330,
+          "boost_posterior": 433,
+          "boost_prior": 76,
+          "boost_window": 408,
+          "delayed_field": 379,
+          "delayed_peak": 253,
+          "delayed_phase": 312,
+          "delayed_posterior": 403,
+          "delayed_prior": 69,
+          "delayed_window": 373,
+          "flux_field": 73,
+          "flux_peak": 47,
+          "flux_phase": 61,
+          "flux_posterior": 79,
+          "flux_prior": 18,
+          "flux_window": 87,
+          "intensity_field": 275,
+          "intensity_peak": 166,
+          "intensity_phase": 208,
+          "intensity_posterior": 287,
+          "intensity_prior": 54,
+          "intensity_window": 260,
+          "learn_field": 439,
+          "learn_peak": 286,
+          "learn_phase": 372,
+          "learn_posterior": 470,
+          "learn_prior": 74,
+          "learn_window": 405,
+          "phase_field": 286,
+          "phase_peak": 172,
+          "phase_phase": 218,
+          "phase_posterior": 304,
+          "phase_prior": 47,
+          "phase_window": 278,
+          "reverse": 22,
+          "shift": 171
+        },
+        "hit": 439,
+        "hybrid": {
+          "gap": -0.017032967032967056,
+          "name": "learn_posterior",
+          "rate": 0.25824175824175827,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 1820,
+        "principal": {
+          "gap": 0.0032967032967033127,
+          "name": "boost_posterior",
+          "rate": 0.2379120879120879,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.2412087912087912
+      }
+    }
+  },
+  "pilot": {
+    "conflicts": 0,
+    "days": {
+      "2021-08-07": {
+        "counts": {
+          "boost_field": 109,
+          "boost_peak": 72,
+          "boost_phase": 80,
+          "boost_posterior": 90,
+          "boost_prior": 36,
+          "boost_window": 51,
+          "delayed_field": 99,
+          "delayed_peak": 69,
+          "delayed_phase": 80,
+          "delayed_posterior": 84,
+          "delayed_prior": 30,
+          "delayed_window": 42,
+          "flux_field": 32,
+          "flux_peak": 22,
+          "flux_phase": 24,
+          "flux_posterior": 28,
+          "flux_prior": 11,
+          "flux_window": 14,
+          "intensity_field": 67,
+          "intensity_peak": 51,
+          "intensity_phase": 52,
+          "intensity_posterior": 63,
+          "intensity_prior": 21,
+          "intensity_window": 33,
+          "learn_field": 106,
+          "learn_peak": 73,
+          "learn_phase": 81,
+          "learn_posterior": 91,
+          "learn_prior": 35,
+          "learn_window": 55,
+          "phase_field": 65,
+          "phase_peak": 47,
+          "phase_phase": 48,
+          "phase_posterior": 55,
+          "phase_prior": 17,
+          "phase_window": 37,
+          "reverse": 4,
+          "shift": 29
+        },
+        "files": 14,
+        "hit": 106,
+        "hybrid": {
+          "gap": -0.016759776536312776,
+          "name": "boost_field",
+          "rate": 0.6089385474860335,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 179,
+        "omit": 0.049275362318840554,
+        "principal": {
+          "gap": 0.08938547486033521,
+          "name": "boost_posterior",
+          "rate": 0.5027932960893855,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.5921787709497207,
+        "windows": 61
+      },
+      "2021-08-08": {
+        "counts": {
+          "boost_field": 192,
+          "boost_peak": 147,
+          "boost_phase": 157,
+          "boost_posterior": 176,
+          "boost_prior": 25,
+          "boost_window": 95,
+          "delayed_field": 198,
+          "delayed_peak": 149,
+          "delayed_phase": 159,
+          "delayed_posterior": 182,
+          "delayed_prior": 25,
+          "delayed_window": 109,
+          "flux_field": 55,
+          "flux_peak": 43,
+          "flux_phase": 49,
+          "flux_posterior": 55,
+          "flux_prior": 9,
+          "flux_window": 31,
+          "intensity_field": 119,
+          "intensity_peak": 91,
+          "intensity_phase": 98,
+          "intensity_posterior": 108,
+          "intensity_prior": 21,
+          "intensity_window": 60,
+          "learn_field": 199,
+          "learn_peak": 148,
+          "learn_phase": 158,
+          "learn_posterior": 184,
+          "learn_prior": 27,
+          "learn_window": 99,
+          "phase_field": 115,
+          "phase_peak": 90,
+          "phase_phase": 95,
+          "phase_posterior": 105,
+          "phase_prior": 11,
+          "phase_window": 58,
+          "reverse": 12,
+          "shift": 55
+        },
+        "files": 11,
+        "hit": 199,
+        "hybrid": {
+          "gap": 0.0029673590504450953,
+          "name": "delayed_field",
+          "rate": 0.5875370919881305,
+          "ties": [
+            "delayed_field"
+          ]
+        },
+        "n": 337,
+        "omit": 0.08556149732620327,
+        "principal": {
+          "gap": 0.05044510385756673,
+          "name": "delayed_posterior",
+          "rate": 0.5400593471810089,
+          "ties": [
+            "delayed_posterior"
+          ]
+        },
+        "rate": 0.5905044510385756,
+        "windows": 96
+      },
+      "2021-08-09": {
+        "counts": {
+          "boost_field": 0,
+          "boost_peak": 0,
+          "boost_phase": 0,
+          "boost_posterior": 0,
+          "boost_prior": 0,
+          "boost_window": 0,
+          "delayed_field": 0,
+          "delayed_peak": 0,
+          "delayed_phase": 0,
+          "delayed_posterior": 0,
+          "delayed_prior": 0,
+          "delayed_window": 0,
+          "flux_field": 0,
+          "flux_peak": 0,
+          "flux_phase": 0,
+          "flux_posterior": 0,
+          "flux_prior": 0,
+          "flux_window": 0,
+          "intensity_field": 0,
+          "intensity_peak": 0,
+          "intensity_phase": 0,
+          "intensity_posterior": 0,
+          "intensity_prior": 0,
+          "intensity_window": 0,
+          "learn_field": 0,
+          "learn_peak": 0,
+          "learn_phase": 0,
+          "learn_posterior": 0,
+          "learn_prior": 0,
+          "learn_window": 0,
+          "phase_field": 0,
+          "phase_peak": 0,
+          "phase_phase": 0,
+          "phase_posterior": 0,
+          "phase_prior": 0,
+          "phase_window": 0,
+          "reverse": 0,
+          "shift": 0
+        },
+        "files": 1,
+        "hit": 0,
+        "hybrid": {
+          "gap": 0.0,
+          "name": "learn_phase",
+          "rate": 0.0,
+          "ties": [
+            "learn_phase",
+            "learn_peak",
+            "learn_posterior",
+            "learn_prior",
+            "learn_window",
+            "intensity_field",
+            "flux_field",
+            "phase_field",
+            "delayed_field",
+            "boost_field"
+          ]
+        },
+        "n": 8,
+        "omit": 0.07558139534883723,
+        "principal": {
+          "gap": 0.0,
+          "name": "intensity_phase",
+          "rate": 0.0,
+          "ties": [
+            "intensity_phase",
+            "intensity_peak",
+            "intensity_posterior",
+            "intensity_prior",
+            "intensity_window",
+            "flux_phase",
+            "flux_peak",
+            "flux_posterior",
+            "flux_prior",
+            "flux_window",
+            "phase_phase",
+            "phase_peak",
+            "phase_posterior",
+            "phase_prior",
+            "phase_window",
+            "delayed_phase",
+            "delayed_peak",
+            "delayed_posterior",
+            "delayed_prior",
+            "delayed_window",
+            "boost_phase",
+            "boost_peak",
+            "boost_posterior",
+            "boost_prior",
+            "boost_window"
+          ]
+        },
+        "rate": 0.0,
+        "windows": 1
+      }
+    },
+    "decision": true,
+    "first_hit": [
+      219,
+      38,
+      33,
+      26,
+      35,
+      23,
+      28,
+      28,
+      25,
+      19,
+      14,
+      17,
+      19
+    ],
+    "lock": {
+      "accuracy": 0.5820610687022901,
+      "accuracy_ci": [
+        0.5191249715391621,
+        0.6498977987421382
+      ],
+      "both": {
+        "ci": [
+          -0.023723386271824177,
+          0.020316027088036037
+        ],
+        "equal": {
+          "gap": -0.000650788109871625,
+          "name": "boost_field",
+          "rate": 0.6144769215145648,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "equal_ci": [
+          -0.054283420253142096,
+          0.03729775765015107
+        ],
+        "fixed_ci": [
+          -0.01781757043777221,
+          0.033132676906456195
+        ],
+        "gap": 0.007633587786259555,
+        "leave_max": 0.013944223107569709,
+        "leave_min": 0.0,
+        "name": "boost_field",
+        "rate": 0.5744274809160306,
+        "ties": [
+          "boost_field"
+        ],
+        "wtl": [
+          8,
+          13,
+          5
+        ]
+      },
+      "effective_count": 12.579072750595566,
+      "equal_accuracy": 0.6138261334046932,
+      "equal_accuracy_ci": [
+        0.5159306652499165,
+        0.7086879728972609
+      ],
+      "files": 26,
+      "hybrid": {
+        "ci": [
+          -0.023707289831361642,
+          0.020316027088036037
+        ],
+        "equal": {
+          "gap": -0.000650788109871625,
+          "name": "boost_field",
+          "rate": 0.6144769215145648,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "equal_ci": [
+          -0.053445077892192966,
+          0.03729775765015107
+        ],
+        "fixed_ci": [
+          -0.01781757043777221,
+          0.033132676906456195
+        ],
+        "gap": 0.007633587786259555,
+        "leave_max": 0.013944223107569709,
+        "leave_min": 0.0,
+        "name": "boost_field",
+        "rate": 0.5744274809160306,
+        "ties": [
+          "boost_field"
+        ],
+        "wtl": [
+          8,
+          13,
+          5
+        ]
+      },
+      "largest": 104,
+      "principal": {
+        "ci": [
+          0.009596622371575964,
+          0.13559322033898302
+        ],
+        "equal": {
+          "gap": 0.06899550940058308,
+          "name": "boost_posterior",
+          "rate": 0.5448306240041101,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "equal_ci": [
+          -0.02332996960758822,
+          0.15763164856147682
+        ],
+        "fixed_ci": [
+          0.012987012987012991,
+          0.14639670748096154
+        ],
+        "gap": 0.07442748091603058,
+        "leave_max": 0.08366533864541836,
+        "leave_min": 0.055335968379446654,
+        "name": "delayed_posterior",
+        "rate": 0.5076335877862596,
+        "ties": [
+          "delayed_posterior",
+          "boost_posterior"
+        ],
+        "wtl": [
+          15,
+          5,
+          6
+        ]
+      },
+      "specific": {
+        "boost_field": {
+          "ci": [
+            -0.01781757043777221,
+            0.033132676906456195
+          ],
+          "gap": 0.007633587786259555
+        },
+        "learn_peak": {
+          "ci": [
+            0.10416597129506004,
+            0.23796791443850263
+          ],
+          "gap": 0.16030534351145043
+        },
+        "learn_phase": {
+          "ci": [
+            0.06666666666666665,
+            0.18387909319899243
+          ],
+          "gap": 0.12595419847328249
+        },
+        "learn_posterior": {
+          "ci": [
+            0.0,
+            0.13084169839621548
+          ],
+          "gap": 0.057251908396946605
+        }
+      }
+    },
+    "negative": {
+      "reverse": 0.5515267175572519,
+      "shift": 0.4217557251908397
+    },
+    "paired": {
+      "boost_field": {
+        "both": 275,
+        "model_only": 30,
+        "neither": 193,
+        "rival_only": 26
+      },
+      "boost_posterior": {
+        "both": 236,
+        "model_only": 69,
+        "neither": 189,
+        "rival_only": 30
+      },
+      "delayed_posterior": {
+        "both": 220,
+        "model_only": 85,
+        "neither": 173,
+        "rival_only": 46
+      },
+      "hybrid": {
+        "both": 275,
+        "model_only": 30,
+        "neither": 193,
+        "rival_only": 26
+      },
+      "principal": {
+        "both": 220,
+        "model_only": 85,
+        "neither": 173,
+        "rival_only": 46
+      }
+    },
+    "parallel": {
+      "accuracy": 0.5820610687022901,
+      "accuracy_ci": [
+        0.5197929733461691,
+        0.648837653115569
+      ],
+      "both": {
+        "ci": [
+          -0.023576798725306727,
+          0.020366598778004064
+        ],
+        "equal": {
+          "gap": -0.000650788109871625,
+          "name": "boost_field",
+          "rate": 0.6144769215145648,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "equal_ci": [
+          -0.05384131876715757,
+          0.03745336763391184
+        ],
+        "fixed_ci": [
+          -0.017307900432900373,
+          0.03324157313076977
+        ],
+        "gap": 0.007633587786259555,
+        "leave_max": 0.013944223107569709,
+        "leave_min": 0.0,
+        "name": "boost_field",
+        "rate": 0.5744274809160306,
+        "ties": [
+          "boost_field"
+        ],
+        "wtl": [
+          8,
+          13,
+          5
+        ]
+      },
+      "effective_count": 12.579072750595566,
+      "equal_accuracy": 0.6138261334046932,
+      "equal_accuracy_ci": [
+        0.5148606588106384,
+        0.7074904649019829
+      ],
+      "files": 26,
+      "hybrid": {
+        "ci": [
+          -0.02356059515115358,
+          0.020366598778004064
+        ],
+        "equal": {
+          "gap": -0.000650788109871625,
+          "name": "boost_field",
+          "rate": 0.6144769215145648,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "equal_ci": [
+          -0.052969337615921055,
+          0.03745336763391184
+        ],
+        "fixed_ci": [
+          -0.017307900432900373,
+          0.03324157313076977
+        ],
+        "gap": 0.007633587786259555,
+        "leave_max": 0.013944223107569709,
+        "leave_min": 0.0,
+        "name": "boost_field",
+        "rate": 0.5744274809160306,
+        "ties": [
+          "boost_field"
+        ],
+        "wtl": [
+          8,
+          13,
+          5
+        ]
+      },
+      "largest": 104,
+      "principal": {
+        "ci": [
+          0.008332468879668022,
+          0.13499999999999995
+        ],
+        "equal": {
+          "gap": 0.06899550940058308,
+          "name": "boost_posterior",
+          "rate": 0.5448306240041101,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "equal_ci": [
+          -0.02260547065682095,
+          0.15690646426223318
+        ],
+        "fixed_ci": [
+          0.011951005501802307,
+          0.1459712515369182
+        ],
+        "gap": 0.07442748091603058,
+        "leave_max": 0.08366533864541836,
+        "leave_min": 0.055335968379446654,
+        "name": "delayed_posterior",
+        "rate": 0.5076335877862596,
+        "ties": [
+          "delayed_posterior",
+          "boost_posterior"
+        ],
+        "wtl": [
+          15,
+          5,
+          6
+        ]
+      },
+      "specific": {
+        "boost_field": {
+          "ci": [
+            -0.017307900432900373,
+            0.03324157313076977
+          ],
+          "gap": 0.007633587786259555
+        },
+        "learn_peak": {
+          "ci": [
+            0.10424710424710426,
+            0.23692447916666654
+          ],
+          "gap": 0.16030534351145043
+        },
+        "learn_phase": {
+          "ci": [
+            0.06645903240151889,
+            0.1827757659484025
+          ],
+          "gap": 0.12595419847328249
+        },
+        "learn_posterior": {
+          "ci": [
+            0.0,
+            0.12915941567396463
+          ],
+          "gap": 0.057251908396946605
+        }
+      }
+    },
+    "strict": {
+      "counts": {
+        "boost_field": 301,
+        "boost_peak": 219,
+        "boost_phase": 237,
+        "boost_posterior": 266,
+        "boost_prior": 61,
+        "boost_window": 146,
+        "delayed_field": 297,
+        "delayed_peak": 218,
+        "delayed_phase": 239,
+        "delayed_posterior": 266,
+        "delayed_prior": 55,
+        "delayed_window": 151,
+        "flux_field": 87,
+        "flux_peak": 65,
+        "flux_phase": 73,
+        "flux_posterior": 83,
+        "flux_prior": 20,
+        "flux_window": 45,
+        "intensity_field": 186,
+        "intensity_peak": 142,
+        "intensity_phase": 150,
+        "intensity_posterior": 171,
+        "intensity_prior": 42,
+        "intensity_window": 93,
+        "learn_field": 305,
+        "learn_peak": 221,
+        "learn_phase": 239,
+        "learn_posterior": 275,
+        "learn_prior": 62,
+        "learn_window": 154,
+        "phase_field": 180,
+        "phase_peak": 137,
+        "phase_phase": 143,
+        "phase_posterior": 160,
+        "phase_prior": 28,
+        "phase_window": 95,
+        "reverse": 16,
+        "shift": 84
+      },
+      "hit": 305,
+      "hybrid": {
+        "gap": 0.007633587786259555,
+        "name": "boost_field",
+        "rate": 0.5744274809160306,
+        "ties": [
+          "boost_field"
+        ]
+      },
+      "n": 524,
+      "principal": {
+        "gap": 0.07442748091603058,
+        "name": "delayed_posterior",
+        "rate": 0.5076335877862596,
+        "ties": [
+          "delayed_posterior",
+          "boost_posterior"
+        ]
+      },
+      "rate": 0.5820610687022901
+    },
+    "variants": {
+      "any_closest": {
+        "counts": {
+          "boost_field": 364,
+          "boost_peak": 360,
+          "boost_phase": 362,
+          "boost_posterior": 346,
+          "boost_prior": 196,
+          "boost_window": 354,
+          "delayed_field": 359,
+          "delayed_peak": 351,
+          "delayed_phase": 350,
+          "delayed_posterior": 336,
+          "delayed_prior": 172,
+          "delayed_window": 339,
+          "flux_field": 101,
+          "flux_peak": 101,
+          "flux_phase": 100,
+          "flux_posterior": 99,
+          "flux_prior": 50,
+          "flux_window": 101,
+          "intensity_field": 231,
+          "intensity_peak": 224,
+          "intensity_phase": 225,
+          "intensity_posterior": 219,
+          "intensity_prior": 132,
+          "intensity_window": 224,
+          "learn_field": 370,
+          "learn_peak": 369,
+          "learn_phase": 370,
+          "learn_posterior": 349,
+          "learn_prior": 199,
+          "learn_window": 363,
+          "phase_field": 207,
+          "phase_peak": 199,
+          "phase_phase": 199,
+          "phase_posterior": 195,
+          "phase_prior": 106,
+          "phase_window": 196,
+          "reverse": 145,
+          "shift": 109
+        },
+        "hit": 370,
+        "hybrid": {
+          "gap": 0.0,
+          "name": "learn_phase",
+          "rate": 0.7061068702290076,
+          "ties": [
+            "learn_phase"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.01526717557251911,
+          "name": "boost_phase",
+          "rate": 0.6908396946564885,
+          "ties": [
+            "boost_phase"
+          ]
+        },
+        "rate": 0.7061068702290076
+      },
+      "broad": {
+        "counts": {
+          "boost_field": 355,
+          "boost_peak": 326,
+          "boost_phase": 331,
+          "boost_posterior": 325,
+          "boost_prior": 138,
+          "boost_window": 272,
+          "delayed_field": 341,
+          "delayed_peak": 318,
+          "delayed_phase": 322,
+          "delayed_posterior": 316,
+          "delayed_prior": 121,
+          "delayed_window": 267,
+          "flux_field": 101,
+          "flux_peak": 96,
+          "flux_phase": 99,
+          "flux_posterior": 98,
+          "flux_prior": 36,
+          "flux_window": 85,
+          "intensity_field": 220,
+          "intensity_peak": 197,
+          "intensity_phase": 201,
+          "intensity_posterior": 203,
+          "intensity_prior": 99,
+          "intensity_window": 171,
+          "learn_field": 362,
+          "learn_peak": 333,
+          "learn_phase": 340,
+          "learn_posterior": 330,
+          "learn_prior": 140,
+          "learn_window": 279,
+          "phase_field": 198,
+          "phase_peak": 186,
+          "phase_phase": 186,
+          "phase_posterior": 184,
+          "phase_prior": 81,
+          "phase_window": 162,
+          "reverse": 71,
+          "shift": 97
+        },
+        "hit": 362,
+        "hybrid": {
+          "gap": 0.013358778625954137,
+          "name": "boost_field",
+          "rate": 0.6774809160305344,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.059160305343511466,
+          "name": "boost_phase",
+          "rate": 0.6316793893129771,
+          "ties": [
+            "boost_phase"
+          ]
+        },
+        "rate": 0.6908396946564885
+      },
+      "budget1": {
+        "counts": {
+          "boost_field": 33,
+          "boost_peak": 27,
+          "boost_phase": 29,
+          "boost_posterior": 30,
+          "boost_prior": 5,
+          "boost_window": 17,
+          "delayed_field": 33,
+          "delayed_peak": 28,
+          "delayed_phase": 31,
+          "delayed_posterior": 32,
+          "delayed_prior": 5,
+          "delayed_window": 18,
+          "flux_field": 2,
+          "flux_peak": 1,
+          "flux_phase": 1,
+          "flux_posterior": 2,
+          "flux_prior": 1,
+          "flux_window": 0,
+          "intensity_field": 13,
+          "intensity_peak": 11,
+          "intensity_phase": 12,
+          "intensity_posterior": 14,
+          "intensity_prior": 4,
+          "intensity_window": 7,
+          "learn_field": 38,
+          "learn_peak": 30,
+          "learn_phase": 30,
+          "learn_posterior": 43,
+          "learn_prior": 13,
+          "learn_window": 16,
+          "phase_field": 17,
+          "phase_peak": 11,
+          "phase_phase": 12,
+          "phase_posterior": 13,
+          "phase_prior": 4,
+          "phase_window": 7,
+          "reverse": 0,
+          "shift": 5
+        },
+        "hit": 38,
+        "hybrid": {
+          "gap": -0.00954198473282443,
+          "name": "learn_posterior",
+          "rate": 0.08206106870229007,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.011450381679389311,
+          "name": "delayed_posterior",
+          "rate": 0.061068702290076333,
+          "ties": [
+            "delayed_posterior"
+          ]
+        },
+        "rate": 0.07251908396946564
+      },
+      "budget3": {
+        "counts": {
+          "boost_field": 97,
+          "boost_peak": 81,
+          "boost_phase": 86,
+          "boost_posterior": 88,
+          "boost_prior": 20,
+          "boost_window": 55,
+          "delayed_field": 94,
+          "delayed_peak": 73,
+          "delayed_phase": 82,
+          "delayed_posterior": 86,
+          "delayed_prior": 15,
+          "delayed_window": 54,
+          "flux_field": 11,
+          "flux_peak": 6,
+          "flux_phase": 8,
+          "flux_posterior": 11,
+          "flux_prior": 2,
+          "flux_window": 4,
+          "intensity_field": 42,
+          "intensity_peak": 32,
+          "intensity_phase": 34,
+          "intensity_posterior": 37,
+          "intensity_prior": 11,
+          "intensity_window": 22,
+          "learn_field": 97,
+          "learn_peak": 75,
+          "learn_phase": 76,
+          "learn_posterior": 99,
+          "learn_prior": 28,
+          "learn_window": 50,
+          "phase_field": 46,
+          "phase_peak": 34,
+          "phase_phase": 37,
+          "phase_posterior": 41,
+          "phase_prior": 12,
+          "phase_window": 23,
+          "reverse": 4,
+          "shift": 17
+        },
+        "hit": 97,
+        "hybrid": {
+          "gap": -0.0038167938931297773,
+          "name": "learn_posterior",
+          "rate": 0.18893129770992367,
+          "ties": [
+            "learn_posterior"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.01717557251908397,
+          "name": "boost_posterior",
+          "rate": 0.16793893129770993,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.1851145038167939
+      },
+      "budget6": {
+        "counts": {
+          "boost_field": 183,
+          "boost_peak": 141,
+          "boost_phase": 152,
+          "boost_posterior": 167,
+          "boost_prior": 36,
+          "boost_window": 102,
+          "delayed_field": 184,
+          "delayed_peak": 132,
+          "delayed_phase": 150,
+          "delayed_posterior": 162,
+          "delayed_prior": 28,
+          "delayed_window": 96,
+          "flux_field": 35,
+          "flux_peak": 23,
+          "flux_phase": 29,
+          "flux_posterior": 33,
+          "flux_prior": 7,
+          "flux_window": 17,
+          "intensity_field": 107,
+          "intensity_peak": 82,
+          "intensity_phase": 88,
+          "intensity_posterior": 97,
+          "intensity_prior": 28,
+          "intensity_window": 56,
+          "learn_field": 183,
+          "learn_peak": 137,
+          "learn_phase": 148,
+          "learn_posterior": 178,
+          "learn_prior": 39,
+          "learn_window": 93,
+          "phase_field": 82,
+          "phase_peak": 60,
+          "phase_phase": 67,
+          "phase_posterior": 73,
+          "phase_prior": 17,
+          "phase_window": 41,
+          "reverse": 7,
+          "shift": 42
+        },
+        "hit": 183,
+        "hybrid": {
+          "gap": -0.001908396946564861,
+          "name": "delayed_field",
+          "rate": 0.3511450381679389,
+          "ties": [
+            "delayed_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.030534351145038163,
+          "name": "boost_posterior",
+          "rate": 0.3187022900763359,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.34923664122137404
+      },
+      "budget9": {
+        "counts": {
+          "boost_field": 257,
+          "boost_peak": 196,
+          "boost_phase": 210,
+          "boost_posterior": 233,
+          "boost_prior": 51,
+          "boost_window": 132,
+          "delayed_field": 240,
+          "delayed_peak": 175,
+          "delayed_phase": 194,
+          "delayed_posterior": 213,
+          "delayed_prior": 41,
+          "delayed_window": 119,
+          "flux_field": 59,
+          "flux_peak": 43,
+          "flux_phase": 51,
+          "flux_posterior": 56,
+          "flux_prior": 14,
+          "flux_window": 27,
+          "intensity_field": 136,
+          "intensity_peak": 108,
+          "intensity_phase": 115,
+          "intensity_posterior": 126,
+          "intensity_prior": 36,
+          "intensity_window": 73,
+          "learn_field": 255,
+          "learn_peak": 189,
+          "learn_phase": 205,
+          "learn_posterior": 236,
+          "learn_prior": 49,
+          "learn_window": 128,
+          "phase_field": 133,
+          "phase_peak": 98,
+          "phase_phase": 101,
+          "phase_posterior": 118,
+          "phase_prior": 22,
+          "phase_window": 66,
+          "reverse": 13,
+          "shift": 60
+        },
+        "hit": 255,
+        "hybrid": {
+          "gap": -0.0038167938931297773,
+          "name": "boost_field",
+          "rate": 0.4904580152671756,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.041984732824427495,
+          "name": "boost_posterior",
+          "rate": 0.4446564885496183,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.4866412213740458
+      },
+      "early_20ms": {
+        "counts": {
+          "boost_field": 298,
+          "boost_peak": 217,
+          "boost_phase": 235,
+          "boost_posterior": 263,
+          "boost_prior": 60,
+          "boost_window": 146,
+          "delayed_field": 111,
+          "delayed_peak": 78,
+          "delayed_phase": 90,
+          "delayed_posterior": 100,
+          "delayed_prior": 25,
+          "delayed_window": 53,
+          "flux_field": 8,
+          "flux_peak": 8,
+          "flux_phase": 10,
+          "flux_posterior": 9,
+          "flux_prior": 5,
+          "flux_window": 5,
+          "intensity_field": 184,
+          "intensity_peak": 139,
+          "intensity_phase": 148,
+          "intensity_posterior": 169,
+          "intensity_prior": 42,
+          "intensity_window": 93,
+          "learn_field": 305,
+          "learn_peak": 221,
+          "learn_phase": 238,
+          "learn_posterior": 275,
+          "learn_prior": 62,
+          "learn_window": 153,
+          "phase_field": 114,
+          "phase_peak": 85,
+          "phase_phase": 84,
+          "phase_posterior": 100,
+          "phase_prior": 20,
+          "phase_window": 58,
+          "reverse": 17,
+          "shift": 83
+        },
+        "hit": 305,
+        "hybrid": {
+          "gap": 0.013358778625954248,
+          "name": "boost_field",
+          "rate": 0.5687022900763359,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.08015267175572527,
+          "name": "boost_posterior",
+          "rate": 0.5019083969465649,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.5820610687022901
+      },
+      "early_sample": {
+        "counts": {
+          "boost_field": 301,
+          "boost_peak": 219,
+          "boost_phase": 237,
+          "boost_posterior": 266,
+          "boost_prior": 61,
+          "boost_window": 146,
+          "delayed_field": 297,
+          "delayed_peak": 218,
+          "delayed_phase": 239,
+          "delayed_posterior": 266,
+          "delayed_prior": 55,
+          "delayed_window": 151,
+          "flux_field": 85,
+          "flux_peak": 64,
+          "flux_phase": 72,
+          "flux_posterior": 81,
+          "flux_prior": 20,
+          "flux_window": 44,
+          "intensity_field": 186,
+          "intensity_peak": 142,
+          "intensity_phase": 150,
+          "intensity_posterior": 171,
+          "intensity_prior": 42,
+          "intensity_window": 93,
+          "learn_field": 305,
+          "learn_peak": 221,
+          "learn_phase": 239,
+          "learn_posterior": 275,
+          "learn_prior": 62,
+          "learn_window": 154,
+          "phase_field": 179,
+          "phase_peak": 136,
+          "phase_phase": 142,
+          "phase_posterior": 159,
+          "phase_prior": 28,
+          "phase_window": 94,
+          "reverse": 16,
+          "shift": 84
+        },
+        "hit": 305,
+        "hybrid": {
+          "gap": 0.007633587786259555,
+          "name": "boost_field",
+          "rate": 0.5744274809160306,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.07442748091603058,
+          "name": "delayed_posterior",
+          "rate": 0.5076335877862596,
+          "ties": [
+            "delayed_posterior",
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.5820610687022901
+      },
+      "early_tick": {
+        "counts": {
+          "boost_field": 301,
+          "boost_peak": 219,
+          "boost_phase": 237,
+          "boost_posterior": 266,
+          "boost_prior": 61,
+          "boost_window": 147,
+          "delayed_field": 280,
+          "delayed_peak": 207,
+          "delayed_phase": 228,
+          "delayed_posterior": 254,
+          "delayed_prior": 50,
+          "delayed_window": 146,
+          "flux_field": 15,
+          "flux_peak": 12,
+          "flux_phase": 14,
+          "flux_posterior": 15,
+          "flux_prior": 4,
+          "flux_window": 6,
+          "intensity_field": 185,
+          "intensity_peak": 141,
+          "intensity_phase": 149,
+          "intensity_posterior": 170,
+          "intensity_prior": 42,
+          "intensity_window": 93,
+          "learn_field": 305,
+          "learn_peak": 221,
+          "learn_phase": 238,
+          "learn_posterior": 275,
+          "learn_prior": 62,
+          "learn_window": 153,
+          "phase_field": 136,
+          "phase_peak": 104,
+          "phase_phase": 103,
+          "phase_posterior": 118,
+          "phase_prior": 23,
+          "phase_window": 70,
+          "reverse": 17,
+          "shift": 81
+        },
+        "hit": 305,
+        "hybrid": {
+          "gap": 0.007633587786259555,
+          "name": "boost_field",
+          "rate": 0.5744274809160306,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.07442748091603058,
+          "name": "boost_posterior",
+          "rate": 0.5076335877862596,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.5820610687022901
+      },
+      "first": {
+        "counts": {
+          "boost_field": 299,
+          "boost_peak": 217,
+          "boost_phase": 232,
+          "boost_posterior": 265,
+          "boost_prior": 61,
+          "boost_window": 147,
+          "delayed_field": 294,
+          "delayed_peak": 214,
+          "delayed_phase": 239,
+          "delayed_posterior": 262,
+          "delayed_prior": 54,
+          "delayed_window": 147,
+          "flux_field": 86,
+          "flux_peak": 64,
+          "flux_phase": 71,
+          "flux_posterior": 82,
+          "flux_prior": 20,
+          "flux_window": 45,
+          "intensity_field": 183,
+          "intensity_peak": 138,
+          "intensity_phase": 151,
+          "intensity_posterior": 170,
+          "intensity_prior": 42,
+          "intensity_window": 94,
+          "learn_field": 304,
+          "learn_peak": 219,
+          "learn_phase": 234,
+          "learn_posterior": 273,
+          "learn_prior": 62,
+          "learn_window": 155,
+          "phase_field": 178,
+          "phase_peak": 135,
+          "phase_phase": 143,
+          "phase_posterior": 158,
+          "phase_prior": 28,
+          "phase_window": 95,
+          "reverse": 17,
+          "shift": 84
+        },
+        "hit": 304,
+        "hybrid": {
+          "gap": 0.009541984732824416,
+          "name": "boost_field",
+          "rate": 0.5706106870229007,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.07442748091603046,
+          "name": "boost_posterior",
+          "rate": 0.5057251908396947,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.5801526717557252
+      },
+      "grace": {
+        "counts": {
+          "boost_field": 357,
+          "boost_peak": 326,
+          "boost_phase": 331,
+          "boost_posterior": 326,
+          "boost_prior": 140,
+          "boost_window": 274,
+          "delayed_field": 348,
+          "delayed_peak": 325,
+          "delayed_phase": 329,
+          "delayed_posterior": 323,
+          "delayed_prior": 126,
+          "delayed_window": 274,
+          "flux_field": 327,
+          "flux_peak": 319,
+          "flux_phase": 327,
+          "flux_posterior": 313,
+          "flux_prior": 123,
+          "flux_window": 275,
+          "intensity_field": 220,
+          "intensity_peak": 197,
+          "intensity_phase": 201,
+          "intensity_posterior": 203,
+          "intensity_prior": 100,
+          "intensity_window": 171,
+          "learn_field": 362,
+          "learn_peak": 333,
+          "learn_phase": 340,
+          "learn_posterior": 330,
+          "learn_prior": 140,
+          "learn_window": 280,
+          "phase_field": 300,
+          "phase_peak": 285,
+          "phase_phase": 285,
+          "phase_posterior": 283,
+          "phase_prior": 129,
+          "phase_window": 250,
+          "reverse": 71,
+          "shift": 121
+        },
+        "hit": 362,
+        "hybrid": {
+          "gap": 0.009541984732824416,
+          "name": "boost_field",
+          "rate": 0.6812977099236641,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.059160305343511466,
+          "name": "boost_phase",
+          "rate": 0.6316793893129771,
+          "ties": [
+            "boost_phase"
+          ]
+        },
+        "rate": 0.6908396946564885
+      },
+      "grace75": {
+        "counts": {
+          "boost_field": 302,
+          "boost_peak": 219,
+          "boost_phase": 237,
+          "boost_posterior": 267,
+          "boost_prior": 62,
+          "boost_window": 147,
+          "delayed_field": 302,
+          "delayed_peak": 224,
+          "delayed_phase": 244,
+          "delayed_posterior": 272,
+          "delayed_prior": 57,
+          "delayed_window": 154,
+          "flux_field": 281,
+          "flux_peak": 213,
+          "flux_phase": 246,
+          "flux_posterior": 261,
+          "flux_prior": 56,
+          "flux_window": 148,
+          "intensity_field": 186,
+          "intensity_peak": 142,
+          "intensity_phase": 150,
+          "intensity_posterior": 171,
+          "intensity_prior": 42,
+          "intensity_window": 93,
+          "learn_field": 305,
+          "learn_peak": 221,
+          "learn_phase": 239,
+          "learn_posterior": 275,
+          "learn_prior": 62,
+          "learn_window": 155,
+          "phase_field": 269,
+          "phase_peak": 201,
+          "phase_phase": 214,
+          "phase_posterior": 240,
+          "phase_prior": 54,
+          "phase_window": 146,
+          "reverse": 17,
+          "shift": 104
+        },
+        "hit": 305,
+        "hybrid": {
+          "gap": 0.005725190839694694,
+          "name": "delayed_field",
+          "rate": 0.5763358778625954,
+          "ties": [
+            "delayed_field",
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.0629770992366413,
+          "name": "delayed_posterior",
+          "rate": 0.5190839694656488,
+          "ties": [
+            "delayed_posterior"
+          ]
+        },
+        "rate": 0.5820610687022901
+      },
+      "last": {
+        "counts": {
+          "boost_field": 307,
+          "boost_peak": 219,
+          "boost_phase": 241,
+          "boost_posterior": 265,
+          "boost_prior": 59,
+          "boost_window": 148,
+          "delayed_field": 297,
+          "delayed_peak": 218,
+          "delayed_phase": 239,
+          "delayed_posterior": 267,
+          "delayed_prior": 53,
+          "delayed_window": 151,
+          "flux_field": 87,
+          "flux_peak": 65,
+          "flux_phase": 72,
+          "flux_posterior": 83,
+          "flux_prior": 20,
+          "flux_window": 43,
+          "intensity_field": 186,
+          "intensity_peak": 143,
+          "intensity_phase": 152,
+          "intensity_posterior": 175,
+          "intensity_prior": 43,
+          "intensity_window": 96,
+          "learn_field": 308,
+          "learn_peak": 221,
+          "learn_phase": 242,
+          "learn_posterior": 271,
+          "learn_prior": 60,
+          "learn_window": 156,
+          "phase_field": 181,
+          "phase_peak": 135,
+          "phase_phase": 144,
+          "phase_posterior": 158,
+          "phase_prior": 26,
+          "phase_window": 94,
+          "reverse": 17,
+          "shift": 84
+        },
+        "hit": 308,
+        "hybrid": {
+          "gap": 0.001908396946564861,
+          "name": "boost_field",
+          "rate": 0.5858778625954199,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.0782442748091603,
+          "name": "delayed_posterior",
+          "rate": 0.5095419847328244,
+          "ties": [
+            "delayed_posterior"
+          ]
+        },
+        "rate": 0.5877862595419847
+      },
+      "late_20ms": {
+        "counts": {
+          "boost_field": 299,
+          "boost_peak": 219,
+          "boost_phase": 236,
+          "boost_posterior": 265,
+          "boost_prior": 62,
+          "boost_window": 145,
+          "delayed_field": 302,
+          "delayed_peak": 224,
+          "delayed_phase": 244,
+          "delayed_posterior": 272,
+          "delayed_prior": 56,
+          "delayed_window": 154,
+          "flux_field": 280,
+          "flux_peak": 212,
+          "flux_phase": 245,
+          "flux_posterior": 260,
+          "flux_prior": 55,
+          "flux_window": 147,
+          "intensity_field": 183,
+          "intensity_peak": 140,
+          "intensity_phase": 148,
+          "intensity_posterior": 169,
+          "intensity_prior": 41,
+          "intensity_window": 89,
+          "learn_field": 304,
+          "learn_peak": 221,
+          "learn_phase": 239,
+          "learn_posterior": 274,
+          "learn_prior": 62,
+          "learn_window": 155,
+          "phase_field": 264,
+          "phase_peak": 196,
+          "phase_phase": 209,
+          "phase_posterior": 236,
+          "phase_prior": 52,
+          "phase_window": 138,
+          "reverse": 15,
+          "shift": 82
+        },
+        "hit": 304,
+        "hybrid": {
+          "gap": 0.003816793893129722,
+          "name": "delayed_field",
+          "rate": 0.5763358778625954,
+          "ties": [
+            "delayed_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.06106870229007633,
+          "name": "delayed_posterior",
+          "rate": 0.5190839694656488,
+          "ties": [
+            "delayed_posterior"
+          ]
+        },
+        "rate": 0.5801526717557252
+      },
+      "late_sample": {
+        "counts": {
+          "boost_field": 301,
+          "boost_peak": 219,
+          "boost_phase": 237,
+          "boost_posterior": 266,
+          "boost_prior": 61,
+          "boost_window": 146,
+          "delayed_field": 297,
+          "delayed_peak": 218,
+          "delayed_phase": 239,
+          "delayed_posterior": 266,
+          "delayed_prior": 55,
+          "delayed_window": 151,
+          "flux_field": 87,
+          "flux_peak": 65,
+          "flux_phase": 73,
+          "flux_posterior": 83,
+          "flux_prior": 20,
+          "flux_window": 45,
+          "intensity_field": 186,
+          "intensity_peak": 142,
+          "intensity_phase": 150,
+          "intensity_posterior": 171,
+          "intensity_prior": 42,
+          "intensity_window": 93,
+          "learn_field": 305,
+          "learn_peak": 221,
+          "learn_phase": 239,
+          "learn_posterior": 275,
+          "learn_prior": 62,
+          "learn_window": 154,
+          "phase_field": 180,
+          "phase_peak": 137,
+          "phase_phase": 143,
+          "phase_posterior": 160,
+          "phase_prior": 28,
+          "phase_window": 95,
+          "reverse": 16,
+          "shift": 84
+        },
+        "hit": 305,
+        "hybrid": {
+          "gap": 0.007633587786259555,
+          "name": "boost_field",
+          "rate": 0.5744274809160306,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.07442748091603058,
+          "name": "delayed_posterior",
+          "rate": 0.5076335877862596,
+          "ties": [
+            "delayed_posterior",
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.5820610687022901
+      },
+      "late_tick": {
+        "counts": {
+          "boost_field": 300,
+          "boost_peak": 219,
+          "boost_phase": 237,
+          "boost_posterior": 265,
+          "boost_prior": 61,
+          "boost_window": 146,
+          "delayed_field": 300,
+          "delayed_peak": 220,
+          "delayed_phase": 241,
+          "delayed_posterior": 269,
+          "delayed_prior": 54,
+          "delayed_window": 153,
+          "flux_field": 267,
+          "flux_peak": 201,
+          "flux_phase": 235,
+          "flux_posterior": 248,
+          "flux_prior": 50,
+          "flux_window": 143,
+          "intensity_field": 186,
+          "intensity_peak": 142,
+          "intensity_phase": 150,
+          "intensity_posterior": 171,
+          "intensity_prior": 41,
+          "intensity_window": 91,
+          "learn_field": 304,
+          "learn_peak": 221,
+          "learn_phase": 239,
+          "learn_posterior": 274,
+          "learn_prior": 62,
+          "learn_window": 154,
+          "phase_field": 256,
+          "phase_peak": 189,
+          "phase_phase": 203,
+          "phase_posterior": 227,
+          "phase_prior": 48,
+          "phase_window": 138,
+          "reverse": 15,
+          "shift": 80
+        },
+        "hit": 304,
+        "hybrid": {
+          "gap": 0.007633587786259555,
+          "name": "delayed_field",
+          "rate": 0.5725190839694656,
+          "ties": [
+            "delayed_field",
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.06679389312977091,
+          "name": "delayed_posterior",
+          "rate": 0.5133587786259542,
+          "ties": [
+            "delayed_posterior"
+          ]
+        },
+        "rate": 0.5801526717557252
+      },
+      "mean": {
+        "counts": {
+          "boost_field": 302,
+          "boost_peak": 219,
+          "boost_phase": 239,
+          "boost_posterior": 268,
+          "boost_prior": 60,
+          "boost_window": 147,
+          "delayed_field": 298,
+          "delayed_peak": 217,
+          "delayed_phase": 239,
+          "delayed_posterior": 269,
+          "delayed_prior": 53,
+          "delayed_window": 153,
+          "flux_field": 87,
+          "flux_peak": 65,
+          "flux_phase": 72,
+          "flux_posterior": 84,
+          "flux_prior": 19,
+          "flux_window": 45,
+          "intensity_field": 187,
+          "intensity_peak": 140,
+          "intensity_phase": 151,
+          "intensity_posterior": 173,
+          "intensity_prior": 42,
+          "intensity_window": 95,
+          "learn_field": 306,
+          "learn_peak": 222,
+          "learn_phase": 242,
+          "learn_posterior": 279,
+          "learn_prior": 61,
+          "learn_window": 155,
+          "phase_field": 180,
+          "phase_peak": 136,
+          "phase_phase": 144,
+          "phase_posterior": 161,
+          "phase_prior": 27,
+          "phase_window": 96,
+          "reverse": 16,
+          "shift": 84
+        },
+        "hit": 306,
+        "hybrid": {
+          "gap": 0.007633587786259555,
+          "name": "boost_field",
+          "rate": 0.5763358778625954,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.07061068702290074,
+          "name": "delayed_posterior",
+          "rate": 0.5133587786259542,
+          "ties": [
+            "delayed_posterior"
+          ]
+        },
+        "rate": 0.583969465648855
+      },
+      "mm100": {
+        "counts": {
+          "boost_field": 330,
+          "boost_peak": 263,
+          "boost_phase": 290,
+          "boost_posterior": 304,
+          "boost_prior": 83,
+          "boost_window": 200,
+          "delayed_field": 321,
+          "delayed_peak": 272,
+          "delayed_phase": 294,
+          "delayed_posterior": 298,
+          "delayed_prior": 76,
+          "delayed_window": 199,
+          "flux_field": 97,
+          "flux_peak": 80,
+          "flux_phase": 91,
+          "flux_posterior": 95,
+          "flux_prior": 26,
+          "flux_window": 63,
+          "intensity_field": 204,
+          "intensity_peak": 165,
+          "intensity_phase": 177,
+          "intensity_posterior": 189,
+          "intensity_prior": 61,
+          "intensity_window": 130,
+          "learn_field": 337,
+          "learn_peak": 272,
+          "learn_phase": 299,
+          "learn_posterior": 310,
+          "learn_prior": 83,
+          "learn_window": 211,
+          "phase_field": 190,
+          "phase_peak": 161,
+          "phase_phase": 176,
+          "phase_posterior": 177,
+          "phase_prior": 41,
+          "phase_window": 134,
+          "reverse": 33,
+          "shift": 93
+        },
+        "hit": 337,
+        "hybrid": {
+          "gap": 0.013358778625954248,
+          "name": "boost_field",
+          "rate": 0.6297709923664122,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.0629770992366413,
+          "name": "boost_posterior",
+          "rate": 0.5801526717557252,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.6431297709923665
+      },
+      "mm125": {
+        "counts": {
+          "boost_field": 343,
+          "boost_peak": 303,
+          "boost_phase": 316,
+          "boost_posterior": 318,
+          "boost_prior": 114,
+          "boost_window": 242,
+          "delayed_field": 331,
+          "delayed_peak": 303,
+          "delayed_phase": 311,
+          "delayed_posterior": 312,
+          "delayed_prior": 102,
+          "delayed_window": 244,
+          "flux_field": 100,
+          "flux_peak": 95,
+          "flux_phase": 96,
+          "flux_posterior": 98,
+          "flux_prior": 32,
+          "flux_window": 79,
+          "intensity_field": 212,
+          "intensity_peak": 185,
+          "intensity_phase": 191,
+          "intensity_posterior": 198,
+          "intensity_prior": 79,
+          "intensity_window": 151,
+          "learn_field": 353,
+          "learn_peak": 312,
+          "learn_phase": 324,
+          "learn_posterior": 324,
+          "learn_prior": 114,
+          "learn_window": 251,
+          "phase_field": 194,
+          "phase_peak": 180,
+          "phase_phase": 182,
+          "phase_posterior": 181,
+          "phase_prior": 61,
+          "phase_window": 153,
+          "reverse": 49,
+          "shift": 96
+        },
+        "hit": 353,
+        "hybrid": {
+          "gap": 0.01908396946564883,
+          "name": "boost_field",
+          "rate": 0.6545801526717557,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.06679389312977102,
+          "name": "boost_posterior",
+          "rate": 0.6068702290076335,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.6736641221374046
+      },
+      "mm200": {
+        "counts": {
+          "boost_field": 368,
+          "boost_peak": 344,
+          "boost_phase": 346,
+          "boost_posterior": 340,
+          "boost_prior": 167,
+          "boost_window": 309,
+          "delayed_field": 356,
+          "delayed_peak": 335,
+          "delayed_phase": 336,
+          "delayed_posterior": 327,
+          "delayed_prior": 146,
+          "delayed_window": 296,
+          "flux_field": 106,
+          "flux_peak": 103,
+          "flux_phase": 104,
+          "flux_posterior": 100,
+          "flux_prior": 46,
+          "flux_window": 93,
+          "intensity_field": 229,
+          "intensity_peak": 213,
+          "intensity_phase": 215,
+          "intensity_posterior": 212,
+          "intensity_prior": 118,
+          "intensity_window": 196,
+          "learn_field": 375,
+          "learn_peak": 352,
+          "learn_phase": 352,
+          "learn_posterior": 345,
+          "learn_prior": 170,
+          "learn_window": 314,
+          "phase_field": 204,
+          "phase_peak": 191,
+          "phase_phase": 193,
+          "phase_posterior": 190,
+          "phase_prior": 102,
+          "phase_window": 178,
+          "reverse": 127,
+          "shift": 112
+        },
+        "hit": 375,
+        "hybrid": {
+          "gap": 0.013358778625954248,
+          "name": "boost_field",
+          "rate": 0.7022900763358778,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.05534351145038163,
+          "name": "boost_phase",
+          "rate": 0.6603053435114504,
+          "ties": [
+            "boost_phase"
+          ]
+        },
+        "rate": 0.7156488549618321
+      },
+      "mm25": {
+        "counts": {
+          "boost_field": 69,
+          "boost_peak": 30,
+          "boost_phase": 36,
+          "boost_posterior": 58,
+          "boost_prior": 3,
+          "boost_window": 14,
+          "delayed_field": 82,
+          "delayed_peak": 33,
+          "delayed_phase": 39,
+          "delayed_posterior": 60,
+          "delayed_prior": 1,
+          "delayed_window": 12,
+          "flux_field": 29,
+          "flux_peak": 11,
+          "flux_phase": 11,
+          "flux_posterior": 17,
+          "flux_prior": 0,
+          "flux_window": 4,
+          "intensity_field": 48,
+          "intensity_peak": 17,
+          "intensity_phase": 28,
+          "intensity_posterior": 44,
+          "intensity_prior": 2,
+          "intensity_window": 9,
+          "learn_field": 69,
+          "learn_peak": 28,
+          "learn_phase": 39,
+          "learn_posterior": 58,
+          "learn_prior": 4,
+          "learn_window": 13,
+          "phase_field": 56,
+          "phase_peak": 18,
+          "phase_phase": 28,
+          "phase_posterior": 38,
+          "phase_prior": 1,
+          "phase_window": 11,
+          "reverse": 1,
+          "shift": 18
+        },
+        "hit": 69,
+        "hybrid": {
+          "gap": -0.024809160305343525,
+          "name": "delayed_field",
+          "rate": 0.15648854961832062,
+          "ties": [
+            "delayed_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.01717557251908397,
+          "name": "delayed_posterior",
+          "rate": 0.11450381679389313,
+          "ties": [
+            "delayed_posterior"
+          ]
+        },
+        "rate": 0.1316793893129771
+      },
+      "mm50": {
+        "counts": {
+          "boost_field": 218,
+          "boost_peak": 130,
+          "boost_phase": 141,
+          "boost_posterior": 197,
+          "boost_prior": 31,
+          "boost_window": 72,
+          "delayed_field": 227,
+          "delayed_peak": 128,
+          "delayed_phase": 144,
+          "delayed_posterior": 183,
+          "delayed_prior": 29,
+          "delayed_window": 83,
+          "flux_field": 67,
+          "flux_peak": 42,
+          "flux_phase": 44,
+          "flux_posterior": 59,
+          "flux_prior": 10,
+          "flux_window": 26,
+          "intensity_field": 146,
+          "intensity_peak": 82,
+          "intensity_phase": 94,
+          "intensity_posterior": 123,
+          "intensity_prior": 20,
+          "intensity_window": 51,
+          "learn_field": 223,
+          "learn_peak": 128,
+          "learn_phase": 144,
+          "learn_posterior": 205,
+          "learn_prior": 31,
+          "learn_window": 79,
+          "phase_field": 141,
+          "phase_peak": 79,
+          "phase_phase": 92,
+          "phase_posterior": 112,
+          "phase_prior": 12,
+          "phase_window": 59,
+          "reverse": 3,
+          "shift": 65
+        },
+        "hit": 223,
+        "hybrid": {
+          "gap": -0.007633587786259555,
+          "name": "delayed_field",
+          "rate": 0.43320610687022904,
+          "ties": [
+            "delayed_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.04961832061068705,
+          "name": "boost_posterior",
+          "rate": 0.37595419847328243,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.4255725190839695
+      },
+      "mm65": {
+        "counts": {
+          "boost_field": 280,
+          "boost_peak": 180,
+          "boost_phase": 205,
+          "boost_posterior": 240,
+          "boost_prior": 44,
+          "boost_window": 124,
+          "delayed_field": 277,
+          "delayed_peak": 185,
+          "delayed_phase": 201,
+          "delayed_posterior": 244,
+          "delayed_prior": 41,
+          "delayed_window": 121,
+          "flux_field": 79,
+          "flux_peak": 56,
+          "flux_phase": 63,
+          "flux_posterior": 75,
+          "flux_prior": 14,
+          "flux_window": 36,
+          "intensity_field": 176,
+          "intensity_peak": 114,
+          "intensity_phase": 129,
+          "intensity_posterior": 158,
+          "intensity_prior": 29,
+          "intensity_window": 80,
+          "learn_field": 284,
+          "learn_peak": 182,
+          "learn_phase": 203,
+          "learn_posterior": 247,
+          "learn_prior": 45,
+          "learn_window": 130,
+          "phase_field": 170,
+          "phase_peak": 111,
+          "phase_phase": 125,
+          "phase_posterior": 142,
+          "phase_prior": 20,
+          "phase_window": 79,
+          "reverse": 10,
+          "shift": 77
+        },
+        "hit": 284,
+        "hybrid": {
+          "gap": 0.007633587786259555,
+          "name": "boost_field",
+          "rate": 0.5343511450381679,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.07633587786259544,
+          "name": "delayed_posterior",
+          "rate": 0.46564885496183206,
+          "ties": [
+            "delayed_posterior"
+          ]
+        },
+        "rate": 0.5419847328244275
+      },
+      "mm70": {
+        "counts": {
+          "boost_field": 290,
+          "boost_peak": 195,
+          "boost_phase": 222,
+          "boost_posterior": 254,
+          "boost_prior": 52,
+          "boost_window": 133,
+          "delayed_field": 288,
+          "delayed_peak": 199,
+          "delayed_phase": 220,
+          "delayed_posterior": 254,
+          "delayed_prior": 46,
+          "delayed_window": 137,
+          "flux_field": 86,
+          "flux_peak": 59,
+          "flux_phase": 70,
+          "flux_posterior": 80,
+          "flux_prior": 15,
+          "flux_window": 41,
+          "intensity_field": 179,
+          "intensity_peak": 121,
+          "intensity_phase": 142,
+          "intensity_posterior": 162,
+          "intensity_prior": 35,
+          "intensity_window": 88,
+          "learn_field": 295,
+          "learn_peak": 198,
+          "learn_phase": 225,
+          "learn_posterior": 261,
+          "learn_prior": 52,
+          "learn_window": 138,
+          "phase_field": 173,
+          "phase_peak": 120,
+          "phase_phase": 135,
+          "phase_posterior": 151,
+          "phase_prior": 23,
+          "phase_window": 86,
+          "reverse": 12,
+          "shift": 81
+        },
+        "hit": 295,
+        "hybrid": {
+          "gap": 0.009541984732824416,
+          "name": "boost_field",
+          "rate": 0.5534351145038168,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.0782442748091603,
+          "name": "delayed_posterior",
+          "rate": 0.4847328244274809,
+          "ties": [
+            "delayed_posterior",
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.5629770992366412
+      },
+      "mm80": {
+        "counts": {
+          "boost_field": 313,
+          "boost_peak": 231,
+          "boost_phase": 249,
+          "boost_posterior": 278,
+          "boost_prior": 67,
+          "boost_window": 157,
+          "delayed_field": 303,
+          "delayed_peak": 232,
+          "delayed_phase": 249,
+          "delayed_posterior": 276,
+          "delayed_prior": 60,
+          "delayed_window": 160,
+          "flux_field": 90,
+          "flux_peak": 71,
+          "flux_phase": 75,
+          "flux_posterior": 90,
+          "flux_prior": 21,
+          "flux_window": 46,
+          "intensity_field": 191,
+          "intensity_peak": 148,
+          "intensity_phase": 155,
+          "intensity_posterior": 175,
+          "intensity_prior": 46,
+          "intensity_window": 104,
+          "learn_field": 316,
+          "learn_peak": 236,
+          "learn_phase": 256,
+          "learn_posterior": 284,
+          "learn_prior": 67,
+          "learn_window": 166,
+          "phase_field": 185,
+          "phase_peak": 144,
+          "phase_phase": 153,
+          "phase_posterior": 167,
+          "phase_prior": 30,
+          "phase_window": 103,
+          "reverse": 18,
+          "shift": 86
+        },
+        "hit": 316,
+        "hybrid": {
+          "gap": 0.005725190839694694,
+          "name": "boost_field",
+          "rate": 0.5973282442748091,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.0725190839694656,
+          "name": "boost_posterior",
+          "rate": 0.5305343511450382,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.6030534351145038
+      },
+      "mm85": {
+        "counts": {
+          "boost_field": 319,
+          "boost_peak": 239,
+          "boost_phase": 260,
+          "boost_posterior": 281,
+          "boost_prior": 75,
+          "boost_window": 176,
+          "delayed_field": 312,
+          "delayed_peak": 246,
+          "delayed_phase": 261,
+          "delayed_posterior": 284,
+          "delayed_prior": 67,
+          "delayed_window": 167,
+          "flux_field": 95,
+          "flux_peak": 75,
+          "flux_phase": 79,
+          "flux_posterior": 91,
+          "flux_prior": 24,
+          "flux_window": 49,
+          "intensity_field": 194,
+          "intensity_peak": 152,
+          "intensity_phase": 166,
+          "intensity_posterior": 180,
+          "intensity_prior": 54,
+          "intensity_window": 113,
+          "learn_field": 324,
+          "learn_peak": 247,
+          "learn_phase": 267,
+          "learn_posterior": 289,
+          "learn_prior": 75,
+          "learn_window": 186,
+          "phase_field": 188,
+          "phase_peak": 151,
+          "phase_phase": 157,
+          "phase_posterior": 169,
+          "phase_prior": 36,
+          "phase_window": 113,
+          "reverse": 20,
+          "shift": 89
+        },
+        "hit": 324,
+        "hybrid": {
+          "gap": 0.009541984732824416,
+          "name": "boost_field",
+          "rate": 0.6087786259541985,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.07633587786259544,
+          "name": "delayed_posterior",
+          "rate": 0.5419847328244275,
+          "ties": [
+            "delayed_posterior"
+          ]
+        },
+        "rate": 0.6183206106870229
+      },
+      "strict_closest": {
+        "counts": {
+          "boost_field": 299,
+          "boost_peak": 218,
+          "boost_phase": 236,
+          "boost_posterior": 264,
+          "boost_prior": 58,
+          "boost_window": 143,
+          "delayed_field": 294,
+          "delayed_peak": 216,
+          "delayed_phase": 238,
+          "delayed_posterior": 264,
+          "delayed_prior": 51,
+          "delayed_window": 148,
+          "flux_field": 85,
+          "flux_peak": 65,
+          "flux_phase": 73,
+          "flux_posterior": 83,
+          "flux_prior": 17,
+          "flux_window": 45,
+          "intensity_field": 183,
+          "intensity_peak": 141,
+          "intensity_phase": 149,
+          "intensity_posterior": 168,
+          "intensity_prior": 40,
+          "intensity_window": 91,
+          "learn_field": 302,
+          "learn_peak": 220,
+          "learn_phase": 238,
+          "learn_posterior": 273,
+          "learn_prior": 59,
+          "learn_window": 149,
+          "phase_field": 180,
+          "phase_peak": 137,
+          "phase_phase": 143,
+          "phase_posterior": 159,
+          "phase_prior": 25,
+          "phase_window": 94,
+          "reverse": 16,
+          "shift": 84
+        },
+        "hit": 302,
+        "hybrid": {
+          "gap": 0.005725190839694694,
+          "name": "boost_field",
+          "rate": 0.5706106870229007,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.07251908396946571,
+          "name": "delayed_posterior",
+          "rate": 0.5038167938931297,
+          "ties": [
+            "delayed_posterior",
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.5763358778625954
+      },
+      "time": {
+        "counts": {
+          "boost_field": 425,
+          "boost_peak": 425,
+          "boost_phase": 425,
+          "boost_posterior": 425,
+          "boost_prior": 425,
+          "boost_window": 425,
+          "delayed_field": 394,
+          "delayed_peak": 394,
+          "delayed_phase": 394,
+          "delayed_posterior": 394,
+          "delayed_prior": 394,
+          "delayed_window": 394,
+          "flux_field": 114,
+          "flux_peak": 114,
+          "flux_phase": 114,
+          "flux_posterior": 114,
+          "flux_prior": 114,
+          "flux_window": 114,
+          "intensity_field": 274,
+          "intensity_peak": 274,
+          "intensity_phase": 274,
+          "intensity_posterior": 274,
+          "intensity_prior": 274,
+          "intensity_window": 274,
+          "learn_field": 429,
+          "learn_peak": 429,
+          "learn_phase": 429,
+          "learn_posterior": 429,
+          "learn_prior": 429,
+          "learn_window": 429,
+          "phase_field": 231,
+          "phase_peak": 231,
+          "phase_phase": 231,
+          "phase_posterior": 231,
+          "phase_prior": 231,
+          "phase_window": 231,
+          "reverse": 400,
+          "shift": 176
+        },
+        "hit": 429,
+        "hybrid": {
+          "gap": 0.0,
+          "name": "learn_phase",
+          "rate": 0.8187022900763359,
+          "ties": [
+            "learn_phase",
+            "learn_peak",
+            "learn_posterior",
+            "learn_prior",
+            "learn_window"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.007633587786259555,
+          "name": "boost_phase",
+          "rate": 0.8110687022900763,
+          "ties": [
+            "boost_phase",
+            "boost_peak",
+            "boost_posterior",
+            "boost_prior",
+            "boost_window"
+          ]
+        },
+        "rate": 0.8187022900763359
+      },
+      "unpadded": {
+        "counts": {
+          "boost_field": 302,
+          "boost_peak": 219,
+          "boost_phase": 237,
+          "boost_posterior": 266,
+          "boost_prior": 61,
+          "boost_window": 146,
+          "delayed_field": 296,
+          "delayed_peak": 217,
+          "delayed_phase": 238,
+          "delayed_posterior": 265,
+          "delayed_prior": 55,
+          "delayed_window": 151,
+          "flux_field": 87,
+          "flux_peak": 65,
+          "flux_phase": 73,
+          "flux_posterior": 83,
+          "flux_prior": 20,
+          "flux_window": 45,
+          "intensity_field": 186,
+          "intensity_peak": 142,
+          "intensity_phase": 150,
+          "intensity_posterior": 171,
+          "intensity_prior": 42,
+          "intensity_window": 93,
+          "learn_field": 306,
+          "learn_peak": 221,
+          "learn_phase": 239,
+          "learn_posterior": 275,
+          "learn_prior": 62,
+          "learn_window": 154,
+          "phase_field": 179,
+          "phase_peak": 137,
+          "phase_phase": 144,
+          "phase_posterior": 159,
+          "phase_prior": 28,
+          "phase_window": 95,
+          "reverse": 16,
+          "shift": 84
+        },
+        "hit": 306,
+        "hybrid": {
+          "gap": 0.007633587786259555,
+          "name": "boost_field",
+          "rate": 0.5763358778625954,
+          "ties": [
+            "boost_field"
+          ]
+        },
+        "n": 524,
+        "principal": {
+          "gap": 0.07633587786259544,
+          "name": "boost_posterior",
+          "rate": 0.5076335877862596,
+          "ties": [
+            "boost_posterior"
+          ]
+        },
+        "rate": 0.583969465648855
+      }
+    }
+  }
+}
