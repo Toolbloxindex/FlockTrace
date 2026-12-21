@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T13:18:27+00:00",
+  "sha256": "aedea3677493f4ff0d6b0b16c9f2d95e08e907176a39b9ebd9e82bc51b0f694c",
+  "snapshot": {
+    "run": "finch-coupling",
+    "created_utc": "2026-12-21T13:18:27+00:00",
+    "stage": "confirmation",
+    "parent_run": "finch-radio",
+    "question": "Do transmitter signal changes and camera movement support a stable radio-to-track map without using any caller fields?",
+    "user_and_decision": "Determine whether the radio-to-camera ordering is unambiguous in both other experiments, even if they have differing slot conventions.",
+    "closest_work_and_urls": "https://doi.org/10.7717/peerj.20203, https://huggingface.co/datasets/songbirdini/v33da and Who Called? Basha et al. Color inconsistencies, previous body studies, version comparisons and one development date BP01 July 31 are known.",
+    "novel_difference": "Use relative phases and signal power to compare the motion of each transmitter with each candidate. Require separation, stability and time dependence.",
+    "data_version_access_and_rights": "Pinned V33DA d8c4d256864474d1d58810c25ac9c9c4b01d8db2 CC BY 4.0. All metadata previously cached.",
+    "ground_truth_and_limitations": "Relative co-movement only. No known ground truth for hidden permutations or effect on caller identity.",
+    "independent_unit_and_split": "All clips in BP02 May 24, 2022 and BP05 July 10, 2023. Require both groups using the identical code and criteria. No caller details in the study.",
+    "baselines_and_budget": "All radio-to-pose permutations, power or relative phase alone, timing control.",
+    "primary_metric_and_minimum_effect": "At least 1000 clips 20 files 400 per half. Exact map replicated in both halves. Mean Spearman >=.42, min>=.27. Gap over runner >=.075 and all row gaps >=.12. Time control loss >=.25.",
+    "stop_condition": "Any threshold miss stops. Structural inconsistency inconclusive.",
+    "negative_control": "Half-cycle roll of telemetry within file and synthetic permutation and ties.",
+    "cost_ceiling_and_time_limit": "Local CPU 15 min, 0 CU.",
+    "command": "cd ../FlockTrace && python -B radio/associate.py score confirm  # SHA256 cee7f3c252452de4f28163b6a5ae74cf6a95db2cec3d6b2ce2f2d5a217a5e8f4"
+  }
+}
