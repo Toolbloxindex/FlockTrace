@@ -1,0 +1,38 @@
+# Can microphones find the time and place of an unsignalled call?
+
+This experiment deliberately takes away all call boundaries, all camera positions, all body channels and the number of birds at inference. It proposes up to twelve time and location pairs for a long microphone recording. A researcher could use these as places to inspect before matching to trajectories. Proposals are offline. There is no claim of live operation, complete detection, source separation or recognition of individuals.
+
+## New target
+
+Use [V33DA++](https://huggingface.co/datasets/songbirdini/v33da_pp/tree/bfbd233f0e83a1dbb7159f0b830f2e3bda16c3d7) and the original [V33DA release](https://huggingface.co/datasets/songbirdini/v33da/tree/d8c4d256864474d1d58810c25ac9c9c4b01d8db2). Both are by Maris Basha and coauthors under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The long windows in the overlap companion cover about four seconds of audio, but usually only a small fraction has pose frames. Use independently annotated **other single-caller events** in those windows for sparse spatial and temporal evaluation. The center event has already been used for interval attribution. It is never a target of this experiment.
+
+Match the 33,625 single-call identifiers by their audio stems across the two releases. Every one matches, although their row orders differ. Within an original recording, assign each single call to the closest overlap interval by the gap between intervals. Ties follow the published overlap row order. Require a gap of 0.20 through 1.80 seconds, at least 40 ms of call, and start and end within 1.85 seconds of the outer ends of that overlap interval. Take each selected target once. Process the entire assigned long window, including the center. Charge all twelve guesses even when some concern the center or unverified events. An unmatched guess need not be a false alarm. Recall here measures yield for the known targets under a fixed search budget. The windows are enriched for nearby calls. These data cannot estimate false-alarm rates or precision in open-ended recordings.
+
+| Role | Dates | Distinct evaluated calls | Source recordings | Long windows |
+|---|---|---:|---:|---:|
+| Fitting, BP01 | 31 July to 5 August 2021 | 2,429 | 103 | 762 |
+| Development, BP01 | 6 August 2021 | 383 | 19 | 105 |
+| Primary pilot, BP01 | 7 to 9 August 2021 | 524 | 26 | 158 |
+| Reserved replication, BP02 | 24 to 26 May 2022 | 1,820 | 113 | 631 |
+
+The BP01 fit and development sets use every known single call in each selected window for training and checkpoint selection, including repeated appearances. This gives 4,225 distinct fitting calls in 6,412 appearances and 592 development calls in 889 appearances. A missing annotation means no target reward. It does not imply silence. Weights are fitted within BP01. The calibration comes from the earlier BP01 training partition. No new volunteer, additional institution or independent recording apparatus is involved.
+
+For the pilot, verify all selected microphone files against pinned release objects. Save time and location proposals for all methods before joining to held single-call identities or keypoints. The adjacent target time ranges and sample allocation were inspected for design. They are withheld from the forecasting process. Each fixed target position is the temporal median of the supplied 3D beak marker for its verified slot. Locate times relative to the long waveform by matching the short focal recording exactly in all five channels. That alignment is for fitting labels and then for grading completed forecasts. No lag fit to a model response is permitted. An unaligned case or missing coverage makes the conclusion inconclusive. The BP02 endpoints stay separate. Running a replication requires a separate locked plan.
+
+## Algorithm and controls
+
+The frozen architecture scans a five-channel recording every 256 samples at 24,414.0625 Hz. A 1,024-sample Hann window produces band levels, spectral changes, relative microphone levels and cross-correlation statistics. A temporal convolutional network predicts the likelihood of hitting a verified region. Its local filters have no absolute time inputs. Retain the best twelve responses separated by at least eight steps (83.9 ms), omitting the first and last four steps. For each proposal, project the ten observed pair correlations onto 2,457 points at 50 mm spacing. Sample each predicted microphone delay at five offsets. A shared pointwise network scores the locations, using the local lag profiles, coordinates, measured levels and geometric attenuation. Read out a weighted position within 175 mm of the peak. The spatial domain is based on the fitting data. The apparatus is assumed fixed.
+
+Train with seed 879313 for 1,250 AdamW updates. Select the time checkpoint by the lowest development loss and spatial checkpoint by the lowest mean development distance. Retain both independently. The [development log](DESIGN.md) describes the small subset used to choose the methods and endpoint. The pilot has not been used to rank variants.
+
+The 25 principal rivals cross five time proposals with five conventional position estimates. Timing options are mean log-band energy, positive spectral change, that change delayed by two frames, phase agreement and a matched supervised gradient-boosted tree. The position options are the strongest calibrated phase grid point, a local weighted average near the phase maximum, a lag-tolerant profile, a prior alone and a prior-weighted response. Report the ten hybrids separately to distinguish which neural component helps. They include using the same learned timing with the conventional locators and the learned locator with each alternative timing. No claim that both neural components are needed without evidence against the hybrids.
+
+## Decision
+
+A strict hit requires a timestamp inside the released call interval with **no additional grace** and a location no farther than **75 mm** from the median beak point. Solve maximum-cardinality one-to-one assignment within each window. Report each method's count and recovery fraction. Secondary diagnostics include 150 mm, an extra ±20 ms at 150 mm, time alone, three or six guesses and agreement with the closest tracked bird. Excluding the timing grace and tightening the distance cutoff were decisions informed by the development examples. They preserve a distinction between the requested time and the edge of a surrounding transient.
+
+Require at least 400 calls in 20 recordings. Primary recovery must reach 45%, with a margin of at least five percentage points over every principal rival. Require a positive lower bound in 20,000 paired whole-recording resamples using seed 433109, with rival reselection and 2.5% and 97.5% percentiles. Require a positive lead with equal recording weights and at least two of three date wins against the strongest comparator that day. Both reversing microphones and shifting proposal times circularly by about one second must lose at least 20 percentage points each, with the shift applied to all twelve proposals. No substitution of variants. A numerical miss stops the primary claim. The earlier conditional attribution decision is a different question.
+
+## Resources
+
+One named Colab GPU at a time under a separate reserved ceiling. Up to 13.6 GB of recorded response data including retries from the two public audio sources per fresh run. The location labels and microphone data are never passed together at test time. The runner saves model arrays, training metadata and blind guesses. The release includes the derived quantities needed for checks. A new full acquisition requires disk for the compressed source shards and decoded microphone windows.

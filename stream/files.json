@@ -1,0 +1,149 @@
+{
+  "source": "https://huggingface.co/datasets/songbirdini/v33da_pp",
+  "revision": "bfbd233f0e83a1dbb7159f0b830f2e3bda16c3d7",
+  "files": [
+    {
+      "name": "padded/v33da_pp_padded-00000.parquet",
+      "size": 4146801170,
+      "sha256": "a3a83a33405f2f17194d3eed804778f63b1ab3d333844a18d14ca9ba03e15b38"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00001.parquet",
+      "size": 4121046174,
+      "sha256": "6fe1eb18ba1305e99d63680352f22e467c1febb1852b006c75f41196deb7300b"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00002.parquet",
+      "size": 4066048096,
+      "sha256": "20761e08b20d44318a81b983ab04c8a7ab012af6921467003476d347357fa081"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00003.parquet",
+      "size": 4051717052,
+      "sha256": "bfbb714aafba59f12ab58545a28f40077f1faf04b30d19ed4f0ab1d5dc06ec61"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00004.parquet",
+      "size": 4170391204,
+      "sha256": "76362e7c27e0691996ee3f54f1122c959b9130d58ed398266038dc7d2fe1e874"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00005.parquet",
+      "size": 3977923936,
+      "sha256": "8021cace19cf1cff87aff2fc949bd669b9e0bcbaa86236d5f4a8d07d96689ac0"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00006.parquet",
+      "size": 3867436996,
+      "sha256": "87881d384021d8a7961a4a58d7150aeb3fe936cba6e0d75adda8af44d0cd58bf"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00007.parquet",
+      "size": 3881327700,
+      "sha256": "34accb8ca114e38cf27124ffa80fefe37a81fae24bbc569510b3f211b95ad233"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00008.parquet",
+      "size": 3906508884,
+      "sha256": "f38e6f41b8a445bc320bca04ab5ed953c0a66a76f181a2d5f24ced97adbc8b1f"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00009.parquet",
+      "size": 3848475904,
+      "sha256": "458ff69b85c08bde7ab4f78b6fe5450b2d0c1505705f2802dc60b9981036e7f7"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00010.parquet",
+      "size": 3354767603,
+      "sha256": "06aade2ea7c900cb026de676c08fb110aa2c5f7a085585064a99617171c9d176"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00011.parquet",
+      "size": 3624946230,
+      "sha256": "0a2dbd523d6e7af5aecb15d00121898816797e472a9cd071f882c91e236e3454"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00012.parquet",
+      "size": 3629912354,
+      "sha256": "b8b1dcf4ca3a3ec99769557d25c68bbb1a9c81d6344864130c023007754405e0"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00013.parquet",
+      "size": 3644123706,
+      "sha256": "0e8fe43a14771180ae371b7cfaec4c38f65f63f8bd9ec2027123c5172a0fbb40"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00014.parquet",
+      "size": 3607748942,
+      "sha256": "da49a33571f0e93e2c38a4a8aab135b7d7fb05f313e8aa2eda1f26a61fd094df"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00015.parquet",
+      "size": 3651471446,
+      "sha256": "692c9547f55d63468628f8f609bf751c2dd6acfa832fda77bc98b5df66d08d09"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00016.parquet",
+      "size": 3599990273,
+      "sha256": "e8f03209dcc6c79faf7a4e737b02a9ef60d7400d5466374f582570847151f107"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00017.parquet",
+      "size": 3547982549,
+      "sha256": "4625cae5d2f05c3b1ef887a8adf438952aed5950bf34bf1d3347adb2960c231e"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00018.parquet",
+      "size": 3676499965,
+      "sha256": "40c92ec9b7add980e83c9a7c96600c07602a5008deff20d733f1b29e0caf4c7b"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00019.parquet",
+      "size": 3680819295,
+      "sha256": "69683d7711560f57a9d531981effea4c103afe3e593f8ee9db3bff8eb2e08a55"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00020.parquet",
+      "size": 3672897575,
+      "sha256": "2cde18680abe9eee73d32918449e02c0d70f9ebd2db377aa54028d6ac2de6b17"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00021.parquet",
+      "size": 3627244275,
+      "sha256": "a9d6503751f983322cf404577a57b89a4588d9f6c2f71ee4b540b1af68f011f2"
+    },
+    {
+      "name": "padded/v33da_pp_padded-00022.parquet",
+      "size": 1630541462,
+      "sha256": "db10efd07716489d171af5b208e9245b74824e86c181d32fe157af74b6a52b1a"
+    },
+    {
+      "name": "overlap_padded/v33da_pp_overlap_padded-00000.parquet",
+      "size": 2468735676,
+      "sha256": "dff4732cf11b4befac3b46d089c80811f7e1ccbaaef30866bc0d927e17c2845b"
+    },
+    {
+      "name": "overlap_padded/v33da_pp_overlap_padded-00001.parquet",
+      "size": 2355118132,
+      "sha256": "88d8ba205355f7ef2045eafb00b9d9eb992073a1a839ced5e6a843fafb10d87b"
+    },
+    {
+      "name": "overlap_padded/v33da_pp_overlap_padded-00002.parquet",
+      "size": 2238543389,
+      "sha256": "f6325d6c5d5f7a5c7abd7cc60f7c333acff047960dde11e424870430f3702ce6"
+    },
+    {
+      "name": "overlap_padded/v33da_pp_overlap_padded-00003.parquet",
+      "size": 2200819632,
+      "sha256": "52ca5cdba834ff02fb008e3db645f02b8f726cd0e5b4fd3960ce6e9ec4a153c7"
+    },
+    {
+      "name": "overlap_padded/v33da_pp_overlap_padded-00004.parquet",
+      "size": 1152625686,
+      "sha256": "69ef6d5a886b7f669dfba8f0dc5a8b1a2c6e6b21b7c6ee27ab758e2c006b9c25"
+    }
+  ],
+  "license": "CC BY 4.0",
+  "authors": "Maris Basha, Yuhang Wang, Xiaoran Chen, Longbiao Cheng, Luca Yapura, Anja T. Zai, Mathieu Salzmann and Richard Hahnloser. V33DA++, NeurIPS 2026 companion release.",
+  "reference": "https://arxiv.org/abs/2610.38109"
+}

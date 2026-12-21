@@ -1,0 +1,32 @@
+{
+  "bp01": {
+    "aligned": 174,
+    "frames": 14874,
+    "frames_in_prior_group": 0,
+    "matching_blocks_across_groups": 0,
+    "max_offset": 1,
+    "missing_reciprocal_annotations": 0,
+    "pairs_1ms": 174,
+    "positive_pairs": 123
+  },
+  "bp02": {
+    "aligned": 108,
+    "frames": 11765,
+    "frames_in_prior_group": 0,
+    "matching_blocks_across_groups": 0,
+    "max_offset": 2,
+    "missing_reciprocal_annotations": 0,
+    "pairs_1ms": 108,
+    "positive_pairs": 78
+  },
+  "bp05": {
+    "aligned": 0,
+    "frames": 232,
+    "frames_in_prior_group": 0,
+    "matching_blocks_across_groups": 0,
+    "max_offset": null,
+    "missing_reciprocal_annotations": 0,
+    "pairs_1ms": 0,
+    "positive_pairs": 0
+  }
+}

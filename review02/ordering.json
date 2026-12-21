@@ -1,0 +1,254 @@
+{
+  "bp02": {
+    "both_agree": {
+      "best": "matched",
+      "both": 558,
+      "ci": [
+        0.06025781749667253,
+        0.10795454545454553
+      ],
+      "gap": 0.08714285714285708,
+      "model": 0.8971428571428571,
+      "model_alone": 70,
+      "n": 700,
+      "neither": 63,
+      "right": 628,
+      "rival": 0.81,
+      "rival_alone": 9,
+      "rival_right": 567
+    },
+    "both_same_other": {
+      "best": "constant2",
+      "both": 5,
+      "gap": -0.10000000000000009,
+      "model": 0.7,
+      "model_alone": 2,
+      "n": 10,
+      "neither": 0,
+      "right": 7,
+      "rival": 0.8,
+      "rival_alone": 3,
+      "rival_right": 8
+    },
+    "edge_agrees": {
+      "best": "tree",
+      "both": 1029,
+      "ci": [
+        0.08571428571428574,
+        0.12637038938339729
+      ],
+      "gap": 0.10752688172043012,
+      "model": 0.8659498207885304,
+      "model_alone": 179,
+      "n": 1395,
+      "neither": 158,
+      "right": 1208,
+      "rival": 0.7584229390681003,
+      "rival_alone": 29,
+      "rival_right": 1058
+    },
+    "edge_differs": {
+      "best": "constant2",
+      "both": 161,
+      "ci": [
+        -0.14626057740169243,
+        0.023728813559321996
+      ],
+      "gap": -0.05882352941176472,
+      "model": 0.75,
+      "model_alone": 43,
+      "n": 272,
+      "neither": 9,
+      "right": 204,
+      "rival": 0.8088235294117647,
+      "rival_alone": 59,
+      "rival_right": 220
+    },
+    "fragility": {
+      "model_only_both_favor_best": 0,
+      "model_only_edge_favors_best": 52,
+      "substitutions_below_5pp": 59
+    },
+    "solo_agrees": {
+      "best": "matched",
+      "both": 598,
+      "ci": [
+        0.06412462308765737,
+        0.11301410184727208
+      ],
+      "gap": 0.09114927344782031,
+      "model": 0.8943196829590488,
+      "model_alone": 79,
+      "n": 757,
+      "neither": 70,
+      "right": 677,
+      "rival": 0.8031704095112285,
+      "rival_alone": 10,
+      "rival_right": 608
+    },
+    "solo_differs": {
+      "best": "matched",
+      "both": 34,
+      "gap": 0.09302325581395343,
+      "model": 0.9069767441860465,
+      "model_alone": 5,
+      "n": 43,
+      "neither": 3,
+      "right": 39,
+      "rival": 0.813953488372093,
+      "rival_alone": 1,
+      "rival_right": 35
+    }
+  },
+  "bp05": {
+    "both_agree": {
+      "best": "frequency",
+      "both": 8,
+      "gap": -0.19999999999999996,
+      "model": 0.8,
+      "model_alone": 0,
+      "n": 10,
+      "neither": 0,
+      "right": 8,
+      "rival": 1.0,
+      "rival_alone": 2,
+      "rival_right": 10
+    },
+    "both_same_other": {
+      "best": "constant2",
+      "both": 4,
+      "gap": 0.0,
+      "model": 0.8333333333333334,
+      "model_alone": 1,
+      "n": 6,
+      "neither": 0,
+      "right": 5,
+      "rival": 0.8333333333333334,
+      "rival_alone": 1,
+      "rival_right": 5
+    },
+    "edge": {
+      "file_wtl": [
+        1,
+        1,
+        9
+      ],
+      "focal": 2,
+      "n": 13,
+      "other": 0,
+      "swapped": 11
+    },
+    "edge_agrees": {
+      "best": "frequency",
+      "both": 14,
+      "gap": -0.2272727272727273,
+      "model": 0.6818181818181818,
+      "model_alone": 1,
+      "n": 22,
+      "neither": 1,
+      "right": 15,
+      "rival": 0.9090909090909091,
+      "rival_alone": 6,
+      "rival_right": 20
+    },
+    "edge_differs": {
+      "best": "constant2",
+      "both": 6,
+      "gap": -0.2727272727272727,
+      "model": 0.6363636363636364,
+      "model_alone": 1,
+      "n": 11,
+      "neither": 0,
+      "right": 7,
+      "rival": 0.9090909090909091,
+      "rival_alone": 4,
+      "rival_right": 10
+    },
+    "fitted": {
+      "file_wtl": [
+        8,
+        1,
+        2
+      ],
+      "focal": 10,
+      "n": 13,
+      "other": 1,
+      "swapped": 2
+    },
+    "fragility": {
+      "model_only_both_favor_best": 0,
+      "model_only_edge_favors_best": 0,
+      "substitutions_below_5pp": 0
+    },
+    "matched": {
+      "file_wtl": [
+        9,
+        0,
+        2
+      ],
+      "focal": 11,
+      "n": 13,
+      "other": 0,
+      "swapped": 2
+    },
+    "model": {
+      "file_wtl": [
+        6,
+        2,
+        3
+      ],
+      "focal": 8,
+      "n": 13,
+      "other": 2,
+      "swapped": 3
+    },
+    "solo": {
+      "file_wtl": [
+        0,
+        0,
+        7
+      ],
+      "focal": 0,
+      "n": 8,
+      "other": 0,
+      "swapped": 8
+    },
+    "solo_agrees": {
+      "best": "frequency",
+      "both": 8,
+      "gap": -0.19999999999999996,
+      "model": 0.8,
+      "model_alone": 0,
+      "n": 10,
+      "neither": 0,
+      "right": 8,
+      "rival": 1.0,
+      "rival_alone": 2,
+      "rival_right": 10
+    },
+    "solo_differs": {
+      "best": "constant2",
+      "both": 5,
+      "gap": -0.125,
+      "model": 0.75,
+      "model_alone": 1,
+      "n": 8,
+      "neither": 0,
+      "right": 6,
+      "rival": 0.875,
+      "rival_alone": 2,
+      "rival_right": 7
+    },
+    "tree": {
+      "file_wtl": [
+        8,
+        1,
+        2
+      ],
+      "focal": 10,
+      "n": 13,
+      "other": 1,
+      "swapped": 2
+    }
+  }
+}

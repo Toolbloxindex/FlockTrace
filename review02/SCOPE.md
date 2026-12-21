@@ -1,0 +1,5 @@
+# Transfer audit boundaries
+
+This is a numerical review of the frozen BP01 predictor on the published BP02 and BP05 overlap crops. The transfer plan, source and results were visible. A preliminary metadata inspection established a systematic inconsistency in BP05. All diagnostic comparisons are exploratory. The registered BP02 comparison uses the supplied focal indices, no label correction and no target training. Test BP05 index order against the alternative swapping 2 and 3. Report both descriptively and neither as repaired ground truth. Body channels, poses and color lists may follow different conventions.
+
+Use the earlier BP01 on-body envelope diagnostic unchanged. Check body and position ordering separately, including the reference model, channel-geometry estimates and non-neural controls. Verify overlap intersections by name and color, eligibility, exposure to days and files, paired errors and uncertainty. Stress-test crop boundaries by removing five or ten milliseconds on each side and by asymmetric crops where practical. Do not select among forecasts after these checks. Use only the five pinned overlap shards and the local FlockTrace package.
