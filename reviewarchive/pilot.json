@@ -1,0 +1,61 @@
+{
+  "container_overhead_bytes": {
+    "112": 24
+  },
+  "groups": {
+    "juvExpBP02": {
+      "bytes": 953904,
+      "clipped": 0,
+      "direct_f32_times_equal_bounds": 8,
+      "exact": 12,
+      "frames": 47628,
+      "header_rate_equal_bounds": 7,
+      "integer_ms_equal_bounds": 12,
+      "main_equal_bounds": 12,
+      "roll_consistent": 12,
+      "rounded_equal_bounds": 7,
+      "rounded_exact": 7,
+      "same_length": 12,
+      "shifted_exact": 0,
+      "total": 12,
+      "trim_edges_equal_bounds": 11,
+      "trim_equal_bounds": 11
+    },
+    "juvExpBP05": {
+      "bytes": 646324,
+      "clipped": 0,
+      "direct_f32_times_equal_bounds": 12,
+      "exact": 12,
+      "frames": 32249,
+      "header_rate_equal_bounds": 7,
+      "integer_ms_equal_bounds": 12,
+      "main_equal_bounds": 12,
+      "roll_consistent": 12,
+      "rounded_equal_bounds": 9,
+      "rounded_exact": 9,
+      "same_length": 12,
+      "shifted_exact": 0,
+      "total": 12,
+      "trim_edges_equal_bounds": 12,
+      "trim_equal_bounds": 11
+    }
+  },
+  "total": {
+    "bytes": 1600228,
+    "clipped": 0,
+    "direct_f32_times_equal_bounds": 20,
+    "exact": 24,
+    "frames": 79877,
+    "header_rate_equal_bounds": 14,
+    "integer_ms_equal_bounds": 24,
+    "main_equal_bounds": 24,
+    "roll_consistent": 24,
+    "rounded_equal_bounds": 16,
+    "rounded_exact": 16,
+    "same_length": 24,
+    "shifted_exact": 0,
+    "total": 24,
+    "trim_edges_equal_bounds": 23,
+    "trim_equal_bounds": 22
+  }
+}

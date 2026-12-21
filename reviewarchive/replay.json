@@ -1,0 +1,679 @@
+{
+  "confirmation": {
+    "container_overhead_bytes": {
+      "112": 603
+    },
+    "groups": {
+      "juvExpBP01": {
+        "bytes": 32783056,
+        "clipped": 0,
+        "direct_f32_times_equal_bounds": 378,
+        "exact": 488,
+        "frames": 1636420,
+        "header_rate_equal_bounds": 298,
+        "integer_ms_equal_bounds": 487,
+        "main_equal_bounds": 488,
+        "roll_consistent": 488,
+        "rounded_equal_bounds": 351,
+        "rounded_exact": 351,
+        "same_length": 488,
+        "shifted_exact": 0,
+        "total": 488,
+        "trim_edges_equal_bounds": 472,
+        "trim_equal_bounds": 465
+      },
+      "juvExpBP02": {
+        "bytes": 8393008,
+        "clipped": 0,
+        "direct_f32_times_equal_bounds": 76,
+        "exact": 104,
+        "frames": 419068,
+        "header_rate_equal_bounds": 60,
+        "integer_ms_equal_bounds": 104,
+        "main_equal_bounds": 104,
+        "roll_consistent": 104,
+        "rounded_equal_bounds": 72,
+        "rounded_exact": 72,
+        "same_length": 104,
+        "shifted_exact": 0,
+        "total": 104,
+        "trim_edges_equal_bounds": 100,
+        "trim_equal_bounds": 96
+      },
+      "juvExpBP05": {
+        "bytes": 680452,
+        "clipped": 0,
+        "direct_f32_times_equal_bounds": 8,
+        "exact": 11,
+        "frames": 33961,
+        "header_rate_equal_bounds": 8,
+        "integer_ms_equal_bounds": 11,
+        "main_equal_bounds": 11,
+        "roll_consistent": 11,
+        "rounded_equal_bounds": 8,
+        "rounded_exact": 8,
+        "same_length": 11,
+        "shifted_exact": 0,
+        "total": 11,
+        "trim_edges_equal_bounds": 11,
+        "trim_equal_bounds": 11
+      }
+    },
+    "total": {
+      "bytes": 41856516,
+      "clipped": 0,
+      "direct_f32_times_equal_bounds": 462,
+      "exact": 603,
+      "frames": 2089449,
+      "header_rate_equal_bounds": 366,
+      "integer_ms_equal_bounds": 602,
+      "main_equal_bounds": 603,
+      "roll_consistent": 603,
+      "rounded_equal_bounds": 431,
+      "rounded_exact": 431,
+      "same_length": 603,
+      "shifted_exact": 0,
+      "total": 603,
+      "trim_edges_equal_bounds": 583,
+      "trim_equal_bounds": 572
+    }
+  },
+  "index": {
+    "alternatives": {
+      "direct_f32_times": {
+        "all": {
+          "n": 33625,
+          "same_indices": 26671,
+          "shift_only": 411,
+          "wrong_length": 6543
+        },
+        "confirmation": {
+          "n": 603,
+          "same_indices": 462,
+          "shift_only": 7,
+          "wrong_length": 134
+        },
+        "listed": {
+          "n": 25806,
+          "same_indices": 20465,
+          "shift_only": 298,
+          "wrong_length": 5043
+        },
+        "missing": {
+          "n": 7819,
+          "same_indices": 6206,
+          "shift_only": 113,
+          "wrong_length": 1500
+        },
+        "pilot": {
+          "n": 24,
+          "same_indices": 20,
+          "shift_only": 0,
+          "wrong_length": 4
+        }
+      },
+      "header_rate": {
+        "all": {
+          "n": 33625,
+          "same_indices": 19558,
+          "shift_only": 2747,
+          "wrong_length": 11320
+        },
+        "confirmation": {
+          "n": 603,
+          "same_indices": 366,
+          "shift_only": 45,
+          "wrong_length": 192
+        },
+        "listed": {
+          "n": 25806,
+          "same_indices": 15010,
+          "shift_only": 2110,
+          "wrong_length": 8686
+        },
+        "missing": {
+          "n": 7819,
+          "same_indices": 4548,
+          "shift_only": 637,
+          "wrong_length": 2634
+        },
+        "pilot": {
+          "n": 24,
+          "same_indices": 14,
+          "shift_only": 3,
+          "wrong_length": 7
+        }
+      },
+      "integer_ms": {
+        "all": {
+          "n": 33625,
+          "same_indices": 33539,
+          "shift_only": 20,
+          "wrong_length": 66
+        },
+        "confirmation": {
+          "n": 603,
+          "same_indices": 602,
+          "shift_only": 0,
+          "wrong_length": 1
+        },
+        "listed": {
+          "n": 25806,
+          "same_indices": 25739,
+          "shift_only": 15,
+          "wrong_length": 52
+        },
+        "missing": {
+          "n": 7819,
+          "same_indices": 7800,
+          "shift_only": 5,
+          "wrong_length": 14
+        },
+        "pilot": {
+          "n": 24,
+          "same_indices": 24,
+          "shift_only": 0,
+          "wrong_length": 0
+        }
+      },
+      "main": {
+        "all": {
+          "n": 33625,
+          "same_indices": 33625,
+          "shift_only": 0,
+          "wrong_length": 0
+        },
+        "confirmation": {
+          "n": 603,
+          "same_indices": 603,
+          "shift_only": 0,
+          "wrong_length": 0
+        },
+        "listed": {
+          "n": 25806,
+          "same_indices": 25806,
+          "shift_only": 0,
+          "wrong_length": 0
+        },
+        "missing": {
+          "n": 7819,
+          "same_indices": 7819,
+          "shift_only": 0,
+          "wrong_length": 0
+        },
+        "pilot": {
+          "n": 24,
+          "same_indices": 24,
+          "shift_only": 0,
+          "wrong_length": 0
+        }
+      },
+      "rounded": {
+        "all": {
+          "n": 33625,
+          "same_indices": 23285,
+          "shift_only": 311,
+          "wrong_length": 10029
+        },
+        "confirmation": {
+          "n": 603,
+          "same_indices": 431,
+          "shift_only": 9,
+          "wrong_length": 163
+        },
+        "listed": {
+          "n": 25806,
+          "same_indices": 17919,
+          "shift_only": 237,
+          "wrong_length": 7650
+        },
+        "missing": {
+          "n": 7819,
+          "same_indices": 5366,
+          "shift_only": 74,
+          "wrong_length": 2379
+        },
+        "pilot": {
+          "n": 24,
+          "same_indices": 16,
+          "shift_only": 1,
+          "wrong_length": 7
+        }
+      },
+      "trim": {
+        "all": {
+          "n": 33625,
+          "same_indices": 32188,
+          "shift_only": 0,
+          "wrong_length": 1437
+        },
+        "confirmation": {
+          "n": 603,
+          "same_indices": 572,
+          "shift_only": 0,
+          "wrong_length": 31
+        },
+        "listed": {
+          "n": 25806,
+          "same_indices": 24723,
+          "shift_only": 0,
+          "wrong_length": 1083
+        },
+        "missing": {
+          "n": 7819,
+          "same_indices": 7465,
+          "shift_only": 0,
+          "wrong_length": 354
+        },
+        "pilot": {
+          "n": 24,
+          "same_indices": 22,
+          "shift_only": 0,
+          "wrong_length": 2
+        }
+      },
+      "trim_edges": {
+        "all": {
+          "n": 33625,
+          "same_indices": 32456,
+          "shift_only": 3,
+          "wrong_length": 1166
+        },
+        "confirmation": {
+          "n": 603,
+          "same_indices": 583,
+          "shift_only": 0,
+          "wrong_length": 20
+        },
+        "listed": {
+          "n": 25806,
+          "same_indices": 24923,
+          "shift_only": 3,
+          "wrong_length": 880
+        },
+        "missing": {
+          "n": 7819,
+          "same_indices": 7533,
+          "shift_only": 0,
+          "wrong_length": 286
+        },
+        "pilot": {
+          "n": 24,
+          "same_indices": 23,
+          "shift_only": 0,
+          "wrong_length": 1
+        }
+      }
+    },
+    "clipped_rows": [
+      {
+        "listed": true,
+        "lost": 63,
+        "row": 1389
+      },
+      {
+        "listed": true,
+        "lost": 112,
+        "row": 14026
+      },
+      {
+        "listed": false,
+        "lost": 63,
+        "row": 15513
+      },
+      {
+        "listed": true,
+        "lost": 8,
+        "row": 32460
+      }
+    ],
+    "dates": {
+      "2021-07-31": {
+        "missing": 858,
+        "n": 2195,
+        "rounded_failures": 17,
+        "selected": 48
+      },
+      "2021-08-01": {
+        "missing": 613,
+        "n": 1582,
+        "rounded_failures": 16,
+        "selected": 57
+      },
+      "2021-08-02": {
+        "missing": 845,
+        "n": 2101,
+        "rounded_failures": 13,
+        "selected": 56
+      },
+      "2021-08-03": {
+        "missing": 695,
+        "n": 1769,
+        "rounded_failures": 18,
+        "selected": 54
+      },
+      "2021-08-04": {
+        "missing": 597,
+        "n": 1672,
+        "rounded_failures": 15,
+        "selected": 44
+      },
+      "2021-08-05": {
+        "missing": 671,
+        "n": 1796,
+        "rounded_failures": 18,
+        "selected": 63
+      },
+      "2021-08-06": {
+        "missing": 680,
+        "n": 1766,
+        "rounded_failures": 9,
+        "selected": 50
+      },
+      "2021-08-07": {
+        "missing": 378,
+        "n": 1008,
+        "rounded_failures": 13,
+        "selected": 52
+      },
+      "2021-08-08": {
+        "missing": 666,
+        "n": 1771,
+        "rounded_failures": 13,
+        "selected": 51
+      },
+      "2021-08-09": {
+        "missing": 229,
+        "n": 559,
+        "rounded_failures": 5,
+        "selected": 13
+      },
+      "2022-05-24": {
+        "missing": 615,
+        "n": 4455,
+        "rounded_failures": 13,
+        "selected": 43
+      },
+      "2022-05-25": {
+        "missing": 570,
+        "n": 4155,
+        "rounded_failures": 8,
+        "selected": 36
+      },
+      "2022-05-26": {
+        "missing": 402,
+        "n": 2967,
+        "rounded_failures": 11,
+        "selected": 25
+      },
+      "2023-07-10": {
+        "missing": 0,
+        "n": 2029,
+        "rounded_failures": 1,
+        "selected": 7
+      },
+      "2023-07-11": {
+        "missing": 0,
+        "n": 1706,
+        "rounded_failures": 1,
+        "selected": 2
+      },
+      "2023-07-12": {
+        "missing": 0,
+        "n": 2094,
+        "rounded_failures": 1,
+        "selected": 2
+      }
+    },
+    "duration_lookup": {
+      "ambiguous": 6,
+      "full": 585,
+      "keys": 241,
+      "oracle_correct": 579
+    },
+    "every_full_index_length_consistent": true,
+    "exact_ties_rounded_below": {
+      "left": 17,
+      "origin": 20,
+      "right": 49
+    },
+    "groups": {
+      "juvExpBP01": {
+        "all": {
+          "confirmation": 488,
+          "dates": 10,
+          "pilot": 0,
+          "rows": 16219,
+          "sources": 570
+        },
+        "confirmation": {
+          "confirmation": 488,
+          "dates": 10,
+          "pilot": 0,
+          "rows": 488,
+          "sources": 488
+        },
+        "listed": {
+          "confirmation": 488,
+          "dates": 10,
+          "pilot": 0,
+          "rows": 9987,
+          "sources": 491
+        },
+        "missing": {
+          "confirmation": 0,
+          "dates": 10,
+          "pilot": 0,
+          "rows": 6232,
+          "sources": 402
+        }
+      },
+      "juvExpBP02": {
+        "all": {
+          "confirmation": 104,
+          "dates": 3,
+          "pilot": 12,
+          "rows": 11577,
+          "sources": 194
+        },
+        "confirmation": {
+          "confirmation": 104,
+          "dates": 3,
+          "pilot": 0,
+          "rows": 104,
+          "sources": 104
+        },
+        "listed": {
+          "confirmation": 104,
+          "dates": 3,
+          "pilot": 12,
+          "rows": 9990,
+          "sources": 193
+        },
+        "missing": {
+          "confirmation": 0,
+          "dates": 3,
+          "pilot": 0,
+          "rows": 1587,
+          "sources": 171
+        }
+      },
+      "juvExpBP05": {
+        "all": {
+          "confirmation": 11,
+          "dates": 3,
+          "pilot": 12,
+          "rows": 5829,
+          "sources": 221
+        },
+        "confirmation": {
+          "confirmation": 11,
+          "dates": 3,
+          "pilot": 0,
+          "rows": 11,
+          "sources": 11
+        },
+        "listed": {
+          "confirmation": 11,
+          "dates": 3,
+          "pilot": 12,
+          "rows": 5829,
+          "sources": 221
+        },
+        "missing": {
+          "confirmation": 0,
+          "dates": 0,
+          "pilot": 0,
+          "rows": 0,
+          "sources": 0
+        }
+      }
+    },
+    "idealized_zero_failure": {
+      "calendar_day": {
+        "one_sided_95_upper": 0.17074972298248092,
+        "units": 16
+      },
+      "group": {
+        "one_sided_95_upper": 0.6315968501359612,
+        "units": 3
+      },
+      "juvExpBP01": {
+        "one_sided_95_upper": 0.006119991734018004,
+        "units": 488
+      },
+      "juvExpBP02": {
+        "one_sided_95_upper": 0.028394205516576565,
+        "units": 104
+      },
+      "juvExpBP05": {
+        "one_sided_95_upper": 0.2384041903808527,
+        "units": 11
+      },
+      "recording": {
+        "one_sided_95_upper": 0.004955726554317197,
+        "units": 603
+      }
+    },
+    "listed_matching_size_after_clip": 25806,
+    "listed_matching_size_before_clip": 25803,
+    "missing_same_recording_as_confirmation": {
+      "confirmation": 0,
+      "dates": 13,
+      "pilot": 0,
+      "rows": 7294,
+      "sources": 422
+    },
+    "no_listed_paths_in_recording": {
+      "confirmation": 0,
+      "dates": 10,
+      "pilot": 0,
+      "rows": 104,
+      "sources": 80
+    },
+    "risks": {
+      "clipped": {
+        "all": 4,
+        "confirmation": 0,
+        "listed": 3,
+        "missing": 1,
+        "pilot": 0
+      },
+      "integer_differs": {
+        "all": 86,
+        "confirmation": 1,
+        "listed": 67,
+        "missing": 19,
+        "pilot": 0
+      },
+      "millisecond_gt_500": {
+        "all": 341,
+        "confirmation": 7,
+        "listed": 280,
+        "missing": 61,
+        "pilot": 0
+      },
+      "millisecond_lt_40": {
+        "all": 220,
+        "confirmation": 4,
+        "listed": 199,
+        "missing": 21,
+        "pilot": 0
+      },
+      "onset_lt_2s": {
+        "all": 242,
+        "confirmation": 9,
+        "listed": 194,
+        "missing": 48,
+        "pilot": 1
+      },
+      "short_tail": {
+        "all": 206,
+        "confirmation": 9,
+        "listed": 150,
+        "missing": 56,
+        "pilot": 1
+      }
+    },
+    "witness": [
+      {
+        "absolute_right_before_floor": 10135083.0078125,
+        "bounds": [
+          48584,
+          50855
+        ],
+        "duration_ms": 73,
+        "exact_ms_right": 10135083.0078125,
+        "frames": 2271,
+        "integer": [
+          48584,
+          50855
+        ],
+        "long": 99438,
+        "reference_bytes": 45532,
+        "row": 465,
+        "start_ms": 415050
+      },
+      {
+        "absolute_right_before_floor": 3909374.9999999995,
+        "bounds": [
+          48584,
+          50854
+        ],
+        "duration_ms": 73,
+        "exact_ms_right": 3909375.0,
+        "frames": 2270,
+        "integer": [
+          48584,
+          50855
+        ],
+        "long": 99438,
+        "reference_bytes": 45512,
+        "row": 2303,
+        "start_ms": 160045
+      }
+    ]
+  },
+  "passed": true,
+  "pins": {
+    "bench/PROTOCOL.md": "b301fbfec99f28e60cfe5903c3ec41ef6dbac3a10361974fb0f5b33659962928",
+    "bench/crosswalk.npz": "6cdb21de020db15013da64f1ec0eaf78992c5eed3445d78cae2fbbfbfba8a236",
+    "bench/parts.json": "03196b48ac9ba1e6de1a726a6930d15dd1dc5a4597f435b19fc56b3b5c0b4909",
+    "bench/recovered.json": "98058534383bd9a0542af13460e026530ad1d2265fdfe46fd2e88087bef6c871",
+    "recovery/PROTOCOL.md": "960adfc8da299c2ee42aeeb8ae38c0ffc4f0bd6a430fd0e108691a214d89402a",
+    "recovery/selection.json": "b4886f87d3a1ff867020c8a6b01300c870a39e93ed490f001d614ed77265b112"
+  },
+  "seal": {
+    "audio_bytes": 44979848773,
+    "distinct_crops": 33625,
+    "extra_initial_bytes": 212810297,
+    "long_range_bytes": 44983330396,
+    "matches_roll": 0,
+    "matches_rounded": 23285,
+    "notes": 23,
+    "packets": 225,
+    "rows": 33625,
+    "same_number_as_legacy": 43,
+    "sound": "703eb2cac877525b39b46837084d1712491e6a672d6ab597dcdeb979d575defa"
+  }
+}
