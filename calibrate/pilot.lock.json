@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T12:18:28+00:00",
+  "sha256": "82f613773d827049d379b5d0e4de35d2e735081b909a4e994310745278e206db",
+  "snapshot": {
+    "run": "finch-align",
+    "created_utc": "2026-12-21T12:18:28+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can an unlabeled first-date calibration select the caller from time-aligned positions in new single-call events, more reliably than an array model using the nominal geometry?",
+    "user_and_decision": "Decide if practical adjustment using one date of no-identity observations is useful, before any body-channel labeling or supervised fit. BP01 pilot.",
+    "closest_work_and_urls": "Basha and colleagues, https://arxiv.org/abs/2610.38109, https://github.com/marisbasha/v33da and public V33DA++. Audio-visual microphone calibration is existing work. No priority claim.",
+    "novel_difference": "Simultaneously fit relative offsets and effective receiver locations from one-of-many candidate lists and inspect when time-only fitting would suffice. Label-free objective. Independently recovered audio using absolute clocks.",
+    "data_version_access_and_rights": "Public CC BY 4.0. songbirdini/v33da d8c4d256864474d1d58810c25ac9c9c4b01d8db2 and /v33da_pp bfbd233f0e83a1dbb7159f0b830f2e3bda16c3d7. See calibrate/PROTOCOL.md for detailed scope.",
+    "ground_truth_and_limitations": "Current original supplied vocalizer_idx. Other events in these same files often analyzed. Public callers were filtered for other tasks; excluded all previously scored intervals and recovery exposures from this task. Candidate geometry supplied. No independent hardware.",
+    "independent_unit_and_split": "512 path-hashed first-day examples in each group. BP01 8,307 eligible later-day calls in 395 source files. Precommit all three groups of predictions before any new caller reveal. BP02 + BP05 follow without modification.",
+    "baselines_and_budget": "Compare to best of 10 precise nominal baselines, eight same-feature nominal variants, every constant. Challenge with eight clock-only, uniform fit, foreign array, contrastive GPU network, shuffled fit. Secondary clock advantage requires +2pp and both lower endpoints positive.",
+    "primary_metric_and_minimum_effect": "At least 70% top-one, 60% macro recall, 5pp gain over best nominal comparator reselected, paired 95% recording resampling lower >0 both call and equal-file weighting, strict majority day wins. 20k resamples seed 952731+k.",
+    "stop_condition": "Any failed numerical test stops. Coverage, integrity or technical failures inconclusive. Broadcast claim requires same test passed on both other flocks.",
+    "negative_control": "Both reversing microphones and deranging across recording files must lose at least 15pp. Candidate order symmetry and synthetic score tested.",
+    "cost_ceiling_and_time_limit": "Local CPU and one RTX 3070 up to 15 minutes each pass. No CU. Earlier archive billed separately.",
+    "command": "cd ../FlockTrace && python -B calibrate/forecast.py check && python -B calibrate/evaluate.py check pilot  # SHA256 8dfea3d955ecb3f3d6cf7cf760a82bc948e025e72f6fc29297150b529438dd71"
+  }
+}
