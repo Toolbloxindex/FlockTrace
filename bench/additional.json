@@ -1,0 +1,78 @@
+{
+  "clipped_at_end": [
+    [
+      1389,
+      63,
+      true
+    ],
+    [
+      14026,
+      112,
+      true
+    ],
+    [
+      15513,
+      63,
+      false
+    ],
+    [
+      32460,
+      8,
+      true
+    ]
+  ],
+  "coincident_ordinals": 43,
+  "groups": {
+    "juvExpBP01": {
+      "absent": 6232,
+      "absent_all_active": 6232,
+      "absent_any_active": 6232,
+      "listed": 9987,
+      "n": 16219,
+      "same_size": 9987,
+      "samples": 55954206
+    },
+    "juvExpBP02": {
+      "absent": 1587,
+      "absent_all_active": 1587,
+      "absent_any_active": 1587,
+      "listed": 9990,
+      "n": 11577,
+      "same_size": 9990,
+      "samples": 48103853
+    },
+    "juvExpBP05": {
+      "absent": 0,
+      "absent_all_active": 0,
+      "absent_any_active": 0,
+      "listed": 5829,
+      "n": 5829,
+      "same_size": 5829,
+      "samples": 19422163
+    }
+  },
+  "length_exceptions": [],
+  "mapping": "6cdb21de020db15013da64f1ec0eaf78992c5eed3445d78cae2fbbfbfba8a236",
+  "previous": {
+    "isolated": [
+      5611,
+      5611,
+      3925,
+      0
+    ],
+    "paired": [
+      627,
+      627,
+      447,
+      0
+    ],
+    "stream": [
+      349,
+      349,
+      231,
+      0
+    ]
+  },
+  "table": "ff4a5f8c373fdd8259517244bc32d20e5d3fe4502d45c9ba471a13c2e0c0c60e",
+  "unique_audio": 33625
+}

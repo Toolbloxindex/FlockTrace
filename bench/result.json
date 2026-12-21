@@ -1,0 +1,6067 @@
+{
+  "checks": {
+    "exact": true,
+    "full": true,
+    "rounding": true,
+    "shift": true
+  },
+  "clips": [
+    {
+      "digest": "cab281899701cd828c8cf0614bcaa2730a7fcf69e250ace43fc0faeef4807b6e",
+      "direct": "cab281899701cd828c8cf0614bcaa2730a7fcf69e250ace43fc0faeef4807b6e",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2539,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15592
+    },
+    {
+      "digest": "b40848fdf5bb1273efd1a88c0ae5dc59908249ec28c56d3b119854de0ecfa184",
+      "direct": "b40848fdf5bb1273efd1a88c0ae5dc59908249ec28c56d3b119854de0ecfa184",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2441,
+      "ordinary": false,
+      "rolled": false,
+      "row": 8474
+    },
+    {
+      "digest": "cf702a57246f0b5179fb0f215324a3782209221955b647b8762024cb98b7a765",
+      "direct": "cf702a57246f0b5179fb0f215324a3782209221955b647b8762024cb98b7a765",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3149,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2158
+    },
+    {
+      "digest": "3bd7e3c666b649a279f69caf52de477033d3a42af91622a924ad6a1718c0230b",
+      "direct": "3bd7e3c666b649a279f69caf52de477033d3a42af91622a924ad6a1718c0230b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2246,
+      "ordinary": true,
+      "rolled": false,
+      "row": 8679
+    },
+    {
+      "digest": "3a376173a189321b0a5fc8b4c3961b37b053ee6b2366ca8a6a298d7458d25c4c",
+      "direct": "3a376173a189321b0a5fc8b4c3961b37b053ee6b2366ca8a6a298d7458d25c4c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2686,
+      "ordinary": false,
+      "rolled": false,
+      "row": 12912
+    },
+    {
+      "digest": "a5a7c915b8881ff214a5e37c4b9d596ee6f09d55f8e2cbd96683e154f5d6d8dd",
+      "direct": "a5a7c915b8881ff214a5e37c4b9d596ee6f09d55f8e2cbd96683e154f5d6d8dd",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2490,
+      "ordinary": true,
+      "rolled": false,
+      "row": 7400
+    },
+    {
+      "digest": "14126d3f1cfe36882e15a7d057c831ad9267d9b4e72b5cbd2b47f0a541871757",
+      "direct": "14126d3f1cfe36882e15a7d057c831ad9267d9b4e72b5cbd2b47f0a541871757",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2221,
+      "ordinary": false,
+      "rolled": false,
+      "row": 5772
+    },
+    {
+      "digest": "2ae2942c169e1c91208b9a74336b75bf605c91208ef45046a3fb268d34ad22ef",
+      "direct": "2ae2942c169e1c91208b9a74336b75bf605c91208ef45046a3fb268d34ad22ef",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3320,
+      "ordinary": false,
+      "rolled": false,
+      "row": 10584
+    },
+    {
+      "digest": "fd937c48de731cf934f741c4a986cfc59be2d69cd0aecf498717e28a9ccaa03d",
+      "direct": "fd937c48de731cf934f741c4a986cfc59be2d69cd0aecf498717e28a9ccaa03d",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2050,
+      "ordinary": false,
+      "rolled": false,
+      "row": 8499
+    },
+    {
+      "digest": "fb5f707d27f149543187019801c46beea36c35057fbd697a8a2a897ab1f64421",
+      "direct": "fb5f707d27f149543187019801c46beea36c35057fbd697a8a2a897ab1f64421",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5493,
+      "ordinary": true,
+      "rolled": false,
+      "row": 10429
+    },
+    {
+      "digest": "a2b429c84bf6439e8ef4e383f1e8e671d2864f0e4e478636029c0560cd602cae",
+      "direct": "a2b429c84bf6439e8ef4e383f1e8e671d2864f0e4e478636029c0560cd602cae",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3199,
+      "ordinary": false,
+      "rolled": false,
+      "row": 8829
+    },
+    {
+      "digest": "ef021a2f62e625a2bcaf04a80a1c28d5593b9178dd9296e7edbe00a6f60bd9a5",
+      "direct": "ef021a2f62e625a2bcaf04a80a1c28d5593b9178dd9296e7edbe00a6f60bd9a5",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3418,
+      "ordinary": true,
+      "rolled": false,
+      "row": 7316
+    },
+    {
+      "digest": "dac0cc6cd17140bf560f50b34d4ebd0177186454df287d4bda35f41038606709",
+      "direct": "dac0cc6cd17140bf560f50b34d4ebd0177186454df287d4bda35f41038606709",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2320,
+      "ordinary": false,
+      "rolled": false,
+      "row": 13461
+    },
+    {
+      "digest": "0a7a0c3f2a23eb70e9ec085091a140e0ada81286ec2e6df63b2f95b9b67c2ee6",
+      "direct": "0a7a0c3f2a23eb70e9ec085091a140e0ada81286ec2e6df63b2f95b9b67c2ee6",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2319,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3876
+    },
+    {
+      "digest": "a1c26d6e5758fd9a513c5c810fd975702b102fa6f831fa0beed30d7445118224",
+      "direct": "a1c26d6e5758fd9a513c5c810fd975702b102fa6f831fa0beed30d7445118224",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2466,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11007
+    },
+    {
+      "digest": "2be556ff58351f5e5be6c68575191fb998fe8a73a35e10b13bf7a0e4a2600acc",
+      "direct": "2be556ff58351f5e5be6c68575191fb998fe8a73a35e10b13bf7a0e4a2600acc",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3980,
+      "ordinary": false,
+      "rolled": false,
+      "row": 11739
+    },
+    {
+      "digest": "a809ea57af6ebdb2940cbe91fe71825162b66ce46d8fe97eb26093ff5b634233",
+      "direct": "a809ea57af6ebdb2940cbe91fe71825162b66ce46d8fe97eb26093ff5b634233",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2734,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2422
+    },
+    {
+      "digest": "ebe586635a901f7afa47b0d750bbb500e613ded2dcc415149959af8ebe4bb9e7",
+      "direct": "ebe586635a901f7afa47b0d750bbb500e613ded2dcc415149959af8ebe4bb9e7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2856,
+      "ordinary": true,
+      "rolled": false,
+      "row": 9344
+    },
+    {
+      "digest": "ca109b287e44a97ca4703b16c2fb10346b9722d87cbde084419f4e8cb9e3d9d7",
+      "direct": "ca109b287e44a97ca4703b16c2fb10346b9722d87cbde084419f4e8cb9e3d9d7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1783,
+      "ordinary": false,
+      "rolled": false,
+      "row": 9936
+    },
+    {
+      "digest": "3858ac54e1a4f8ae3658f0235a20015eb3d784796c437becc951f6158b2b17d7",
+      "direct": "3858ac54e1a4f8ae3658f0235a20015eb3d784796c437becc951f6158b2b17d7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2392,
+      "ordinary": false,
+      "rolled": false,
+      "row": 13646
+    },
+    {
+      "digest": "51a2cccfe7767f64c7292952a40b7c793b6dbe71d2314bfcc102513d497e5cc3",
+      "direct": "51a2cccfe7767f64c7292952a40b7c793b6dbe71d2314bfcc102513d497e5cc3",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5908,
+      "ordinary": true,
+      "rolled": false,
+      "row": 6763
+    },
+    {
+      "digest": "4bf3be310c98fa0c32886a7dff0fc21c75efbbdecf7068b81edfb883284c9c8c",
+      "direct": "4bf3be310c98fa0c32886a7dff0fc21c75efbbdecf7068b81edfb883284c9c8c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3418,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3801
+    },
+    {
+      "digest": "66a3414431463ffdd214f55cf42530497077fc9fed8723dfcf4326848b1a028d",
+      "direct": "66a3414431463ffdd214f55cf42530497077fc9fed8723dfcf4326848b1a028d",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3393,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11764
+    },
+    {
+      "digest": "922e8bcc12e91b63b1ca8d8dd74ca507d5e6b98c8750006770ef03c433310919",
+      "direct": "922e8bcc12e91b63b1ca8d8dd74ca507d5e6b98c8750006770ef03c433310919",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2343,
+      "ordinary": true,
+      "rolled": false,
+      "row": 7957
+    },
+    {
+      "digest": "d62c361f1c69255138c2ad22ac6a2af59be9a08130eea97faa090c2a40720e06",
+      "direct": "d62c361f1c69255138c2ad22ac6a2af59be9a08130eea97faa090c2a40720e06",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2685,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13057
+    },
+    {
+      "digest": "e9fc8aadc6279c53182e63e340c3383433aa408a64d5b2122ad8050d66add21f",
+      "direct": "e9fc8aadc6279c53182e63e340c3383433aa408a64d5b2122ad8050d66add21f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3052,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15763
+    },
+    {
+      "digest": "ab23b09eb8aecb62f1e50b541bc924d1246d4c00263b96fbccb0665e5a2b5be8",
+      "direct": "ab23b09eb8aecb62f1e50b541bc924d1246d4c00263b96fbccb0665e5a2b5be8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3296,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3905
+    },
+    {
+      "digest": "6053ef3e3c9ec2680b698a68c45a23b412bdfeedc39f85dd467d9436f280441d",
+      "direct": "6053ef3e3c9ec2680b698a68c45a23b412bdfeedc39f85dd467d9436f280441d",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3052,
+      "ordinary": false,
+      "rolled": false,
+      "row": 990
+    },
+    {
+      "digest": "d1b59a5b7e46acc653d1da5d8e8ae07f57bf97694294d1b48d0775019d9be328",
+      "direct": "d1b59a5b7e46acc653d1da5d8e8ae07f57bf97694294d1b48d0775019d9be328",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3540,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13097
+    },
+    {
+      "digest": "f29592a51a19817777946f2d92bd66416c63b831a602d702782a063c83b359b2",
+      "direct": "f29592a51a19817777946f2d92bd66416c63b831a602d702782a063c83b359b2",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3394,
+      "ordinary": false,
+      "rolled": false,
+      "row": 10845
+    },
+    {
+      "digest": "42ef27ceac05713045cc935c51021ed7836a9ab6c021ce173421954c20858a2a",
+      "direct": "42ef27ceac05713045cc935c51021ed7836a9ab6c021ce173421954c20858a2a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2636,
+      "ordinary": true,
+      "rolled": false,
+      "row": 9300
+    },
+    {
+      "digest": "942d4cde1621f9c15272155b4cae46f33d472123596234597071aa2227a7277b",
+      "direct": "942d4cde1621f9c15272155b4cae46f33d472123596234597071aa2227a7277b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2979,
+      "ordinary": false,
+      "rolled": false,
+      "row": 12662
+    },
+    {
+      "digest": "4a2402f23f66778efa0da7361533cf1405ebb3f3e3bb3081fe4fe88503a889f5",
+      "direct": "4a2402f23f66778efa0da7361533cf1405ebb3f3e3bb3081fe4fe88503a889f5",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3321,
+      "ordinary": false,
+      "rolled": false,
+      "row": 1167
+    },
+    {
+      "digest": "e9d9604c923256621710b2af7778e128bef9bcb2e62fdbb0c1fdae85844c2d4b",
+      "direct": "e9d9604c923256621710b2af7778e128bef9bcb2e62fdbb0c1fdae85844c2d4b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2637,
+      "ordinary": true,
+      "rolled": false,
+      "row": 4424
+    },
+    {
+      "digest": "ee15153e4dbe6f21a7cd73a4f6820a4c206f059c2db70a062e26d08a49758be2",
+      "direct": "ee15153e4dbe6f21a7cd73a4f6820a4c206f059c2db70a062e26d08a49758be2",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2906,
+      "ordinary": false,
+      "rolled": false,
+      "row": 11420
+    },
+    {
+      "digest": "0979674398b9bcdec844641eadc96e21bc02ea9cdf164d39eaa0201ddee7810a",
+      "direct": "0979674398b9bcdec844641eadc96e21bc02ea9cdf164d39eaa0201ddee7810a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3248,
+      "ordinary": false,
+      "rolled": false,
+      "row": 11842
+    },
+    {
+      "digest": "23fedbb58a13872f380272c22ed61c8b7326103e321f01c53c6550cb54740ef7",
+      "direct": "23fedbb58a13872f380272c22ed61c8b7326103e321f01c53c6550cb54740ef7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1880,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3307
+    },
+    {
+      "digest": "83847bf1895e23246af9e9e60ef1ee68dd92fbb3b12bf2bf2c56d06950d0b4c0",
+      "direct": "83847bf1895e23246af9e9e60ef1ee68dd92fbb3b12bf2bf2c56d06950d0b4c0",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2490,
+      "ordinary": true,
+      "rolled": false,
+      "row": 6005
+    },
+    {
+      "digest": "5afa8e4f870521fd2f1e8775a580c577bf54ad7c3ef8dc6464fba2806d085f0d",
+      "direct": "5afa8e4f870521fd2f1e8775a580c577bf54ad7c3ef8dc6464fba2806d085f0d",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2124,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14628
+    },
+    {
+      "digest": "c8b44216103b5cfc4642117e1e575c7d38891571ffd9b57b0b85d61ea0f48ae9",
+      "direct": "c8b44216103b5cfc4642117e1e575c7d38891571ffd9b57b0b85d61ea0f48ae9",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1929,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13003
+    },
+    {
+      "digest": "a2219667b96a36ce7b3073c1bc1e3a94a582acdf601bfe955036793ae253f97e",
+      "direct": "a2219667b96a36ce7b3073c1bc1e3a94a582acdf601bfe955036793ae253f97e",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3149,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14180
+    },
+    {
+      "digest": "756503f5478c3bcd34576ae61c8a01f0b9fc99b9f9d79064cccbdfed1b67ee6c",
+      "direct": "756503f5478c3bcd34576ae61c8a01f0b9fc99b9f9d79064cccbdfed1b67ee6c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2661,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11508
+    },
+    {
+      "digest": "f2ac8aa27f85fda3ed23a4921faa0fdecca23dd3def4edf459f6d0dd28553afc",
+      "direct": "f2ac8aa27f85fda3ed23a4921faa0fdecca23dd3def4edf459f6d0dd28553afc",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2515,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14732
+    },
+    {
+      "digest": "8341c1a682c04fc6aef0a8730cda7c4af21ae1118d8240d1d31b18eda4759b5f",
+      "direct": "8341c1a682c04fc6aef0a8730cda7c4af21ae1118d8240d1d31b18eda4759b5f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 7935,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3481
+    },
+    {
+      "digest": "f19fcc90e47e8eea38e52cfb5c39d212c897f896d9a75f01ba0a7849e57bf2c5",
+      "direct": "f19fcc90e47e8eea38e52cfb5c39d212c897f896d9a75f01ba0a7849e57bf2c5",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1758,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14427
+    },
+    {
+      "digest": "83b7ae4531c78e018e2fd5ef72d0969ab461034e56b8b7764f1f91402d3bdcba",
+      "direct": "83b7ae4531c78e018e2fd5ef72d0969ab461034e56b8b7764f1f91402d3bdcba",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 7129,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14031
+    },
+    {
+      "digest": "21702f6d50d573c36652fc35d753b2bbf4175d16d01528bbc7550b4d5418424c",
+      "direct": "21702f6d50d573c36652fc35d753b2bbf4175d16d01528bbc7550b4d5418424c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2710,
+      "ordinary": false,
+      "rolled": false,
+      "row": 1281
+    },
+    {
+      "digest": "dcc0a8eee27c2e120ac67b2b5f522b1bb6515d357bc39f24b79df363feebb611",
+      "direct": "dcc0a8eee27c2e120ac67b2b5f522b1bb6515d357bc39f24b79df363feebb611",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2221,
+      "ordinary": false,
+      "rolled": false,
+      "row": 12862
+    },
+    {
+      "digest": "714d01f6fc1bbcaa09ef53a4613505f7a052c96eacd8b74dc80b3b1788de82c3",
+      "direct": "714d01f6fc1bbcaa09ef53a4613505f7a052c96eacd8b74dc80b3b1788de82c3",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2880,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15099
+    },
+    {
+      "digest": "460d3af3932b344cd5a3b6b27f6ef65123c01b32db4d1fc97b5668e3639afc31",
+      "direct": "460d3af3932b344cd5a3b6b27f6ef65123c01b32db4d1fc97b5668e3639afc31",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3393,
+      "ordinary": false,
+      "rolled": false,
+      "row": 5166
+    },
+    {
+      "digest": "b8dd16747f819e4a169ca0b0216ed7978099f9d309c62fd9a288bef15d6e7fdf",
+      "direct": "b8dd16747f819e4a169ca0b0216ed7978099f9d309c62fd9a288bef15d6e7fdf",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3271,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14934
+    },
+    {
+      "digest": "3e927dfcadec50e6956e89d5ca961ee3ca94d6a0f4b6b09ae0bd25cf0d3b7897",
+      "direct": "3e927dfcadec50e6956e89d5ca961ee3ca94d6a0f4b6b09ae0bd25cf0d3b7897",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3272,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13871
+    },
+    {
+      "digest": "3a48b4388a5e457e5225f60d282294ef5c397f33681efecc25976d8dc0608291",
+      "direct": "3a48b4388a5e457e5225f60d282294ef5c397f33681efecc25976d8dc0608291",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2515,
+      "ordinary": false,
+      "rolled": false,
+      "row": 5459
+    },
+    {
+      "digest": "97f0e539e8604d5c68d7ae3a53186d4c3c5a2d4487f9cda30d0cba96d6231e29",
+      "direct": "97f0e539e8604d5c68d7ae3a53186d4c3c5a2d4487f9cda30d0cba96d6231e29",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2002,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3208
+    },
+    {
+      "digest": "53e0f21474a74317c4e0b8bc618c90f18a9626e3b10eefce85114a803cbc8aa8",
+      "direct": "53e0f21474a74317c4e0b8bc618c90f18a9626e3b10eefce85114a803cbc8aa8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2930,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2099
+    },
+    {
+      "digest": "b3369e06424b52c355f71eebd21fbd65e0687a8d37d76917fb6ba9291528bc42",
+      "direct": "b3369e06424b52c355f71eebd21fbd65e0687a8d37d76917fb6ba9291528bc42",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3149,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14316
+    },
+    {
+      "digest": "4c05f9ccde30540da542ece60840c3b4132c79df540cc34aa950b8ce32af9d6e",
+      "direct": "4c05f9ccde30540da542ece60840c3b4132c79df540cc34aa950b8ce32af9d6e",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1904,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3143
+    },
+    {
+      "digest": "b396ee7eac790b3e1f7e011ff87b22dfc6204aded62938993f0a1749522c34d7",
+      "direct": "b396ee7eac790b3e1f7e011ff87b22dfc6204aded62938993f0a1749522c34d7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1416,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1916
+    },
+    {
+      "digest": "c741ca8ed9c4e632550b3e0a56e98d49e8541945ade13909fa0a46959d1a9c85",
+      "direct": "c741ca8ed9c4e632550b3e0a56e98d49e8541945ade13909fa0a46959d1a9c85",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2075,
+      "ordinary": true,
+      "rolled": false,
+      "row": 5614
+    },
+    {
+      "digest": "0d339a7666fd23fa183a74553fd341ecbb0546d8adee78bbddce54072c9bc953",
+      "direct": "0d339a7666fd23fa183a74553fd341ecbb0546d8adee78bbddce54072c9bc953",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3125,
+      "ordinary": true,
+      "rolled": false,
+      "row": 203
+    },
+    {
+      "digest": "f0eb3ddd14d04eb705d7d74b63382d0e94b8cdbfa6c1c4a45e2e9a48abaf1054",
+      "direct": "f0eb3ddd14d04eb705d7d74b63382d0e94b8cdbfa6c1c4a45e2e9a48abaf1054",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1758,
+      "ordinary": true,
+      "rolled": false,
+      "row": 12383
+    },
+    {
+      "digest": "38cb5d9c8d889135753ac03529e0798e5530bf7aab99dc2ff6b4693f7b7b9d5e",
+      "direct": "38cb5d9c8d889135753ac03529e0798e5530bf7aab99dc2ff6b4693f7b7b9d5e",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3076,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2302
+    },
+    {
+      "digest": "79c4be7d05930996e7e91b6a8e55511fecf042118fafc9844d9857561fb60262",
+      "direct": "79c4be7d05930996e7e91b6a8e55511fecf042118fafc9844d9857561fb60262",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6591,
+      "ordinary": false,
+      "rolled": false,
+      "row": 5848
+    },
+    {
+      "digest": "5bf08041d9ac289d29eb812eee7e35a3eaf606d9c1ef43b82e9979c81822613c",
+      "direct": "5bf08041d9ac289d29eb812eee7e35a3eaf606d9c1ef43b82e9979c81822613c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 4199,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14717
+    },
+    {
+      "digest": "14e9363904501092a72f3ce9ea2049a453669aee0275ad25911064d098f2898b",
+      "direct": "14e9363904501092a72f3ce9ea2049a453669aee0275ad25911064d098f2898b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2515,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13975
+    },
+    {
+      "digest": "99e2da338f6f435eac71b0c783c4bba2825fff7746fc4bf02b4dc715f878676a",
+      "direct": "99e2da338f6f435eac71b0c783c4bba2825fff7746fc4bf02b4dc715f878676a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3320,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15732
+    },
+    {
+      "digest": "6f3a85f59a1e01dc890377dd936cb37fd7608401b6d05d931b9ff53e242a67e4",
+      "direct": "6f3a85f59a1e01dc890377dd936cb37fd7608401b6d05d931b9ff53e242a67e4",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1928,
+      "ordinary": true,
+      "rolled": false,
+      "row": 10093
+    },
+    {
+      "digest": "ad5a951403e5bb2d3ae377dd53662d9871cc5498a5d2ed37466024bc175de7a1",
+      "direct": "ad5a951403e5bb2d3ae377dd53662d9871cc5498a5d2ed37466024bc175de7a1",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2832,
+      "ordinary": true,
+      "rolled": false,
+      "row": 9775
+    },
+    {
+      "digest": "edbc595e73386268e6835d955f1352757f327d385eee5ebbb51c925271935fea",
+      "direct": "edbc595e73386268e6835d955f1352757f327d385eee5ebbb51c925271935fea",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2246,
+      "ordinary": true,
+      "rolled": false,
+      "row": 5482
+    },
+    {
+      "digest": "d04a98ba5b0ad0cc1c2f84be62bd9a26db17c981e9d3e2b37fd667456c5f9ea8",
+      "direct": "d04a98ba5b0ad0cc1c2f84be62bd9a26db17c981e9d3e2b37fd667456c5f9ea8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2515,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15342
+    },
+    {
+      "digest": "f81c1954f3dbfd8dac1f33a649b5f1c9690629dc5a31641a2c4267fc27522926",
+      "direct": "f81c1954f3dbfd8dac1f33a649b5f1c9690629dc5a31641a2c4267fc27522926",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1929,
+      "ordinary": false,
+      "rolled": false,
+      "row": 6517
+    },
+    {
+      "digest": "b25331388d08642ac5451874a4243945f5995851baa211154ceb78baf6144028",
+      "direct": "b25331388d08642ac5451874a4243945f5995851baa211154ceb78baf6144028",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2759,
+      "ordinary": true,
+      "rolled": false,
+      "row": 8999
+    },
+    {
+      "digest": "3a728c85e2aadeb250b88574839b49ae017a3f587fc9880e19f887099a332b5c",
+      "direct": "3a728c85e2aadeb250b88574839b49ae017a3f587fc9880e19f887099a332b5c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2149,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14504
+    },
+    {
+      "digest": "af682d6de49d6b1e2d7e90ed5a4234bbd1be4cc3a4cf91f0cd798c8a7bc31a8f",
+      "direct": "af682d6de49d6b1e2d7e90ed5a4234bbd1be4cc3a4cf91f0cd798c8a7bc31a8f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3980,
+      "ordinary": false,
+      "rolled": false,
+      "row": 9704
+    },
+    {
+      "digest": "ead03e9f19d5e5b5e698897019cce87735c53227906956f2ba28484d07c54e21",
+      "direct": "ead03e9f19d5e5b5e698897019cce87735c53227906956f2ba28484d07c54e21",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2392,
+      "ordinary": false,
+      "rolled": false,
+      "row": 10914
+    },
+    {
+      "digest": "013661a29d7ca87a0f1bbfa9c9fca0d11d33cdf98a47a9283eb2803546f1241e",
+      "direct": "013661a29d7ca87a0f1bbfa9c9fca0d11d33cdf98a47a9283eb2803546f1241e",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3296,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15740
+    },
+    {
+      "digest": "df75e715623eed246a9369d9aa8c1e688163cda97ffdb8958737e59219002a91",
+      "direct": "df75e715623eed246a9369d9aa8c1e688163cda97ffdb8958737e59219002a91",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 4248,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11224
+    },
+    {
+      "digest": "8d0fce602b9f15e7a0e35edc93495f8380080a15cbbee07070ce7b9ea8bdb4c3",
+      "direct": "8d0fce602b9f15e7a0e35edc93495f8380080a15cbbee07070ce7b9ea8bdb4c3",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3418,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14212
+    },
+    {
+      "digest": "f3c1455139de6ac8f7e9e6fb03628e9c5a08aa8ccf6decf6aef6b2eb32d3d36b",
+      "direct": "f3c1455139de6ac8f7e9e6fb03628e9c5a08aa8ccf6decf6aef6b2eb32d3d36b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5127,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14197
+    },
+    {
+      "digest": "b4f18fa09db7a407ff1159da97b253109a4baf41dfcd429aaebdb9aa1cf706a8",
+      "direct": "b4f18fa09db7a407ff1159da97b253109a4baf41dfcd429aaebdb9aa1cf706a8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3101,
+      "ordinary": true,
+      "rolled": false,
+      "row": 38
+    },
+    {
+      "digest": "a27150edfe857fb70503c219a8fe6dd70233c9921e9d18409ef0db934c0d8060",
+      "direct": "a27150edfe857fb70503c219a8fe6dd70233c9921e9d18409ef0db934c0d8060",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3882,
+      "ordinary": true,
+      "rolled": false,
+      "row": 482
+    },
+    {
+      "digest": "9d782488e894b071f313c4ed3c288c69e5d70b39327051fcd4d515f14e1870c4",
+      "direct": "9d782488e894b071f313c4ed3c288c69e5d70b39327051fcd4d515f14e1870c4",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2954,
+      "ordinary": true,
+      "rolled": false,
+      "row": 593
+    },
+    {
+      "digest": "9ded2fe9558716acb4261d0721cb841d542983b3e450950fd9ffff315c79bbaf",
+      "direct": "9ded2fe9558716acb4261d0721cb841d542983b3e450950fd9ffff315c79bbaf",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2588,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3125
+    },
+    {
+      "digest": "2b93023af0ca08f12de1a13a001fe74951d0d8166db23237a0c18c10df300fe1",
+      "direct": "2b93023af0ca08f12de1a13a001fe74951d0d8166db23237a0c18c10df300fe1",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3101,
+      "ordinary": true,
+      "rolled": false,
+      "row": 470
+    },
+    {
+      "digest": "c8df324eb1c5fe25ba6fbf8475af8154857044ff4a06f3763e7ad52495c6adfa",
+      "direct": "c8df324eb1c5fe25ba6fbf8475af8154857044ff4a06f3763e7ad52495c6adfa",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2417,
+      "ordinary": true,
+      "rolled": false,
+      "row": 6466
+    },
+    {
+      "digest": "8b3f6f18390a349d1cb20b11bd9289254105bb273ffce0281793d330f77e1df5",
+      "direct": "8b3f6f18390a349d1cb20b11bd9289254105bb273ffce0281793d330f77e1df5",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3077,
+      "ordinary": false,
+      "rolled": false,
+      "row": 12249
+    },
+    {
+      "digest": "4cf9bf5d52cf0f4c3c3ea8bfc76c595ba816b118dee9801eb9cc1bb77cd9acf3",
+      "direct": "4cf9bf5d52cf0f4c3c3ea8bfc76c595ba816b118dee9801eb9cc1bb77cd9acf3",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3735,
+      "ordinary": true,
+      "rolled": false,
+      "row": 7639
+    },
+    {
+      "digest": "93cc11ad397cc1717ecedfac6e0d5f59e44acf5d11f78771ab61d7a870cc32e9",
+      "direct": "93cc11ad397cc1717ecedfac6e0d5f59e44acf5d11f78771ab61d7a870cc32e9",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2685,
+      "ordinary": true,
+      "rolled": false,
+      "row": 8018
+    },
+    {
+      "digest": "d839561d4865e2389ea647f082f5c94344154cf826600bfc0cc35937b7dfd732",
+      "direct": "d839561d4865e2389ea647f082f5c94344154cf826600bfc0cc35937b7dfd732",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 16211,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13249
+    },
+    {
+      "digest": "9b8e417dd9f004f79bbf3f7163dd853fe5ed6190a953e41acd460cab0ac2b3bb",
+      "direct": "9b8e417dd9f004f79bbf3f7163dd853fe5ed6190a953e41acd460cab0ac2b3bb",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3515,
+      "ordinary": true,
+      "rolled": false,
+      "row": 352
+    },
+    {
+      "digest": "9e5809e94e4b9a693eff2450a2cc84209e674bf68d0bbf4c8964e3b4571f4839",
+      "direct": "9e5809e94e4b9a693eff2450a2cc84209e674bf68d0bbf4c8964e3b4571f4839",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2930,
+      "ordinary": false,
+      "rolled": false,
+      "row": 11015
+    },
+    {
+      "digest": "0d072e2e58ab39842a179c15e5bbce20a07c14ffe6848212d7d6201f6b3135c5",
+      "direct": "0d072e2e58ab39842a179c15e5bbce20a07c14ffe6848212d7d6201f6b3135c5",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3320,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11925
+    },
+    {
+      "digest": "49b17d046f195ff51ca2ca8c1885c31add9b3142f132d61571e84e71588a2517",
+      "direct": "49b17d046f195ff51ca2ca8c1885c31add9b3142f132d61571e84e71588a2517",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3296,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1464
+    },
+    {
+      "digest": "631e3efcc7439c63a140d53f0eafe29c48d4a2211da22a3a2aed518b3216ce82",
+      "direct": "631e3efcc7439c63a140d53f0eafe29c48d4a2211da22a3a2aed518b3216ce82",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2490,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13049
+    },
+    {
+      "digest": "0e147a4851c13c3731b6f2b9eeafe07106edbe65fde7e2759543bbb338e46bff",
+      "direct": "0e147a4851c13c3731b6f2b9eeafe07106edbe65fde7e2759543bbb338e46bff",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2198,
+      "ordinary": false,
+      "rolled": false,
+      "row": 12501
+    },
+    {
+      "digest": "0c08aef3281e341ab319b29d04e17eb34422a1f5f0aaa7ce29867687847440b4",
+      "direct": "0c08aef3281e341ab319b29d04e17eb34422a1f5f0aaa7ce29867687847440b4",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2344,
+      "ordinary": true,
+      "rolled": false,
+      "row": 4084
+    },
+    {
+      "digest": "d22972f9d51b206d18191710ba73b37d4b810498ba10695d9c301ebed6ade440",
+      "direct": "d22972f9d51b206d18191710ba73b37d4b810498ba10695d9c301ebed6ade440",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2221,
+      "ordinary": false,
+      "rolled": false,
+      "row": 12779
+    },
+    {
+      "digest": "24ec17ad16e69343aa58a0364091a925b84311c939e8ff7c6a24f21e70b65272",
+      "direct": "24ec17ad16e69343aa58a0364091a925b84311c939e8ff7c6a24f21e70b65272",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3101,
+      "ordinary": true,
+      "rolled": false,
+      "row": 5340
+    },
+    {
+      "digest": "af90d2076a8f709ce726946ffd7c87c65a921607976a2832a724ec2479565fe7",
+      "direct": "af90d2076a8f709ce726946ffd7c87c65a921607976a2832a724ec2479565fe7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3980,
+      "ordinary": false,
+      "rolled": false,
+      "row": 13229
+    },
+    {
+      "digest": "5d088106913c6ee1682daf9067e43c7b37dddfcf5d6656c873005f371d687af3",
+      "direct": "5d088106913c6ee1682daf9067e43c7b37dddfcf5d6656c873005f371d687af3",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2393,
+      "ordinary": true,
+      "rolled": false,
+      "row": 7484
+    },
+    {
+      "digest": "de812519db36e7609a3fae7e52bd9edc22b5e9897ef65ca5159e12493f3b6cad",
+      "direct": "de812519db36e7609a3fae7e52bd9edc22b5e9897ef65ca5159e12493f3b6cad",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2637,
+      "ordinary": true,
+      "rolled": false,
+      "row": 12456
+    },
+    {
+      "digest": "66b61ad8cae2c188ca978717da06ec1b42b7852bdb354581a8691dba3821242b",
+      "direct": "66b61ad8cae2c188ca978717da06ec1b42b7852bdb354581a8691dba3821242b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2295,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15094
+    },
+    {
+      "digest": "7fdf396ab409bd105ea1e3747542fefdafd8f84f5e4e87416a2983e74b7cb56c",
+      "direct": "7fdf396ab409bd105ea1e3747542fefdafd8f84f5e4e87416a2983e74b7cb56c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2612,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14325
+    },
+    {
+      "digest": "e55b8b4a31d2079bf192e349abbed7d7b052a2a2dd27de3b17a0aa98444916c7",
+      "direct": "e55b8b4a31d2079bf192e349abbed7d7b052a2a2dd27de3b17a0aa98444916c7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2808,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3136
+    },
+    {
+      "digest": "f8f167d4a305163097119f9ba2b975d46a6a51aa22f6181b973b74c4bd9cfabd",
+      "direct": "f8f167d4a305163097119f9ba2b975d46a6a51aa22f6181b973b74c4bd9cfabd",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2197,
+      "ordinary": true,
+      "rolled": false,
+      "row": 9649
+    },
+    {
+      "digest": "6838c501258d92e9cd20c5bbb0a77a279deca5761bed1fb7fbe4864936322e68",
+      "direct": "6838c501258d92e9cd20c5bbb0a77a279deca5761bed1fb7fbe4864936322e68",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2514,
+      "ordinary": false,
+      "rolled": false,
+      "row": 7549
+    },
+    {
+      "digest": "2f9de922d01500ac0abcdce04398cee9afea4130e6e12159154ee3a665b93fc6",
+      "direct": "2f9de922d01500ac0abcdce04398cee9afea4130e6e12159154ee3a665b93fc6",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1953,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3954
+    },
+    {
+      "digest": "fa3d10cd4e13fd73c4649b83ccf17d2a68496f01df06f41be43a25ee22e6d595",
+      "direct": "fa3d10cd4e13fd73c4649b83ccf17d2a68496f01df06f41be43a25ee22e6d595",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5127,
+      "ordinary": true,
+      "rolled": false,
+      "row": 296
+    },
+    {
+      "digest": "86cfd5738274200941b2e9928bcb5c01eefad5230bcbe2fc5b5dafaf1aed0750",
+      "direct": "86cfd5738274200941b2e9928bcb5c01eefad5230bcbe2fc5b5dafaf1aed0750",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2124,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14830
+    },
+    {
+      "digest": "7a04c46923d3aa95470645ccf24d2a6a147f77612633a7f4c5cb6b7a38a00775",
+      "direct": "7a04c46923d3aa95470645ccf24d2a6a147f77612633a7f4c5cb6b7a38a00775",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2221,
+      "ordinary": false,
+      "rolled": false,
+      "row": 2923
+    },
+    {
+      "digest": "ccfb340f0aa35e3587d97f7fef82ad9bb2b3da4399f0413a48f5ee1406e03b82",
+      "direct": "ccfb340f0aa35e3587d97f7fef82ad9bb2b3da4399f0413a48f5ee1406e03b82",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5445,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15223
+    },
+    {
+      "digest": "3d3855f2e8e98f231285647e0b3468a2c716979c0de972e4aa1693d162e9f139",
+      "direct": "3d3855f2e8e98f231285647e0b3468a2c716979c0de972e4aa1693d162e9f139",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2955,
+      "ordinary": false,
+      "rolled": false,
+      "row": 10364
+    },
+    {
+      "digest": "55705bcd29927302e304ac5bef0b8db55eeff3fc6663573f45b879736db24239",
+      "direct": "55705bcd29927302e304ac5bef0b8db55eeff3fc6663573f45b879736db24239",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2563,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14824
+    },
+    {
+      "digest": "40b4d35978d03472626cc4ac5b201c93dcfab57ab76a163372b0faef244432c4",
+      "direct": "40b4d35978d03472626cc4ac5b201c93dcfab57ab76a163372b0faef244432c4",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2685,
+      "ordinary": true,
+      "rolled": false,
+      "row": 324
+    },
+    {
+      "digest": "615f65c4e1a1c84757f2ae4a14651d247c7339a19d4ab5a3478666500e1445bd",
+      "direct": "615f65c4e1a1c84757f2ae4a14651d247c7339a19d4ab5a3478666500e1445bd",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2319,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11551
+    },
+    {
+      "digest": "261d3d518ee0c53158d7fec63ecd47437b709a84d8328c5dae1ab34ab403e02b",
+      "direct": "261d3d518ee0c53158d7fec63ecd47437b709a84d8328c5dae1ab34ab403e02b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3051,
+      "ordinary": false,
+      "rolled": false,
+      "row": 8185
+    },
+    {
+      "digest": "edc964854e642fbdb8b41ae153581bd5994e4cca043fb30efddf97e7d50d2618",
+      "direct": "edc964854e642fbdb8b41ae153581bd5994e4cca043fb30efddf97e7d50d2618",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2124,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11817
+    },
+    {
+      "digest": "7672935231fa077d6e5eb1e95a9ed211a36baef44c7ddc733021a2db641c3e1b",
+      "direct": "7672935231fa077d6e5eb1e95a9ed211a36baef44c7ddc733021a2db641c3e1b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1416,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15713
+    },
+    {
+      "digest": "16c1a4535d0710b50528e8069ad983df4737f9accd3b13597ef1515d77d193c9",
+      "direct": "16c1a4535d0710b50528e8069ad983df4737f9accd3b13597ef1515d77d193c9",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2685,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14679
+    },
+    {
+      "digest": "8ff54a7021e954f3643b46f053a2c57e0d34a617da124d1ff5627ace1e9d79a8",
+      "direct": "8ff54a7021e954f3643b46f053a2c57e0d34a617da124d1ff5627ace1e9d79a8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6226,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13711
+    },
+    {
+      "digest": "4caed38c709c8e873f9a22afd9433d34728173f9dd8c9ad07524de4ef6e14c12",
+      "direct": "4caed38c709c8e873f9a22afd9433d34728173f9dd8c9ad07524de4ef6e14c12",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3272,
+      "ordinary": false,
+      "rolled": false,
+      "row": 7069
+    },
+    {
+      "digest": "4071132a8f7591436b3049dedc6baf70e65a352c34cf93c174d706043e7f83d5",
+      "direct": "4071132a8f7591436b3049dedc6baf70e65a352c34cf93c174d706043e7f83d5",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5908,
+      "ordinary": true,
+      "rolled": false,
+      "row": 9075
+    },
+    {
+      "digest": "18705f33903842088e4a51fc1fac54a2cab5b727e677dae218d3f0331027ce82",
+      "direct": "18705f33903842088e4a51fc1fac54a2cab5b727e677dae218d3f0331027ce82",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2930,
+      "ordinary": true,
+      "rolled": false,
+      "row": 8319
+    },
+    {
+      "digest": "28571b6b256b81fde9d1c367edb08d4d18df25f397f5cda957f7fec4ddab1a3c",
+      "direct": "28571b6b256b81fde9d1c367edb08d4d18df25f397f5cda957f7fec4ddab1a3c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3027,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15723
+    },
+    {
+      "digest": "138a3168aecf5b9205b5387a7a4cdda27d7371519a90c52b9bc25d603cd46761",
+      "direct": "138a3168aecf5b9205b5387a7a4cdda27d7371519a90c52b9bc25d603cd46761",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6641,
+      "ordinary": false,
+      "rolled": false,
+      "row": 12274
+    },
+    {
+      "digest": "91df9fb9526e9257fb7570c76faa1a6901733b6a5e7a6acb7591da68f411daa3",
+      "direct": "91df9fb9526e9257fb7570c76faa1a6901733b6a5e7a6acb7591da68f411daa3",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3003,
+      "ordinary": true,
+      "rolled": false,
+      "row": 5836
+    },
+    {
+      "digest": "f64cb7808746a3768335f42ad33d7c67ced429f84ca32a26c10e4aef6c0e451a",
+      "direct": "f64cb7808746a3768335f42ad33d7c67ced429f84ca32a26c10e4aef6c0e451a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2198,
+      "ordinary": false,
+      "rolled": false,
+      "row": 11725
+    },
+    {
+      "digest": "ca1a28e2560c371dcdc2c5bc3a33a707cec69259dd8274c692462a9085cfbe02",
+      "direct": "ca1a28e2560c371dcdc2c5bc3a33a707cec69259dd8274c692462a9085cfbe02",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3320,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2620
+    },
+    {
+      "digest": "ffa45938ba2cca83d0c9d72e55aa954968716dace469596844cb80e6b419bf20",
+      "direct": "ffa45938ba2cca83d0c9d72e55aa954968716dace469596844cb80e6b419bf20",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3150,
+      "ordinary": false,
+      "rolled": false,
+      "row": 1751
+    },
+    {
+      "digest": "b022677d804818f71c307705f7b9efb51d5a0a1c87a7ebb445233a2c44ec3001",
+      "direct": "b022677d804818f71c307705f7b9efb51d5a0a1c87a7ebb445233a2c44ec3001",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 4785,
+      "ordinary": false,
+      "rolled": false,
+      "row": 2346
+    },
+    {
+      "digest": "0084d943b098c14d151014fe6312ded5a721d921a649378511e369361c751c8f",
+      "direct": "0084d943b098c14d151014fe6312ded5a721d921a649378511e369361c751c8f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2808,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1828
+    },
+    {
+      "digest": "03d0210d0a84e057670e8596a66b6b42b1f28b1260cdfe0ce2e69dac9678d22f",
+      "direct": "03d0210d0a84e057670e8596a66b6b42b1f28b1260cdfe0ce2e69dac9678d22f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3271,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14123
+    },
+    {
+      "digest": "fc4f31510a96da0deac2a321e257afed220e175bc09636585decb5a2a90569d3",
+      "direct": "fc4f31510a96da0deac2a321e257afed220e175bc09636585decb5a2a90569d3",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2173,
+      "ordinary": true,
+      "rolled": false,
+      "row": 7253
+    },
+    {
+      "digest": "a71d7c0d538f8c98a5329aeb9011332f70c8d16c681c69bf322f41328b3c1726",
+      "direct": "a71d7c0d538f8c98a5329aeb9011332f70c8d16c681c69bf322f41328b3c1726",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2149,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15832
+    },
+    {
+      "digest": "294577a1bc1d9f05a41f1ce2317bd6d70cbd5cc667bd470df1859368566cf037",
+      "direct": "294577a1bc1d9f05a41f1ce2317bd6d70cbd5cc667bd470df1859368566cf037",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2881,
+      "ordinary": true,
+      "rolled": false,
+      "row": 56
+    },
+    {
+      "digest": "192ff5b7b2db9f81ede1a3159079643784c8b5d43a4fcb647d6c33faa5f3a875",
+      "direct": "192ff5b7b2db9f81ede1a3159079643784c8b5d43a4fcb647d6c33faa5f3a875",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3980,
+      "ordinary": false,
+      "rolled": false,
+      "row": 10980
+    },
+    {
+      "digest": "6813fbe2ee729a7de210a5b7ade2aa52af57030b7860dff2a4b30a5675ded0d6",
+      "direct": "6813fbe2ee729a7de210a5b7ade2aa52af57030b7860dff2a4b30a5675ded0d6",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3785,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15450
+    },
+    {
+      "digest": "cf5ddc535ff3a15463c860b9042138cfe2fe39d1cdfde28db7b8504746e0d8b8",
+      "direct": "cf5ddc535ff3a15463c860b9042138cfe2fe39d1cdfde28db7b8504746e0d8b8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1953,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14709
+    },
+    {
+      "digest": "5f90a46642c44669c577cadb8e9af5584f9155bc6c6ade45aa90ea862ecbf1df",
+      "direct": "5f90a46642c44669c577cadb8e9af5584f9155bc6c6ade45aa90ea862ecbf1df",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2514,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15850
+    },
+    {
+      "digest": "eed724796469708ad4d4752e405dc92ca43c77c75301c93c0dae7eca69f462d7",
+      "direct": "eed724796469708ad4d4752e405dc92ca43c77c75301c93c0dae7eca69f462d7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2563,
+      "ordinary": true,
+      "rolled": false,
+      "row": 12629
+    },
+    {
+      "digest": "41c742007691bc8185a4867d3356aca16d8edabe89c3a47ffcef4ddc4336c186",
+      "direct": "41c742007691bc8185a4867d3356aca16d8edabe89c3a47ffcef4ddc4336c186",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3272,
+      "ordinary": false,
+      "rolled": false,
+      "row": 4273
+    },
+    {
+      "digest": "2d1cbee57b7580a1e22e0cd94746b2bd217788b1c6d2085e7f6e5d68bbb010ad",
+      "direct": "2d1cbee57b7580a1e22e0cd94746b2bd217788b1c6d2085e7f6e5d68bbb010ad",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3930,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14936
+    },
+    {
+      "digest": "2f994f0fde17ec1ddc80f65f28c882fdbc7fb02ade3b570891c4c504ab2ac32d",
+      "direct": "2f994f0fde17ec1ddc80f65f28c882fdbc7fb02ade3b570891c4c504ab2ac32d",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3198,
+      "ordinary": true,
+      "rolled": false,
+      "row": 403
+    },
+    {
+      "digest": "4b84161b12e5e0e12fd900c6d53ca3bafe57d22aa07694acb23d6a96177a7675",
+      "direct": "4b84161b12e5e0e12fd900c6d53ca3bafe57d22aa07694acb23d6a96177a7675",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3174,
+      "ordinary": true,
+      "rolled": false,
+      "row": 529
+    },
+    {
+      "digest": "87f712f28d9da3b802172277fe69a46705fc6d677414f022fa29bd5ff33d8419",
+      "direct": "87f712f28d9da3b802172277fe69a46705fc6d677414f022fa29bd5ff33d8419",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5859,
+      "ordinary": true,
+      "rolled": false,
+      "row": 10237
+    },
+    {
+      "digest": "5b8c533edc2e02f735ca7130631638414cc63a02252e1313421828b856e02e47",
+      "direct": "5b8c533edc2e02f735ca7130631638414cc63a02252e1313421828b856e02e47",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1977,
+      "ordinary": false,
+      "rolled": false,
+      "row": 5319
+    },
+    {
+      "digest": "827652e91d3f0e43dbeb3433586ec91dfe76218461afadf0c39ad54115acf7d3",
+      "direct": "827652e91d3f0e43dbeb3433586ec91dfe76218461afadf0c39ad54115acf7d3",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2564,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14173
+    },
+    {
+      "digest": "79ca068262a0c4519f12bd54ffed03df46de89efd55da117ff1dbd7899f6bfdf",
+      "direct": "79ca068262a0c4519f12bd54ffed03df46de89efd55da117ff1dbd7899f6bfdf",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2759,
+      "ordinary": false,
+      "rolled": false,
+      "row": 10121
+    },
+    {
+      "digest": "7c2e3f64604d7f6414cfc7788616543968605a0956bc2ebc43ce16b04137bbf9",
+      "direct": "7c2e3f64604d7f6414cfc7788616543968605a0956bc2ebc43ce16b04137bbf9",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3516,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14015
+    },
+    {
+      "digest": "72d37b238fc7e5508367e045ab2172d08b988b1ad3709ef74581d672e8175263",
+      "direct": "72d37b238fc7e5508367e045ab2172d08b988b1ad3709ef74581d672e8175263",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3467,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3146
+    },
+    {
+      "digest": "a3edb04805d80b0da34be24dedebbc088a6ffa87aa2101e33674051bfebdbabc",
+      "direct": "a3edb04805d80b0da34be24dedebbc088a6ffa87aa2101e33674051bfebdbabc",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 7910,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3821
+    },
+    {
+      "digest": "efeffde39fb6ecd4ce79bf86c9a37def0ec41670d4ab59758edcac15de27e5b7",
+      "direct": "efeffde39fb6ecd4ce79bf86c9a37def0ec41670d4ab59758edcac15de27e5b7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2832,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14171
+    },
+    {
+      "digest": "a9414aa74aa15e50ae38874c55b23ae26cec6fc247ee67b37e7c0b323d01146a",
+      "direct": "a9414aa74aa15e50ae38874c55b23ae26cec6fc247ee67b37e7c0b323d01146a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2685,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11980
+    },
+    {
+      "digest": "98070aae84d37bf6b183dd14c812cc406df48b54bcc152b3b4cfcf94c4513e8c",
+      "direct": "98070aae84d37bf6b183dd14c812cc406df48b54bcc152b3b4cfcf94c4513e8c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3296,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14041
+    },
+    {
+      "digest": "b8d0132ae7b1a452c0bc5b5ae73ed5e7eadfd9770279c8caca1df0f7e099968d",
+      "direct": "b8d0132ae7b1a452c0bc5b5ae73ed5e7eadfd9770279c8caca1df0f7e099968d",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2368,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13372
+    },
+    {
+      "digest": "aa43c67884faaaf9c599b9f819e524f7ff892d5a9e45af15a18ef042463986c2",
+      "direct": "aa43c67884faaaf9c599b9f819e524f7ff892d5a9e45af15a18ef042463986c2",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3076,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15499
+    },
+    {
+      "digest": "e4ef0ec30f51c3d105ddcc0eadfa071395e589f9a6845009f9d5a2285a8bdf7f",
+      "direct": "e4ef0ec30f51c3d105ddcc0eadfa071395e589f9a6845009f9d5a2285a8bdf7f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2784,
+      "ordinary": false,
+      "rolled": false,
+      "row": 5326
+    },
+    {
+      "digest": "51430d96baa272a93643c761105a1fa30a2b2a72e868e8c1d23a562191735318",
+      "direct": "51430d96baa272a93643c761105a1fa30a2b2a72e868e8c1d23a562191735318",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2319,
+      "ordinary": true,
+      "rolled": false,
+      "row": 33160
+    },
+    {
+      "digest": "1986ff0672eaab4e96389a88af172cb0b625c3c3a40c1e9d169e8f83f032225b",
+      "direct": "1986ff0672eaab4e96389a88af172cb0b625c3c3a40c1e9d169e8f83f032225b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2441,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13206
+    },
+    {
+      "digest": "894689ee13f3a45444c3f0ff80304291adb28e4caad9224ee9e72f6614829105",
+      "direct": "894689ee13f3a45444c3f0ff80304291adb28e4caad9224ee9e72f6614829105",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6592,
+      "ordinary": true,
+      "rolled": false,
+      "row": 12809
+    },
+    {
+      "digest": "a12d7ad646ef699cab7ca6568af25532e30b949f7c678bc9b7df334ff92b807f",
+      "direct": "a12d7ad646ef699cab7ca6568af25532e30b949f7c678bc9b7df334ff92b807f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3467,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11951
+    },
+    {
+      "digest": "2a9c4cde1d1144dd397257319c14fc4b471000cc25bf1b1b8d9a2c683e86293d",
+      "direct": "2a9c4cde1d1144dd397257319c14fc4b471000cc25bf1b1b8d9a2c683e86293d",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3271,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11699
+    },
+    {
+      "digest": "edf25c6902034e89a9ae75e12b7c1fe7175eb28fe10c1b15875a60f1172c3fa8",
+      "direct": "edf25c6902034e89a9ae75e12b7c1fe7175eb28fe10c1b15875a60f1172c3fa8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1977,
+      "ordinary": true,
+      "rolled": false,
+      "row": 10618
+    },
+    {
+      "digest": "cde0846c421dc3db66f68be09ed248c93cd5e4900fa4b27a5e444d33fb00be4a",
+      "direct": "cde0846c421dc3db66f68be09ed248c93cd5e4900fa4b27a5e444d33fb00be4a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2393,
+      "ordinary": true,
+      "rolled": false,
+      "row": 388
+    },
+    {
+      "digest": "2aaf0d3b8a9512b83b479450e55f31a4f1912848cf5058d8d279adab2c689f0c",
+      "direct": "2aaf0d3b8a9512b83b479450e55f31a4f1912848cf5058d8d279adab2c689f0c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6055,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11458
+    },
+    {
+      "digest": "125ea0f49fcb503ee15c1b16f8298abf805219843853ef2f0729c25b6cd30af5",
+      "direct": "125ea0f49fcb503ee15c1b16f8298abf805219843853ef2f0729c25b6cd30af5",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 7007,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15877
+    },
+    {
+      "digest": "282a47a4b4f923d6d053cd5c444e727cf07966db81252f95edec839f4789888b",
+      "direct": "282a47a4b4f923d6d053cd5c444e727cf07966db81252f95edec839f4789888b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2075,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3568
+    },
+    {
+      "digest": "5a224f2ad1780156610537edcf421dafca0a8faa23776b654f9e83d4006dcaea",
+      "direct": "5a224f2ad1780156610537edcf421dafca0a8faa23776b654f9e83d4006dcaea",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2661,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3191
+    },
+    {
+      "digest": "2c9394ffb7dfdb270061c857b102840f4d0790fdeb4cb8a9c0481f68dc5aafb5",
+      "direct": "2c9394ffb7dfdb270061c857b102840f4d0790fdeb4cb8a9c0481f68dc5aafb5",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3394,
+      "ordinary": false,
+      "rolled": false,
+      "row": 3626
+    },
+    {
+      "digest": "1369d4d90a7b30b8766a099b9df46cecb53beba7988f2edc607c0ddc2ebe7d66",
+      "direct": "1369d4d90a7b30b8766a099b9df46cecb53beba7988f2edc607c0ddc2ebe7d66",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5665,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15073
+    },
+    {
+      "digest": "9aff913bfa8a9ff36c0d61271454d69177d1ae99f16d3f1fd1ccd53e298d32a7",
+      "direct": "9aff913bfa8a9ff36c0d61271454d69177d1ae99f16d3f1fd1ccd53e298d32a7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3296,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15093
+    },
+    {
+      "digest": "a158880fa0a347bbaade709f4b8fc4d6189ee910ccbdab2d8465ef74a40c2159",
+      "direct": "a158880fa0a347bbaade709f4b8fc4d6189ee910ccbdab2d8465ef74a40c2159",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2319,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14587
+    },
+    {
+      "digest": "89110413059985dee6eba12ccf2f5df15074b04650d8ff85076d9d048c015205",
+      "direct": "89110413059985dee6eba12ccf2f5df15074b04650d8ff85076d9d048c015205",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2906,
+      "ordinary": false,
+      "rolled": false,
+      "row": 271
+    },
+    {
+      "digest": "b783a2036a31bfbc20bda05f2a5c2b2d198bd759c847c0a07382e356ccb1a33a",
+      "direct": "b783a2036a31bfbc20bda05f2a5c2b2d198bd759c847c0a07382e356ccb1a33a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5395,
+      "ordinary": false,
+      "rolled": false,
+      "row": 7131
+    },
+    {
+      "digest": "5fcf808fd79d5d1cbfb08b35f45484221fe0a974da5bb39c7fda594800aa4a67",
+      "direct": "5fcf808fd79d5d1cbfb08b35f45484221fe0a974da5bb39c7fda594800aa4a67",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2392,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15007
+    },
+    {
+      "digest": "927bb41ab7dcfe694b987e3ba45e249c43f0db55638f1f2ba3dc4137e37555f8",
+      "direct": "927bb41ab7dcfe694b987e3ba45e249c43f0db55638f1f2ba3dc4137e37555f8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 4834,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1206
+    },
+    {
+      "digest": "cffed19248251d26252984e5e745758a12458a48d5de255f2624131d1a66597c",
+      "direct": "cffed19248251d26252984e5e745758a12458a48d5de255f2624131d1a66597c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3125,
+      "ordinary": true,
+      "rolled": false,
+      "row": 33538
+    },
+    {
+      "digest": "bfbd1ce8ce336ae4d3502191905a00b97c33bdffd1491346bbb6b244170448e2",
+      "direct": "bfbd1ce8ce336ae4d3502191905a00b97c33bdffd1491346bbb6b244170448e2",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3052,
+      "ordinary": true,
+      "rolled": false,
+      "row": 6558
+    },
+    {
+      "digest": "00fdd591f66d418bcf0002585f47f9e19f78ede94b2e309700a39a407aaa76f1",
+      "direct": "00fdd591f66d418bcf0002585f47f9e19f78ede94b2e309700a39a407aaa76f1",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2832,
+      "ordinary": true,
+      "rolled": false,
+      "row": 587
+    },
+    {
+      "digest": "4822db6c7d16f3ef206f71e1a2641b59109ff4c5528a6fc07d8440bc30041b08",
+      "direct": "4822db6c7d16f3ef206f71e1a2641b59109ff4c5528a6fc07d8440bc30041b08",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5737,
+      "ordinary": false,
+      "rolled": false,
+      "row": 13927
+    },
+    {
+      "digest": "2c5c22ad16424f7930f9ba1fda9a341c0a666e0b44f9a376790031e67dec14ab",
+      "direct": "2c5c22ad16424f7930f9ba1fda9a341c0a666e0b44f9a376790031e67dec14ab",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2441,
+      "ordinary": true,
+      "rolled": false,
+      "row": 7353
+    },
+    {
+      "digest": "ae3b594b8539cfc0848a7892e4fea8501a54dd8dd7182d2b8e0a806eb523d095",
+      "direct": "ae3b594b8539cfc0848a7892e4fea8501a54dd8dd7182d2b8e0a806eb523d095",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3272,
+      "ordinary": false,
+      "rolled": false,
+      "row": 5527
+    },
+    {
+      "digest": "1012218d99ef8aa75bdf89dc239e9b4f0bea3be9a708157d5b1f32db95a00e7e",
+      "direct": "1012218d99ef8aa75bdf89dc239e9b4f0bea3be9a708157d5b1f32db95a00e7e",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3076,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14190
+    },
+    {
+      "digest": "d7f9f3c26438ea6f01826239066f17478e22ed62a5f70a0c4fad95016ddbe6df",
+      "direct": "d7f9f3c26438ea6f01826239066f17478e22ed62a5f70a0c4fad95016ddbe6df",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2344,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15071
+    },
+    {
+      "digest": "a0138c8fbe89799cee055e2b2c7977b76c225738e1646f327366b2e8ff9e93b7",
+      "direct": "a0138c8fbe89799cee055e2b2c7977b76c225738e1646f327366b2e8ff9e93b7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2929,
+      "ordinary": false,
+      "rolled": false,
+      "row": 13466
+    },
+    {
+      "digest": "270ab8d735b08c3d8cb266f8b9391761b919559354b4cb47529d5b6bda415cd1",
+      "direct": "270ab8d735b08c3d8cb266f8b9391761b919559354b4cb47529d5b6bda415cd1",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3247,
+      "ordinary": true,
+      "rolled": false,
+      "row": 6112
+    },
+    {
+      "digest": "f6f144169542a490ea6ca2060f88fa5d646273193c5bc26af28377dcec903809",
+      "direct": "f6f144169542a490ea6ca2060f88fa5d646273193c5bc26af28377dcec903809",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3344,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14358
+    },
+    {
+      "digest": "aabb764ac6aee6ff33aa1cfb67250a6f851562e4cbcff4d1da78cc3885b6b101",
+      "direct": "aabb764ac6aee6ff33aa1cfb67250a6f851562e4cbcff4d1da78cc3885b6b101",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3077,
+      "ordinary": false,
+      "rolled": false,
+      "row": 331
+    },
+    {
+      "digest": "0b368b48c0ffdf4b55de9670d37d85b56e79156f3121f3a0d08fea12dec80e81",
+      "direct": "0b368b48c0ffdf4b55de9670d37d85b56e79156f3121f3a0d08fea12dec80e81",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2124,
+      "ordinary": true,
+      "rolled": false,
+      "row": 9515
+    },
+    {
+      "digest": "eb5ee9ca855b325b816983405fd99f4e1d1c7878f801de2e15d75eeede8cb585",
+      "direct": "eb5ee9ca855b325b816983405fd99f4e1d1c7878f801de2e15d75eeede8cb585",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3247,
+      "ordinary": true,
+      "rolled": false,
+      "row": 367
+    },
+    {
+      "digest": "906a4627296af353d2302eaf7b517050b0be0dff6d998f9c8292359fd7fd9eb1",
+      "direct": "906a4627296af353d2302eaf7b517050b0be0dff6d998f9c8292359fd7fd9eb1",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5371,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2310
+    },
+    {
+      "digest": "efb76798bbf5ae31b80b75c6a022bc245af653d0e3491891e9b916afe73543ab",
+      "direct": "efb76798bbf5ae31b80b75c6a022bc245af653d0e3491891e9b916afe73543ab",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2075,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15639
+    },
+    {
+      "digest": "dac5ff1045f2188d163de970103f191a62ff360cde14263abbafb9daff1a4510",
+      "direct": "dac5ff1045f2188d163de970103f191a62ff360cde14263abbafb9daff1a4510",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3808,
+      "ordinary": true,
+      "rolled": false,
+      "row": 4114
+    },
+    {
+      "digest": "0b5ac6ba8c403e3a63d35c70729b15d861c895b3d904666d6da53b93c4056955",
+      "direct": "0b5ac6ba8c403e3a63d35c70729b15d861c895b3d904666d6da53b93c4056955",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2808,
+      "ordinary": true,
+      "rolled": false,
+      "row": 5478
+    },
+    {
+      "digest": "14762bcdb2e4b89c50c1cfffc5daa3e42f8b5de0c43c85c4f9736bc51ed52e45",
+      "direct": "14762bcdb2e4b89c50c1cfffc5daa3e42f8b5de0c43c85c4f9736bc51ed52e45",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2197,
+      "ordinary": true,
+      "rolled": false,
+      "row": 5221
+    },
+    {
+      "digest": "a576445195c529b1081b68b3e6bcdfc87cb75bb3da34fb89495c87dc32957100",
+      "direct": "a576445195c529b1081b68b3e6bcdfc87cb75bb3da34fb89495c87dc32957100",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2442,
+      "ordinary": false,
+      "rolled": false,
+      "row": 33327
+    },
+    {
+      "digest": "b320498c07c60cf2bc51f44160c261f41f920b3aeb74306fd712e4002c00003a",
+      "direct": "b320498c07c60cf2bc51f44160c261f41f920b3aeb74306fd712e4002c00003a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2954,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14345
+    },
+    {
+      "digest": "f3e57245e30b683ea30a348e031336ff9a1269ff1883a4cf54bdb5c2ab70032a",
+      "direct": "f3e57245e30b683ea30a348e031336ff9a1269ff1883a4cf54bdb5c2ab70032a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6592,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14939
+    },
+    {
+      "digest": "f33b17371170c648a53eccfc73a3cdd2ddd7d213cabeed42ccba7d4742768b87",
+      "direct": "f33b17371170c648a53eccfc73a3cdd2ddd7d213cabeed42ccba7d4742768b87",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 4004,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15565
+    },
+    {
+      "digest": "0805f51e3c5016e8270316762830adbf3120fe0e5530b1e2c358da8f21a7495a",
+      "direct": "0805f51e3c5016e8270316762830adbf3120fe0e5530b1e2c358da8f21a7495a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1709,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14800
+    },
+    {
+      "digest": "ec74429fa212a80a401681df5741604eeecc60bddcba33f11c9f121ee274837f",
+      "direct": "ec74429fa212a80a401681df5741604eeecc60bddcba33f11c9f121ee274837f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3174,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15063
+    },
+    {
+      "digest": "f93daca6246fa04a507d4a2423efd72a008dc7853c3ede2769df503e72edb15a",
+      "direct": "f93daca6246fa04a507d4a2423efd72a008dc7853c3ede2769df503e72edb15a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3686,
+      "ordinary": true,
+      "rolled": false,
+      "row": 480
+    },
+    {
+      "digest": "d1072611fa2bf932b82fa7ea2522af5579257af69655b596df59432ab2c13ce9",
+      "direct": "d1072611fa2bf932b82fa7ea2522af5579257af69655b596df59432ab2c13ce9",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2783,
+      "ordinary": true,
+      "rolled": false,
+      "row": 4064
+    },
+    {
+      "digest": "cc54b89219481b5b25d432b6b0bb224c5fc4bc7f233e9f14a73c696e90b2ed96",
+      "direct": "cc54b89219481b5b25d432b6b0bb224c5fc4bc7f233e9f14a73c696e90b2ed96",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3003,
+      "ordinary": true,
+      "rolled": false,
+      "row": 33555
+    },
+    {
+      "digest": "54aac5aa099a7b53b9e4cbd4bbc9b46e4df731e7b40874de2247d95fbd727b44",
+      "direct": "54aac5aa099a7b53b9e4cbd4bbc9b46e4df731e7b40874de2247d95fbd727b44",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 4223,
+      "ordinary": false,
+      "rolled": false,
+      "row": 380
+    },
+    {
+      "digest": "10d24e903fcb9e0e72d470934950f90f5011f9b4348bb6b6a241aca2539bffeb",
+      "direct": "10d24e903fcb9e0e72d470934950f90f5011f9b4348bb6b6a241aca2539bffeb",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6103,
+      "ordinary": true,
+      "rolled": false,
+      "row": 338
+    },
+    {
+      "digest": "4531440cb124f43b89373a408bc4eeaff86b0961ba2fc7745764b8d4e02caa7b",
+      "direct": "4531440cb124f43b89373a408bc4eeaff86b0961ba2fc7745764b8d4e02caa7b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5371,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15477
+    },
+    {
+      "digest": "38a9cdbed337ad179db158ef0444942b93578be04ccdd92ca0f2ecdb0c3d3a32",
+      "direct": "38a9cdbed337ad179db158ef0444942b93578be04ccdd92ca0f2ecdb0c3d3a32",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6347,
+      "ordinary": false,
+      "rolled": false,
+      "row": 11489
+    },
+    {
+      "digest": "9d527663aca27dfaf07217ce546317cbe950dcc2dc64273b5b6e963244f10ca8",
+      "direct": "9d527663aca27dfaf07217ce546317cbe950dcc2dc64273b5b6e963244f10ca8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3052,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13968
+    },
+    {
+      "digest": "4f256f52ad65d07b6f04fcf1da7192ed44968ebf3a4985768cac63ac17f0554c",
+      "direct": "4f256f52ad65d07b6f04fcf1da7192ed44968ebf3a4985768cac63ac17f0554c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3271,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11438
+    },
+    {
+      "digest": "434e750e3f6f83589151f71fa136d8e68af6e93d333294f3ad3b6a8d272b4476",
+      "direct": "434e750e3f6f83589151f71fa136d8e68af6e93d333294f3ad3b6a8d272b4476",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 7251,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1182
+    },
+    {
+      "digest": "cc88273ee280acf3d7a5a6f7ff0bfc83b50cc6004f2e55ed03d13ad524b4c9a6",
+      "direct": "cc88273ee280acf3d7a5a6f7ff0bfc83b50cc6004f2e55ed03d13ad524b4c9a6",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 9399,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1184
+    },
+    {
+      "digest": "f5134222c947bf57f6874bedcde81c3ea581726131e48cc70d0e9522901cfca0",
+      "direct": "f5134222c947bf57f6874bedcde81c3ea581726131e48cc70d0e9522901cfca0",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3174,
+      "ordinary": false,
+      "rolled": false,
+      "row": 12632
+    },
+    {
+      "digest": "7b5c7d482a81eb6bbef215055e1621a2776f51cb251518e46f78caf6fd4ebbc7",
+      "direct": "7b5c7d482a81eb6bbef215055e1621a2776f51cb251518e46f78caf6fd4ebbc7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2270,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2303
+    },
+    {
+      "digest": "7d5a6c3beca01ccf413a05c8b5a0d5ddc63f4b601e77ae5b23f6cdc601a064c8",
+      "direct": "7d5a6c3beca01ccf413a05c8b5a0d5ddc63f4b601e77ae5b23f6cdc601a064c8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2050,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15874
+    },
+    {
+      "digest": "db6f42cdb2195d51ac85cd07059426373f5007587736ad093a3ac86a2b4c8bd2",
+      "direct": "db6f42cdb2195d51ac85cd07059426373f5007587736ad093a3ac86a2b4c8bd2",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5127,
+      "ordinary": true,
+      "rolled": false,
+      "row": 32996
+    },
+    {
+      "digest": "c2ec17f51c588f8783e33647eed0661dfe001de83e1c1a84fdd93b543d44a590",
+      "direct": "c2ec17f51c588f8783e33647eed0661dfe001de83e1c1a84fdd93b543d44a590",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2685,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2566
+    },
+    {
+      "digest": "3f8e8ab77fd8fffc49aa5e481c421409d4f74de205d03c64743f9f075e4fe664",
+      "direct": "3f8e8ab77fd8fffc49aa5e481c421409d4f74de205d03c64743f9f075e4fe664",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5591,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2833
+    },
+    {
+      "digest": "7ca71e6aea6c4985ec98c156e387bdb4d54e7fad54340aab3d46be94bacda12a",
+      "direct": "7ca71e6aea6c4985ec98c156e387bdb4d54e7fad54340aab3d46be94bacda12a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2002,
+      "ordinary": false,
+      "rolled": false,
+      "row": 8555
+    },
+    {
+      "digest": "866366541b644134e0fba4ff64d44d42fc5e1f0f097feb22e29ff6b5e68da315",
+      "direct": "866366541b644134e0fba4ff64d44d42fc5e1f0f097feb22e29ff6b5e68da315",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2393,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11715
+    },
+    {
+      "digest": "d0bf9d33c720a0f37315fd93ff56049a75ad1058f8d2f3b309b46fec6fb01d81",
+      "direct": "d0bf9d33c720a0f37315fd93ff56049a75ad1058f8d2f3b309b46fec6fb01d81",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2319,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15704
+    },
+    {
+      "digest": "e524d8708df4e40ed2df2df418f4981f74cfa861a3753b0941f6738395ef3d8a",
+      "direct": "e524d8708df4e40ed2df2df418f4981f74cfa861a3753b0941f6738395ef3d8a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2002,
+      "ordinary": false,
+      "rolled": false,
+      "row": 5525
+    },
+    {
+      "digest": "238d2106d37586b1f8ce93eae796ed830a2f41b9b115d64cca2203091bfb1e97",
+      "direct": "238d2106d37586b1f8ce93eae796ed830a2f41b9b115d64cca2203091bfb1e97",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3051,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14803
+    },
+    {
+      "digest": "1178a356e3d39f2040bfaae991c1f5411a6f97907ab9d984f7a2744dff4b11e7",
+      "direct": "1178a356e3d39f2040bfaae991c1f5411a6f97907ab9d984f7a2744dff4b11e7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2441,
+      "ordinary": true,
+      "rolled": false,
+      "row": 4160
+    },
+    {
+      "digest": "6d28a48a312dee868e6ee27715c7138a05817ce7b707412ca292d888eff771a6",
+      "direct": "6d28a48a312dee868e6ee27715c7138a05817ce7b707412ca292d888eff771a6",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2613,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14166
+    },
+    {
+      "digest": "daba21a5181fbfd9ba78d7679c64be3961228509c0120a1df6d603c679fb3d9f",
+      "direct": "daba21a5181fbfd9ba78d7679c64be3961228509c0120a1df6d603c679fb3d9f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2466,
+      "ordinary": true,
+      "rolled": false,
+      "row": 12453
+    },
+    {
+      "digest": "6687e052e8f3b7bb8a5ecf7441ea9b56946f8ddb9f27364c0d92d4a472891939",
+      "direct": "6687e052e8f3b7bb8a5ecf7441ea9b56946f8ddb9f27364c0d92d4a472891939",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2978,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2298
+    },
+    {
+      "digest": "b6cb7e719a0a1805a26ddbbba76da95a9086b2a9b7e29d5edf6e869bd3130137",
+      "direct": "b6cb7e719a0a1805a26ddbbba76da95a9086b2a9b7e29d5edf6e869bd3130137",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2222,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11961
+    },
+    {
+      "digest": "5d50df3d4d5d2d87552fc735ca02d3440211f2c5dacd978617937d9e78d3a987",
+      "direct": "5d50df3d4d5d2d87552fc735ca02d3440211f2c5dacd978617937d9e78d3a987",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3101,
+      "ordinary": false,
+      "rolled": false,
+      "row": 8158
+    },
+    {
+      "digest": "c27794983eec8e99e67757bc133105fb433a7b142b09b5a85695b17594084c43",
+      "direct": "c27794983eec8e99e67757bc133105fb433a7b142b09b5a85695b17594084c43",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1953,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2276
+    },
+    {
+      "digest": "4f4c7fc693116c2c4b859a53cc8fd97bed38c6952d1b9138515cef142ad374e9",
+      "direct": "4f4c7fc693116c2c4b859a53cc8fd97bed38c6952d1b9138515cef142ad374e9",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3223,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13320
+    },
+    {
+      "digest": "64fda59be1f958108bdd0515a7f892eb93e8b11b3366e934e8cbd7d771414415",
+      "direct": "64fda59be1f958108bdd0515a7f892eb93e8b11b3366e934e8cbd7d771414415",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1880,
+      "ordinary": true,
+      "rolled": false,
+      "row": 451
+    },
+    {
+      "digest": "89c8baf126476142916f3ce5459367a956d28bccd7dae252f5f700e399481fd3",
+      "direct": "89c8baf126476142916f3ce5459367a956d28bccd7dae252f5f700e399481fd3",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3222,
+      "ordinary": false,
+      "rolled": false,
+      "row": 374
+    },
+    {
+      "digest": "322418f038ed42b7179615d9178b5f06848d234de21e9597f54c5ca07b516ffa",
+      "direct": "322418f038ed42b7179615d9178b5f06848d234de21e9597f54c5ca07b516ffa",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2905,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2278
+    },
+    {
+      "digest": "c5574076cd7f32ed06feef06444db7207f7e5062c45b13c9370043d4c47040fb",
+      "direct": "c5574076cd7f32ed06feef06444db7207f7e5062c45b13c9370043d4c47040fb",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 8423,
+      "ordinary": true,
+      "rolled": false,
+      "row": 4054
+    },
+    {
+      "digest": "e895b86c7dc108daa2321e9e9cc39aa29dd2fd9f47e96934a4f29bf023fb44fd",
+      "direct": "e895b86c7dc108daa2321e9e9cc39aa29dd2fd9f47e96934a4f29bf023fb44fd",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6592,
+      "ordinary": false,
+      "rolled": false,
+      "row": 3134
+    },
+    {
+      "digest": "19ac5f5c88327b77b6ea5757f6820cfc14df112fcb8de5d3e87ac4f57ea0b3a5",
+      "direct": "19ac5f5c88327b77b6ea5757f6820cfc14df112fcb8de5d3e87ac4f57ea0b3a5",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2857,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13131
+    },
+    {
+      "digest": "f19e2f453935e2a45fd76677ff72b50a8c280593b6c85851c66fa9e7310e3254",
+      "direct": "f19e2f453935e2a45fd76677ff72b50a8c280593b6c85851c66fa9e7310e3254",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1953,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14960
+    },
+    {
+      "digest": "6c049e1d8437c730f44890f07383ad572856d72a62a6c577d337741ad03df232",
+      "direct": "6c049e1d8437c730f44890f07383ad572856d72a62a6c577d337741ad03df232",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2027,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15854
+    },
+    {
+      "digest": "f553a6bd32cc69217e3eda9253bcbc221b1ca855c165a5c753e845b5f3044c17",
+      "direct": "f553a6bd32cc69217e3eda9253bcbc221b1ca855c165a5c753e845b5f3044c17",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3491,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14179
+    },
+    {
+      "digest": "9300eca0101115e1eb3d731afd7b0dd7ce1b95f17ec266f61fe640326557ab1d",
+      "direct": "9300eca0101115e1eb3d731afd7b0dd7ce1b95f17ec266f61fe640326557ab1d",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2734,
+      "ordinary": true,
+      "rolled": false,
+      "row": 483
+    },
+    {
+      "digest": "d2bafbb6995d658f900af0afcc7cdd08f52ad91aafc19e63ef34a15d9c22f970",
+      "direct": "d2bafbb6995d658f900af0afcc7cdd08f52ad91aafc19e63ef34a15d9c22f970",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2564,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15842
+    },
+    {
+      "digest": "2e3e5c39dfda7a858dff7c9616c5f7b44d16f5810597f98a12e4575a1f6126af",
+      "direct": "2e3e5c39dfda7a858dff7c9616c5f7b44d16f5810597f98a12e4575a1f6126af",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3369,
+      "ordinary": true,
+      "rolled": false,
+      "row": 4053
+    },
+    {
+      "digest": "44228d40191b90a159095edadf67f47b6c56e31626a7a0c49968cb14c2b5e479",
+      "direct": "44228d40191b90a159095edadf67f47b6c56e31626a7a0c49968cb14c2b5e479",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2320,
+      "ordinary": false,
+      "rolled": false,
+      "row": 7635
+    },
+    {
+      "digest": "284d092907f641ae3989ad52b724d2e8591f93d409a07b813cc2ac33a662dd56",
+      "direct": "284d092907f641ae3989ad52b724d2e8591f93d409a07b813cc2ac33a662dd56",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2320,
+      "ordinary": false,
+      "rolled": false,
+      "row": 8960
+    },
+    {
+      "digest": "8ee3f1c7656a483e6dadd4aed041f17962449ef2a248912453f86a8c8db5b919",
+      "direct": "8ee3f1c7656a483e6dadd4aed041f17962449ef2a248912453f86a8c8db5b919",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2124,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15904
+    },
+    {
+      "digest": "4bec7ba31e69c14cb1e346b72482764fc3015a4f828c859e6a5e9473c685a4fc",
+      "direct": "4bec7ba31e69c14cb1e346b72482764fc3015a4f828c859e6a5e9473c685a4fc",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2442,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15018
+    },
+    {
+      "digest": "c1d138be571a1d5759e1e9b9f6af8b34d0d87462f16f1e94c563fa8905d0ae13",
+      "direct": "c1d138be571a1d5759e1e9b9f6af8b34d0d87462f16f1e94c563fa8905d0ae13",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3174,
+      "ordinary": true,
+      "rolled": false,
+      "row": 4076
+    },
+    {
+      "digest": "eb8baefda193e8abd37d83e96069aade5bd8cd219f2cb1f33e9e7d233e66b28c",
+      "direct": "eb8baefda193e8abd37d83e96069aade5bd8cd219f2cb1f33e9e7d233e66b28c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6787,
+      "ordinary": false,
+      "rolled": false,
+      "row": 1242
+    },
+    {
+      "digest": "c705eaa3ef05a077696023a440a60aecbf3c04196c7c24823ad489f5888348a3",
+      "direct": "c705eaa3ef05a077696023a440a60aecbf3c04196c7c24823ad489f5888348a3",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2881,
+      "ordinary": true,
+      "rolled": false,
+      "row": 308
+    },
+    {
+      "digest": "7051d0202f38ff73ba25fad244de852b9b38ec030f98d95e377fb7ab45f3cae4",
+      "direct": "7051d0202f38ff73ba25fad244de852b9b38ec030f98d95e377fb7ab45f3cae4",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2759,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14348
+    },
+    {
+      "digest": "9289a69ad1df4ecb050444499ddd3ad9c04deeeee463cab93cefd78e7bfe9949",
+      "direct": "9289a69ad1df4ecb050444499ddd3ad9c04deeeee463cab93cefd78e7bfe9949",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2222,
+      "ordinary": true,
+      "rolled": false,
+      "row": 504
+    },
+    {
+      "digest": "452e6d9692f6d47da6fe4d8471ea6e35bac3c21b44aa49e94450505107cbea6b",
+      "direct": "452e6d9692f6d47da6fe4d8471ea6e35bac3c21b44aa49e94450505107cbea6b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3125,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3147
+    },
+    {
+      "digest": "5ce68ca39e556b6c1927d030471c641fd10698a0ad2d29b9dcc77ecda845e6e7",
+      "direct": "5ce68ca39e556b6c1927d030471c641fd10698a0ad2d29b9dcc77ecda845e6e7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2490,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15568
+    },
+    {
+      "digest": "cf31ba797b39f10d35362e9ed446f1417700fed84dfdacf7bb0a2ba861cb9a21",
+      "direct": "cf31ba797b39f10d35362e9ed446f1417700fed84dfdacf7bb0a2ba861cb9a21",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5371,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2933
+    },
+    {
+      "digest": "be714cf10271f8f7c8c92e5812b2ce45a23023dc69c5e4c773dc0f40fe74f52c",
+      "direct": "be714cf10271f8f7c8c92e5812b2ce45a23023dc69c5e4c773dc0f40fe74f52c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6275,
+      "ordinary": false,
+      "rolled": false,
+      "row": 11539
+    },
+    {
+      "digest": "9d343b282740ff54b6719f298833e4aae2d0ff3e6ba2f2c8708c28014673854a",
+      "direct": "9d343b282740ff54b6719f298833e4aae2d0ff3e6ba2f2c8708c28014673854a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2002,
+      "ordinary": true,
+      "rolled": false,
+      "row": 7634
+    },
+    {
+      "digest": "97d5fb47147954de4744e957ea13020495f8bb2fc7f5794e1fe25e8ad63cc3d1",
+      "direct": "97d5fb47147954de4744e957ea13020495f8bb2fc7f5794e1fe25e8ad63cc3d1",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6469,
+      "ordinary": true,
+      "rolled": false,
+      "row": 473
+    },
+    {
+      "digest": "e280b77fcb821cdcb07f314bb319d5cd4b6a4d1d8cad894f48fb7b6500e50bfc",
+      "direct": "e280b77fcb821cdcb07f314bb319d5cd4b6a4d1d8cad894f48fb7b6500e50bfc",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2930,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14339
+    },
+    {
+      "digest": "70342ec2c06ddcc4e6a4a1c6bd0e47646dce1e4487fac148f424feb12374d68f",
+      "direct": "70342ec2c06ddcc4e6a4a1c6bd0e47646dce1e4487fac148f424feb12374d68f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 7129,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15890
+    },
+    {
+      "digest": "74505112440f513c843cde986609dd07df7968581cc7392f722a2d4181108441",
+      "direct": "74505112440f513c843cde986609dd07df7968581cc7392f722a2d4181108441",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2295,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14211
+    },
+    {
+      "digest": "3e456196278eae52c8b23818e39f6e878540379126aac7415bb6d482f93fc121",
+      "direct": "3e456196278eae52c8b23818e39f6e878540379126aac7415bb6d482f93fc121",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3052,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3977
+    },
+    {
+      "digest": "032e942b60b5e928da7837af3b3f3ccc5067915514559ea67336de3cdf96a844",
+      "direct": "032e942b60b5e928da7837af3b3f3ccc5067915514559ea67336de3cdf96a844",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2490,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15875
+    },
+    {
+      "digest": "c5d656ba5555edb41a873ab8033dc55ff1b509d87187e29286c4e6ced36e2139",
+      "direct": "c5d656ba5555edb41a873ab8033dc55ff1b509d87187e29286c4e6ced36e2139",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2930,
+      "ordinary": false,
+      "rolled": false,
+      "row": 3340
+    },
+    {
+      "digest": "f7099bfc2b2abe3acca15480b943bf6410fde884905ca25beaf349c17c1c7c1a",
+      "direct": "f7099bfc2b2abe3acca15480b943bf6410fde884905ca25beaf349c17c1c7c1a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 8057,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15033
+    },
+    {
+      "digest": "1cfb600343324c5195150dd024ebc0802a8c8ce13d43e42dbdc4486c7c1ea6c5",
+      "direct": "1cfb600343324c5195150dd024ebc0802a8c8ce13d43e42dbdc4486c7c1ea6c5",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2881,
+      "ordinary": true,
+      "rolled": false,
+      "row": 49
+    },
+    {
+      "digest": "eb82118349f5a2660261293c1c1cab31a3365efe9f84d4cb65554ccd4e10e636",
+      "direct": "eb82118349f5a2660261293c1c1cab31a3365efe9f84d4cb65554ccd4e10e636",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2368,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15829
+    },
+    {
+      "digest": "fbc49efa6ebd94ca1c8e44fdc2f2f93bc1b1100dc1b1a3faef2705f883d63f06",
+      "direct": "fbc49efa6ebd94ca1c8e44fdc2f2f93bc1b1100dc1b1a3faef2705f883d63f06",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2539,
+      "ordinary": true,
+      "rolled": false,
+      "row": 4078
+    },
+    {
+      "digest": "9ef77160bda8146f91fd0adfaa218d0a3c97db79b8b0ba49b8cc34681c88edfe",
+      "direct": "9ef77160bda8146f91fd0adfaa218d0a3c97db79b8b0ba49b8cc34681c88edfe",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2246,
+      "ordinary": true,
+      "rolled": false,
+      "row": 33235
+    },
+    {
+      "digest": "441fc994e3335808b4d095c278672f184009d057cc3fdb6f97c3174d2a1d0148",
+      "direct": "441fc994e3335808b4d095c278672f184009d057cc3fdb6f97c3174d2a1d0148",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2417,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15889
+    },
+    {
+      "digest": "aef782c3ab239390ca33003c51340421bf3d2db3c1bdd2d011654a3287704f4a",
+      "direct": "aef782c3ab239390ca33003c51340421bf3d2db3c1bdd2d011654a3287704f4a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 4687,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1387
+    },
+    {
+      "digest": "d5c7fb226d1cd33059cc1506708f6fc5bdf34ccb13b6e5cfd5e5246a085dc9bf",
+      "direct": "d5c7fb226d1cd33059cc1506708f6fc5bdf34ccb13b6e5cfd5e5246a085dc9bf",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 4077,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1193
+    },
+    {
+      "digest": "28a1a40799351adb64d2775898eca859822da9feaec2ec5f03754446a64c82f3",
+      "direct": "28a1a40799351adb64d2775898eca859822da9feaec2ec5f03754446a64c82f3",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2197,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15044
+    },
+    {
+      "digest": "0a99aeed3e51c8f7d27e297f7b134511dae319e73511521c8418c77c3b28480f",
+      "direct": "0a99aeed3e51c8f7d27e297f7b134511dae319e73511521c8418c77c3b28480f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6445,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15879
+    },
+    {
+      "digest": "18e67362c8f438f12b6913dd9d019a530103c498e5115b60afdd3f50831edac2",
+      "direct": "18e67362c8f438f12b6913dd9d019a530103c498e5115b60afdd3f50831edac2",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2539,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14718
+    },
+    {
+      "digest": "58e80862227799b7672875035cd7b16301c16bf410c843176a20ce1cc33fddb8",
+      "direct": "58e80862227799b7672875035cd7b16301c16bf410c843176a20ce1cc33fddb8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2930,
+      "ordinary": true,
+      "rolled": false,
+      "row": 8612
+    },
+    {
+      "digest": "8b8884b52740a9c1495713463501e4d60a27d4e51e12dddb0d5f30aacc1065d0",
+      "direct": "8b8884b52740a9c1495713463501e4d60a27d4e51e12dddb0d5f30aacc1065d0",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5786,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1833
+    },
+    {
+      "digest": "d258fcb46265c807a404cc4df081194d2d284d262012d2df12e467e5a55c189d",
+      "direct": "d258fcb46265c807a404cc4df081194d2d284d262012d2df12e467e5a55c189d",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2368,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2784
+    },
+    {
+      "digest": "7cedb7978b9a1916deeb697a5c9e86d0cc7180f5e1faf0f8a21e1b9e9cfbdd8a",
+      "direct": "7cedb7978b9a1916deeb697a5c9e86d0cc7180f5e1faf0f8a21e1b9e9cfbdd8a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2514,
+      "ordinary": false,
+      "rolled": false,
+      "row": 3671
+    },
+    {
+      "digest": "ff68d1aa70382fa1dcc777efc94e2e02958a04550948168a9422d5b33dd8093a",
+      "direct": "ff68d1aa70382fa1dcc777efc94e2e02958a04550948168a9422d5b33dd8093a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3027,
+      "ordinary": true,
+      "rolled": false,
+      "row": 6629
+    },
+    {
+      "digest": "d50688e5ed58bb40a40e2ffab779ad984ee58e8fdd81fb194daa272b78ca42b2",
+      "direct": "d50688e5ed58bb40a40e2ffab779ad984ee58e8fdd81fb194daa272b78ca42b2",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6592,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1189
+    },
+    {
+      "digest": "c46ade6d5b7786d6461371a18a3bb28a832aca154ebfa1fbf35b8f8f6c244483",
+      "direct": "c46ade6d5b7786d6461371a18a3bb28a832aca154ebfa1fbf35b8f8f6c244483",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2295,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15081
+    },
+    {
+      "digest": "8ac1bb11fb6befd3b697c06b2409827b875abe8e3fac054a4dbf6a83ee4757f0",
+      "direct": "8ac1bb11fb6befd3b697c06b2409827b875abe8e3fac054a4dbf6a83ee4757f0",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3174,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14153
+    },
+    {
+      "digest": "040ed8a312e767a9b1106c9b11cf2feb6fdf97111f504aa9a9e1cdd772eb21b8",
+      "direct": "040ed8a312e767a9b1106c9b11cf2feb6fdf97111f504aa9a9e1cdd772eb21b8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3589,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11675
+    },
+    {
+      "digest": "4c27f9ae34d951fdf9b541b53adda3db9e344740e519dedf1a975ae4562d0014",
+      "direct": "4c27f9ae34d951fdf9b541b53adda3db9e344740e519dedf1a975ae4562d0014",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3296,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14365
+    },
+    {
+      "digest": "9b988b235e85fdaea1d9656dbabf4f799edd48e0d9d9a55beb2a2c27ce9334b2",
+      "direct": "9b988b235e85fdaea1d9656dbabf4f799edd48e0d9d9a55beb2a2c27ce9334b2",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2954,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14142
+    },
+    {
+      "digest": "4516e4d715716a042be69589f4f4e1e48fdd95f1b07243d4fcd47099271db0d3",
+      "direct": "4516e4d715716a042be69589f4f4e1e48fdd95f1b07243d4fcd47099271db0d3",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3125,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14363
+    },
+    {
+      "digest": "3d598e890c66b5b065a513060b583ea32ddbe00dbd55c3c1fc6ccfe588536408",
+      "direct": "3d598e890c66b5b065a513060b583ea32ddbe00dbd55c3c1fc6ccfe588536408",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3198,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2930
+    },
+    {
+      "digest": "2de58f799e4d37ca5237e62c2c458ed54cef63c62358a4a6d6a78b0bba66cdfa",
+      "direct": "2de58f799e4d37ca5237e62c2c458ed54cef63c62358a4a6d6a78b0bba66cdfa",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2099,
+      "ordinary": true,
+      "rolled": false,
+      "row": 447
+    },
+    {
+      "digest": "8e903bd3a0748bafb66e3fec012274418acc30b518a879bdc3c053213029b11a",
+      "direct": "8e903bd3a0748bafb66e3fec012274418acc30b518a879bdc3c053213029b11a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2148,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15898
+    },
+    {
+      "digest": "a8330ab9963f250232fd56ab14674891436b5eedc306955c84642e5faeaaefc0",
+      "direct": "a8330ab9963f250232fd56ab14674891436b5eedc306955c84642e5faeaaefc0",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3052,
+      "ordinary": false,
+      "rolled": false,
+      "row": 8267
+    },
+    {
+      "digest": "56ace360c1a5d7262649e9f3135b30de39a81b614c2ab8b9b1167341081f4da2",
+      "direct": "56ace360c1a5d7262649e9f3135b30de39a81b614c2ab8b9b1167341081f4da2",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5761,
+      "ordinary": false,
+      "rolled": false,
+      "row": 1381
+    },
+    {
+      "digest": "205a6f81b12ac2dbd082a0cb8b5aea1f079b7bb2915066271ca2c0c587030c1c",
+      "direct": "205a6f81b12ac2dbd082a0cb8b5aea1f079b7bb2915066271ca2c0c587030c1c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5615,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3207
+    },
+    {
+      "digest": "7282f9c2f576570443f5d402e85e55a528c137bedf39cb85aedc4afbee3ed51c",
+      "direct": "7282f9c2f576570443f5d402e85e55a528c137bedf39cb85aedc4afbee3ed51c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2832,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11689
+    },
+    {
+      "digest": "0662cd2ddb94922ce6c7aac64a45a997f5264ceb4d23eef7203124b3fc7cd578",
+      "direct": "0662cd2ddb94922ce6c7aac64a45a997f5264ceb4d23eef7203124b3fc7cd578",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2100,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15012
+    },
+    {
+      "digest": "6082cd33ed75c5c7f1957b7c91d561808b393dce807b78b363c500aa13500fdc",
+      "direct": "6082cd33ed75c5c7f1957b7c91d561808b393dce807b78b363c500aa13500fdc",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2564,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3538
+    },
+    {
+      "digest": "69f9a86c12c65f7aaaea0c6eefef570d1dc1c89de15636736c07913b75d4030a",
+      "direct": "69f9a86c12c65f7aaaea0c6eefef570d1dc1c89de15636736c07913b75d4030a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2759,
+      "ordinary": true,
+      "rolled": false,
+      "row": 517
+    },
+    {
+      "digest": "de5a4a84053e28c9e13470c112f9dea19c59039f67222f444c8d1318244d2a21",
+      "direct": "de5a4a84053e28c9e13470c112f9dea19c59039f67222f444c8d1318244d2a21",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2929,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14188
+    },
+    {
+      "digest": "e863f08f3f336b6ec3d16349c6b915af461c1789744c7eeb1aa0d6e158f68277",
+      "direct": "e863f08f3f336b6ec3d16349c6b915af461c1789744c7eeb1aa0d6e158f68277",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6347,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11729
+    },
+    {
+      "digest": "3b51ce20e1306cc8170de04e26249d4d885c48904248c51839886132b7e911b1",
+      "direct": "3b51ce20e1306cc8170de04e26249d4d885c48904248c51839886132b7e911b1",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2613,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14353
+    },
+    {
+      "digest": "a76b1d40a2fdebb9f2245649c99a1faecaf74ea891fcd2e5849e648e713330a8",
+      "direct": "a76b1d40a2fdebb9f2245649c99a1faecaf74ea891fcd2e5849e648e713330a8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2002,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15244
+    },
+    {
+      "digest": "24928f986e3807bc284c0ed76cbb23a748bffce64f0c9fbdbdb0b03314813306",
+      "direct": "24928f986e3807bc284c0ed76cbb23a748bffce64f0c9fbdbdb0b03314813306",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2319,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14018
+    },
+    {
+      "digest": "06315e8f839cfc9309d5136fc6910fca28d1a16b8a5037273a3977b62aa68c52",
+      "direct": "06315e8f839cfc9309d5136fc6910fca28d1a16b8a5037273a3977b62aa68c52",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1977,
+      "ordinary": false,
+      "rolled": false,
+      "row": 515
+    },
+    {
+      "digest": "c0644b4b917f24a1898d8aeb724391a401fda4f084c79ce0694f9dc39e537a7f",
+      "direct": "c0644b4b917f24a1898d8aeb724391a401fda4f084c79ce0694f9dc39e537a7f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2881,
+      "ordinary": true,
+      "rolled": false,
+      "row": 4173
+    },
+    {
+      "digest": "6617290006c51416635d032a3faae7f0c456399b077193b8e3368e1c97c8ec51",
+      "direct": "6617290006c51416635d032a3faae7f0c456399b077193b8e3368e1c97c8ec51",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2319,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15211
+    },
+    {
+      "digest": "0225a1ad228ef9c740a81df81f6ab016bb53e8dea740f3517f33ab6307fc7c53",
+      "direct": "0225a1ad228ef9c740a81df81f6ab016bb53e8dea740f3517f33ab6307fc7c53",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3295,
+      "ordinary": false,
+      "rolled": false,
+      "row": 1196
+    },
+    {
+      "digest": "a4bddcc1b9dfb80b3c3851ddf5fc1ae880b625fce771324fa5dc60ec6d1a7e1e",
+      "direct": "a4bddcc1b9dfb80b3c3851ddf5fc1ae880b625fce771324fa5dc60ec6d1a7e1e",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5737,
+      "ordinary": true,
+      "rolled": false,
+      "row": 7606
+    },
+    {
+      "digest": "322689932ed90720b06b876b0857d1109527d8d14ecb86b4c8aa7178ecc7debb",
+      "direct": "322689932ed90720b06b876b0857d1109527d8d14ecb86b4c8aa7178ecc7debb",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2075,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11735
+    },
+    {
+      "digest": "9bd2de7a2fdfddba5c38b9e5103d83017147803bd5f1f76dbeb911880f514433",
+      "direct": "9bd2de7a2fdfddba5c38b9e5103d83017147803bd5f1f76dbeb911880f514433",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5176,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2267
+    },
+    {
+      "digest": "509beef42ba5b789108fe1417d3f5e0c390aad62970e65002945bada738cd3c2",
+      "direct": "509beef42ba5b789108fe1417d3f5e0c390aad62970e65002945bada738cd3c2",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2613,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15048
+    },
+    {
+      "digest": "1440b48ec46e81976d98dd9a5f5c91831a1e3b31ce09a4db03bc2dc5e30562e7",
+      "direct": "1440b48ec46e81976d98dd9a5f5c91831a1e3b31ce09a4db03bc2dc5e30562e7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5249,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3976
+    },
+    {
+      "digest": "409690cfdd57e1cccb1c28ed8773da94e872561bc87dc899c3e359d92366a684",
+      "direct": "409690cfdd57e1cccb1c28ed8773da94e872561bc87dc899c3e359d92366a684",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2808,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3570
+    },
+    {
+      "digest": "a3d05cd04db809d3fe8bd04cf6c0846eb1078bf99a945674a300183b60aece1f",
+      "direct": "a3d05cd04db809d3fe8bd04cf6c0846eb1078bf99a945674a300183b60aece1f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3418,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15858
+    },
+    {
+      "digest": "d48ee27d0319abb3bcca1719bdf4d2f4637dad4c4f7a3cd48e2e60f61c8d7f35",
+      "direct": "d48ee27d0319abb3bcca1719bdf4d2f4637dad4c4f7a3cd48e2e60f61c8d7f35",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6079,
+      "ordinary": true,
+      "rolled": false,
+      "row": 494
+    },
+    {
+      "digest": "fbc05b0fc5c89810c723d5c9357471e43dad80b1e0b3c014919dbb78d4585f36",
+      "direct": "fbc05b0fc5c89810c723d5c9357471e43dad80b1e0b3c014919dbb78d4585f36",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2271,
+      "ordinary": false,
+      "rolled": false,
+      "row": 465
+    },
+    {
+      "digest": "1c2e1d9ac32c72a9bb3c03237fc172c42af719f4b650d9a1d7ca441ab09b7b13",
+      "direct": "1c2e1d9ac32c72a9bb3c03237fc172c42af719f4b650d9a1d7ca441ab09b7b13",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2173,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11973
+    },
+    {
+      "digest": "7b27aff701e64074ecd15fe23cb2aaae55b5e09ed57de2bc232838672981c646",
+      "direct": "7b27aff701e64074ecd15fe23cb2aaae55b5e09ed57de2bc232838672981c646",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3052,
+      "ordinary": true,
+      "rolled": false,
+      "row": 33256
+    },
+    {
+      "digest": "1297505c4f8734522fd425f95baf95341af44eb65488387ca6d26243843fe3eb",
+      "direct": "1297505c4f8734522fd425f95baf95341af44eb65488387ca6d26243843fe3eb",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2637,
+      "ordinary": true,
+      "rolled": false,
+      "row": 12262
+    },
+    {
+      "digest": "ae0a700763b875ee009b6a51d5d59b53345ff67b6dc33e920898cd1956af5a12",
+      "direct": "ae0a700763b875ee009b6a51d5d59b53345ff67b6dc33e920898cd1956af5a12",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2197,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1174
+    },
+    {
+      "digest": "dd3096276bbef10070c89d62b9e1f675b4b482ebc2f6d4e91ebc9f797eabb176",
+      "direct": "dd3096276bbef10070c89d62b9e1f675b4b482ebc2f6d4e91ebc9f797eabb176",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1831,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14323
+    },
+    {
+      "digest": "1e60986bc97bdaa3df39aeb80e5ac2af32e87eb37f3d554da126da32123778b8",
+      "direct": "1e60986bc97bdaa3df39aeb80e5ac2af32e87eb37f3d554da126da32123778b8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3296,
+      "ordinary": true,
+      "rolled": false,
+      "row": 5337
+    },
+    {
+      "digest": "bbb90d7a01436bca8ddc1b842453206bac0ad84e125c9e9de4660060bd12d290",
+      "direct": "bbb90d7a01436bca8ddc1b842453206bac0ad84e125c9e9de4660060bd12d290",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3272,
+      "ordinary": true,
+      "rolled": false,
+      "row": 511
+    },
+    {
+      "digest": "a9d5adf2608c71f26340439446fba310b6715306bfaa554bb8cda00ebbfc2e02",
+      "direct": "a9d5adf2608c71f26340439446fba310b6715306bfaa554bb8cda00ebbfc2e02",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2295,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3139
+    },
+    {
+      "digest": "a26f7f8b66cee9a150af2852b9cbbdc5c917300fd994b1e9ff0733ed1b4647c6",
+      "direct": "a26f7f8b66cee9a150af2852b9cbbdc5c917300fd994b1e9ff0733ed1b4647c6",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2564,
+      "ordinary": false,
+      "rolled": false,
+      "row": 13925
+    },
+    {
+      "digest": "ba03268e763e00f30c266b65fd14361c9adefeca17463269c2cf2c7f39c5048e",
+      "direct": "ba03268e763e00f30c266b65fd14361c9adefeca17463269c2cf2c7f39c5048e",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5493,
+      "ordinary": true,
+      "rolled": false,
+      "row": 5214
+    },
+    {
+      "digest": "7af2e7cbec0bef6100e64d8952e0b9a1998f2333880e65413f04a03f64bbe217",
+      "direct": "7af2e7cbec0bef6100e64d8952e0b9a1998f2333880e65413f04a03f64bbe217",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2563,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13736
+    },
+    {
+      "digest": "6857047ef91e918092b61eca416b352bdeef1935c61fbdc0c9075abd6e172489",
+      "direct": "6857047ef91e918092b61eca416b352bdeef1935c61fbdc0c9075abd6e172489",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2637,
+      "ordinary": true,
+      "rolled": false,
+      "row": 8655
+    },
+    {
+      "digest": "0e9eef12dc8739d883c456f803fb0859e3d734be9761ef881f16c225878a7922",
+      "direct": "0e9eef12dc8739d883c456f803fb0859e3d734be9761ef881f16c225878a7922",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3198,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15872
+    },
+    {
+      "digest": "471e89aa4ed6d42c9888048be44bd0f07f74caec6b9a41cea0d778587c62733b",
+      "direct": "471e89aa4ed6d42c9888048be44bd0f07f74caec6b9a41cea0d778587c62733b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2027,
+      "ordinary": false,
+      "rolled": false,
+      "row": 1390
+    },
+    {
+      "digest": "c0cc242cc0a8ad673cd269e74e89842aab318cec1aab9acb774adcf716d3073c",
+      "direct": "c0cc242cc0a8ad673cd269e74e89842aab318cec1aab9acb774adcf716d3073c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2515,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13731
+    },
+    {
+      "digest": "fe8b0ee77a727e8dbba2fb3cfc51ee1a9f1208a08033b79e4ddd3d1c90c2e085",
+      "direct": "fe8b0ee77a727e8dbba2fb3cfc51ee1a9f1208a08033b79e4ddd3d1c90c2e085",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 9815,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14816
+    },
+    {
+      "digest": "5cc54e4d81a73581d77f04533f0944c449f2e84e37182feec626d6e49948aa90",
+      "direct": "5cc54e4d81a73581d77f04533f0944c449f2e84e37182feec626d6e49948aa90",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2832,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15883
+    },
+    {
+      "digest": "aaf80595796ad9bafb54be4ecdf202b936563c414bd2dba2d81f572047cc0d07",
+      "direct": "aaf80595796ad9bafb54be4ecdf202b936563c414bd2dba2d81f572047cc0d07",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5542,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3950
+    },
+    {
+      "digest": "8e01c2ea02963ff0a2fe3b240f3c4d42002dd84343559ff43b6717c666d30cbd",
+      "direct": "8e01c2ea02963ff0a2fe3b240f3c4d42002dd84343559ff43b6717c666d30cbd",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2197,
+      "ordinary": true,
+      "rolled": false,
+      "row": 5351
+    },
+    {
+      "digest": "aec2adce09ba714726acfc5994762f77a0ba87c695ec633a5c5bdd8e15037092",
+      "direct": "aec2adce09ba714726acfc5994762f77a0ba87c695ec633a5c5bdd8e15037092",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2075,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15075
+    },
+    {
+      "digest": "b9815bb977a15487a2857cd3c8a9f95fcf0e167c72f0abb11163b63fa33ba5da",
+      "direct": "b9815bb977a15487a2857cd3c8a9f95fcf0e167c72f0abb11163b63fa33ba5da",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2564,
+      "ordinary": false,
+      "rolled": false,
+      "row": 9664
+    },
+    {
+      "digest": "02492799698e337dae8fcacf8f5c7775ffe104504066218eb8a2e21f961ffee1",
+      "direct": "02492799698e337dae8fcacf8f5c7775ffe104504066218eb8a2e21f961ffee1",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 7398,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15700
+    },
+    {
+      "digest": "aeacdac5c576c8ab466758632aafc248b40227b37d2601877afbb0a50d789542",
+      "direct": "aeacdac5c576c8ab466758632aafc248b40227b37d2601877afbb0a50d789542",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 4028,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1201
+    },
+    {
+      "digest": "e51997ecbb0bd50dcadc0bc62f71f880825be948f1676c3e113fcb8a04ec33b7",
+      "direct": "e51997ecbb0bd50dcadc0bc62f71f880825be948f1676c3e113fcb8a04ec33b7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6958,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15893
+    },
+    {
+      "digest": "c78218e1c1b3ce9d02871585272d922c93a4b7e088e8a8e7dfa854bff7509b57",
+      "direct": "c78218e1c1b3ce9d02871585272d922c93a4b7e088e8a8e7dfa854bff7509b57",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 7788,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15867
+    },
+    {
+      "digest": "6114da60c404c400b391837dfaeeda8261d2f58b777098dc0ef3b379c3884ee3",
+      "direct": "6114da60c404c400b391837dfaeeda8261d2f58b777098dc0ef3b379c3884ee3",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1929,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13076
+    },
+    {
+      "digest": "fe0a51b2fcc847593d9aa76745e76618c9b868ddcfc29b36f124b5e0dd99c478",
+      "direct": "fe0a51b2fcc847593d9aa76745e76618c9b868ddcfc29b36f124b5e0dd99c478",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3101,
+      "ordinary": false,
+      "rolled": false,
+      "row": 12606
+    },
+    {
+      "digest": "f4a461320a900abfeacbe6c3382d1ed4fe61de44a16a48a042e87c8b15690c95",
+      "direct": "f4a461320a900abfeacbe6c3382d1ed4fe61de44a16a48a042e87c8b15690c95",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3540,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13672
+    },
+    {
+      "digest": "f0189950dcbe3ed9ff73069ccc1b611b056c4e98b9c6862c0f90d080c4e41ccc",
+      "direct": "f0189950dcbe3ed9ff73069ccc1b611b056c4e98b9c6862c0f90d080c4e41ccc",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2685,
+      "ordinary": true,
+      "rolled": false,
+      "row": 596
+    },
+    {
+      "digest": "50dbd2b92573a4a291b206401bde76646b504f0b947aebe7519b1f0249f856b5",
+      "direct": "50dbd2b92573a4a291b206401bde76646b504f0b947aebe7519b1f0249f856b5",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1904,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15746
+    },
+    {
+      "digest": "3cba3d0e67ac173c4933c3e8bdc822bba689ef279c46116583ecb7c0902e3014",
+      "direct": "3cba3d0e67ac173c4933c3e8bdc822bba689ef279c46116583ecb7c0902e3014",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1977,
+      "ordinary": false,
+      "rolled": false,
+      "row": 1195
+    },
+    {
+      "digest": "e9fdeaf4e799cd0fffa119c514b69d3778b0922f78a48aab8796dc0b508c3884",
+      "direct": "e9fdeaf4e799cd0fffa119c514b69d3778b0922f78a48aab8796dc0b508c3884",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2319,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15726
+    },
+    {
+      "digest": "4f4295aef5b763c4ed1494070a2e3ba6aaaca6e085aaff575a4e0fca46392b03",
+      "direct": "4f4295aef5b763c4ed1494070a2e3ba6aaaca6e085aaff575a4e0fca46392b03",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2539,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14826
+    },
+    {
+      "digest": "f34de2d8e42d9a6eedb0b3a2f28b7e5cfa7e97bdf243433dbce18d3628fbfb73",
+      "direct": "f34de2d8e42d9a6eedb0b3a2f28b7e5cfa7e97bdf243433dbce18d3628fbfb73",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3295,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15836
+    },
+    {
+      "digest": "63dcf35f263b2523a3f93332f25dfbee428c3e72e649c1af8bd46cbf67bd6b29",
+      "direct": "63dcf35f263b2523a3f93332f25dfbee428c3e72e649c1af8bd46cbf67bd6b29",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2807,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14154
+    },
+    {
+      "digest": "7c4e57c01d3af4f414ae50be4e61a60a9d699bd7682b74f1ad4851de390585a8",
+      "direct": "7c4e57c01d3af4f414ae50be4e61a60a9d699bd7682b74f1ad4851de390585a8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2637,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13537
+    },
+    {
+      "digest": "affbe63cec051812a9db83e43df3c25bdb2fc1c7553db2c5d4e9e093fd02a212",
+      "direct": "affbe63cec051812a9db83e43df3c25bdb2fc1c7553db2c5d4e9e093fd02a212",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3516,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14176
+    },
+    {
+      "digest": "578db5e89df6f83b6785f3eba61e9f25ad9c69adbb4d607a612fe0caf58d56d6",
+      "direct": "578db5e89df6f83b6785f3eba61e9f25ad9c69adbb4d607a612fe0caf58d56d6",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5639,
+      "ordinary": false,
+      "rolled": false,
+      "row": 2308
+    },
+    {
+      "digest": "3ea057b74ec94750fc0aca89f4079f53fb308d8aa9f63231f83ed75fdbc7ff57",
+      "direct": "3ea057b74ec94750fc0aca89f4079f53fb308d8aa9f63231f83ed75fdbc7ff57",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2368,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15460
+    },
+    {
+      "digest": "7f73d4f317932a598a8a8bd0615121444da3f4f6e2659f95005d844582521719",
+      "direct": "7f73d4f317932a598a8a8bd0615121444da3f4f6e2659f95005d844582521719",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3882,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13081
+    },
+    {
+      "digest": "b86495e2fb21d0057bb7681152ab9425b861a9ef9421356f403fa4763bf3e5db",
+      "direct": "b86495e2fb21d0057bb7681152ab9425b861a9ef9421356f403fa4763bf3e5db",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3687,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14886
+    },
+    {
+      "digest": "e10f45c6773193be069c8f070e3bb62b5eda1d5b70d9a24e271739e25413e8b6",
+      "direct": "e10f45c6773193be069c8f070e3bb62b5eda1d5b70d9a24e271739e25413e8b6",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2930,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1172
+    },
+    {
+      "digest": "e01922a63f514c42702f6a1381d5e162752f9e07363844802a0eb885fd9e8959",
+      "direct": "e01922a63f514c42702f6a1381d5e162752f9e07363844802a0eb885fd9e8959",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1978,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1830
+    },
+    {
+      "digest": "5a782f1386a2be8984dbc42c96270eae0b450a6ba87b5458d2ba7d59f49fbdc8",
+      "direct": "5a782f1386a2be8984dbc42c96270eae0b450a6ba87b5458d2ba7d59f49fbdc8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2539,
+      "ordinary": true,
+      "rolled": false,
+      "row": 583
+    },
+    {
+      "digest": "18ae1c9ab80291e107f0e7b6a0e84d160981eb5802713af8ca9eae3650cc2b4c",
+      "direct": "18ae1c9ab80291e107f0e7b6a0e84d160981eb5802713af8ca9eae3650cc2b4c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2686,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15079
+    },
+    {
+      "digest": "e1593067956a4ccb504c3148cfecdea33bded94dd56e078d5fa6809e2d12d1c7",
+      "direct": "e1593067956a4ccb504c3148cfecdea33bded94dd56e078d5fa6809e2d12d1c7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3174,
+      "ordinary": true,
+      "rolled": false,
+      "row": 8286
+    },
+    {
+      "digest": "b65b1070571c3fd5b480eec9367c473caa70d49b914b35063951ed0ef83ca950",
+      "direct": "b65b1070571c3fd5b480eec9367c473caa70d49b914b35063951ed0ef83ca950",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3735,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14186
+    },
+    {
+      "digest": "e6c59f81bc753472602647e8dea454d0f84d031de460dc1fddc72685f030a0fe",
+      "direct": "e6c59f81bc753472602647e8dea454d0f84d031de460dc1fddc72685f030a0fe",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2050,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15861
+    },
+    {
+      "digest": "729345b999bebc9377eabdaa1810f798f5c9c7eaaf9a59bca0ea693451d8ba2b",
+      "direct": "729345b999bebc9377eabdaa1810f798f5c9c7eaaf9a59bca0ea693451d8ba2b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3076,
+      "ordinary": true,
+      "rolled": false,
+      "row": 8577
+    },
+    {
+      "digest": "ab371b58c9235862c37030e937292e8104673b35aa5cf39f8fbda60cf1bf11f7",
+      "direct": "ab371b58c9235862c37030e937292e8104673b35aa5cf39f8fbda60cf1bf11f7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1758,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15749
+    },
+    {
+      "digest": "1b9c26b62ff3f0f40e711e953cd8bce4eb04df88f9f752da32fdd9512edb7f4f",
+      "direct": "1b9c26b62ff3f0f40e711e953cd8bce4eb04df88f9f752da32fdd9512edb7f4f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3296,
+      "ordinary": true,
+      "rolled": false,
+      "row": 584
+    },
+    {
+      "digest": "72e7ed4267e2c088baf5caf46b5e8fe97bd5b60873df1eca73b4dcfb652f4304",
+      "direct": "72e7ed4267e2c088baf5caf46b5e8fe97bd5b60873df1eca73b4dcfb652f4304",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2075,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1235
+    },
+    {
+      "digest": "2a9510c56b2b710960500b80e4929444769e32230c9ac8f32e82c3473478c4d8",
+      "direct": "2a9510c56b2b710960500b80e4929444769e32230c9ac8f32e82c3473478c4d8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3491,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14169
+    },
+    {
+      "digest": "e6f88614e5aa44d169650a90e5d9749a9ccbeb15436f517c865998b6dc9843ed",
+      "direct": "e6f88614e5aa44d169650a90e5d9749a9ccbeb15436f517c865998b6dc9843ed",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6835,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14161
+    },
+    {
+      "digest": "0dea16beee4e119ab0b2948b13b684bf334f9310315ff0634f7df3e1c10192f9",
+      "direct": "0dea16beee4e119ab0b2948b13b684bf334f9310315ff0634f7df3e1c10192f9",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1904,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13359
+    },
+    {
+      "digest": "c19a637be782425bfc3e7c3aaeb7ad637fb0eff61b4fd4c832e6bf044cd0907d",
+      "direct": "c19a637be782425bfc3e7c3aaeb7ad637fb0eff61b4fd4c832e6bf044cd0907d",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5933,
+      "ordinary": false,
+      "rolled": false,
+      "row": 581
+    },
+    {
+      "digest": "84fc4053bd1986bdde22dca9a11176180876e6b454fe2d4799d53477dd5acead",
+      "direct": "84fc4053bd1986bdde22dca9a11176180876e6b454fe2d4799d53477dd5acead",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3418,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15083
+    },
+    {
+      "digest": "44d0d7b6adbdda2b1c603487cfbf1af35d78122445bc02ca46a9c056a32a4734",
+      "direct": "44d0d7b6adbdda2b1c603487cfbf1af35d78122445bc02ca46a9c056a32a4734",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2246,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15729
+    },
+    {
+      "digest": "ba9b7c0f72f22604e7743a6d0ef79044ec6a1da6c21dfc280bf56047f78f5a35",
+      "direct": "ba9b7c0f72f22604e7743a6d0ef79044ec6a1da6c21dfc280bf56047f78f5a35",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3540,
+      "ordinary": false,
+      "rolled": false,
+      "row": 13058
+    },
+    {
+      "digest": "c9109df1065fbb927e24b83333ca8ad5afd046328d8109efee5fc5f9e9dbb6f5",
+      "direct": "c9109df1065fbb927e24b83333ca8ad5afd046328d8109efee5fc5f9e9dbb6f5",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2392,
+      "ordinary": false,
+      "rolled": false,
+      "row": 12452
+    },
+    {
+      "digest": "63d13cb5a7dd3d9a91ae0fe74dd7acffa998a1ca7970285daf86cb0a359dc6ba",
+      "direct": "63d13cb5a7dd3d9a91ae0fe74dd7acffa998a1ca7970285daf86cb0a359dc6ba",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1880,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11477
+    },
+    {
+      "digest": "3daf41cd78531d8e879a9beab64415df25193e2660050091f05634508c75bce6",
+      "direct": "3daf41cd78531d8e879a9beab64415df25193e2660050091f05634508c75bce6",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2442,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15242
+    },
+    {
+      "digest": "1f74f9f2931dd651ad04c3b90cd31345507e6d79116ea739a6f4e3dde55f4e50",
+      "direct": "1f74f9f2931dd651ad04c3b90cd31345507e6d79116ea739a6f4e3dde55f4e50",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2905,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3662
+    },
+    {
+      "digest": "b1593215dc59f8f4a1dbdb530d18e80d1ca5a47dc5901b4efca9e3181c6f7a51",
+      "direct": "b1593215dc59f8f4a1dbdb530d18e80d1ca5a47dc5901b4efca9e3181c6f7a51",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2905,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1177
+    },
+    {
+      "digest": "8086d79a5479beb055ca105e397becdd33ee06ca3d28338f412749a6653b82fc",
+      "direct": "8086d79a5479beb055ca105e397becdd33ee06ca3d28338f412749a6653b82fc",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2246,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14813
+    },
+    {
+      "digest": "9b6452215eb6264b3f1341b7648f3b8b6e96d2b68009641c253b914478979c8b",
+      "direct": "9b6452215eb6264b3f1341b7648f3b8b6e96d2b68009641c253b914478979c8b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1709,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15720
+    },
+    {
+      "digest": "af11d8c93bd119aad34f788ca3257ac524c5566666732645015698264feca966",
+      "direct": "af11d8c93bd119aad34f788ca3257ac524c5566666732645015698264feca966",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 6568,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15087
+    },
+    {
+      "digest": "346dfaaf08d03cb6f7b45c48599635cdf8de2871781725983f64b121a9619ae4",
+      "direct": "346dfaaf08d03cb6f7b45c48599635cdf8de2871781725983f64b121a9619ae4",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2661,
+      "ordinary": true,
+      "rolled": false,
+      "row": 33136
+    },
+    {
+      "digest": "fa908e669689a164efbd13b6f1fa58f9e24558cb7338177871f1c2329bf5aeff",
+      "direct": "fa908e669689a164efbd13b6f1fa58f9e24558cb7338177871f1c2329bf5aeff",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2295,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3160
+    },
+    {
+      "digest": "f63717aa65260e195b230b15884c09f0beb662893f990fceada8a19da5ba1f55",
+      "direct": "f63717aa65260e195b230b15884c09f0beb662893f990fceada8a19da5ba1f55",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1587,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14159
+    },
+    {
+      "digest": "902cf535fd45e350148594072c4c29b180dedcca51dd8b5c5cf59371b36db924",
+      "direct": "902cf535fd45e350148594072c4c29b180dedcca51dd8b5c5cf59371b36db924",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3174,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15454
+    },
+    {
+      "digest": "5755e65961eb4c5fa76dd04aea58a0ca501a44d08c8b96861ddfda710add99b9",
+      "direct": "5755e65961eb4c5fa76dd04aea58a0ca501a44d08c8b96861ddfda710add99b9",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3394,
+      "ordinary": false,
+      "rolled": false,
+      "row": 1194
+    },
+    {
+      "digest": "de589844a895d7f96d73cfd654e1f268ceb41565970391956706aef3c69d103d",
+      "direct": "de589844a895d7f96d73cfd654e1f268ceb41565970391956706aef3c69d103d",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2320,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15015
+    },
+    {
+      "digest": "29afcf1e00994b1be63bd3e1c0ff076b86b6c82a61e7e2c56a9bfd86843c975b",
+      "direct": "29afcf1e00994b1be63bd3e1c0ff076b86b6c82a61e7e2c56a9bfd86843c975b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2100,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15896
+    },
+    {
+      "digest": "e7ac924f89b94d3d0f8f4b5cc891d4c4ed05be11fb8255155bcb26b8d95c10c2",
+      "direct": "e7ac924f89b94d3d0f8f4b5cc891d4c4ed05be11fb8255155bcb26b8d95c10c2",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1954,
+      "ordinary": false,
+      "rolled": false,
+      "row": 1164
+    },
+    {
+      "digest": "bc6c330287cd351ce144a57bb2dedf078581a0bc11bbf1c21a5a0f06088d7880",
+      "direct": "bc6c330287cd351ce144a57bb2dedf078581a0bc11bbf1c21a5a0f06088d7880",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2637,
+      "ordinary": true,
+      "rolled": false,
+      "row": 4081
+    },
+    {
+      "digest": "6ba9e09c3024a74d3ff5d803010fb7e44af0c583decdac2593c2efe5834d2b53",
+      "direct": "6ba9e09c3024a74d3ff5d803010fb7e44af0c583decdac2593c2efe5834d2b53",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2832,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15887
+    },
+    {
+      "digest": "cb2619363fc502f157ebbdfbad319daaecc51b8e7fce5ec68654e4ddb09b43a1",
+      "direct": "cb2619363fc502f157ebbdfbad319daaecc51b8e7fce5ec68654e4ddb09b43a1",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3027,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3990
+    },
+    {
+      "digest": "8fee6e6a685679b06061b6e6b78e0cab9eb51afe398fe684efe71ddcad2b48f2",
+      "direct": "8fee6e6a685679b06061b6e6b78e0cab9eb51afe398fe684efe71ddcad2b48f2",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5371,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1185
+    },
+    {
+      "digest": "86400321e62c0900af7f797dcfcf32b3afefbc5265e9b0be70c2e1260d56b441",
+      "direct": "86400321e62c0900af7f797dcfcf32b3afefbc5265e9b0be70c2e1260d56b441",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3174,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14349
+    },
+    {
+      "digest": "30ab985a7dbee3b0be7f97186538ce3325f027cae7488de1900833b7c8d8bf54",
+      "direct": "30ab985a7dbee3b0be7f97186538ce3325f027cae7488de1900833b7c8d8bf54",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3052,
+      "ordinary": false,
+      "rolled": false,
+      "row": 11763
+    },
+    {
+      "digest": "0fd55e93909a2886f75503b73f3f234382c992f209a4fb48bbabcd45ebcc2ba1",
+      "direct": "0fd55e93909a2886f75503b73f3f234382c992f209a4fb48bbabcd45ebcc2ba1",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2417,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13523
+    },
+    {
+      "digest": "cbf629a0e23b70d485b5bbbb2266749042156b4339edb9941cba33a3100e985c",
+      "direct": "cbf629a0e23b70d485b5bbbb2266749042156b4339edb9941cba33a3100e985c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2368,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15461
+    },
+    {
+      "digest": "14eaea6c60ed7c2bfdc163643bc4359071d4dafa3fd25421faf53a08bd25c1c4",
+      "direct": "14eaea6c60ed7c2bfdc163643bc4359071d4dafa3fd25421faf53a08bd25c1c4",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3320,
+      "ordinary": false,
+      "rolled": false,
+      "row": 4052
+    },
+    {
+      "digest": "1d759bdd1fcd4334fa4d8901b8f260542329b885f400a32dc81b118ee620b681",
+      "direct": "1d759bdd1fcd4334fa4d8901b8f260542329b885f400a32dc81b118ee620b681",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5566,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1243
+    },
+    {
+      "digest": "25934ab4ada00fee06575238f4ef3d6df036fdfcbd74a6afe71c0e7bb40366bf",
+      "direct": "25934ab4ada00fee06575238f4ef3d6df036fdfcbd74a6afe71c0e7bb40366bf",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5762,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11972
+    },
+    {
+      "digest": "0d1968c49285fb22322a59f733b647b4bf2516b3dc69ccb229933636c8ec8f5d",
+      "direct": "0d1968c49285fb22322a59f733b647b4bf2516b3dc69ccb229933636c8ec8f5d",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2075,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15888
+    },
+    {
+      "digest": "298045f2fb5ae7296e4cccbfee65a400a2c9fce9bf075af55ec457852ab3f917",
+      "direct": "298045f2fb5ae7296e4cccbfee65a400a2c9fce9bf075af55ec457852ab3f917",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 4272,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14364
+    },
+    {
+      "digest": "44fc74075f2fdaafdf51b935b50e072d83a404b2bf830ec1543ca79a1f2f5cf0",
+      "direct": "44fc74075f2fdaafdf51b935b50e072d83a404b2bf830ec1543ca79a1f2f5cf0",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3052,
+      "ordinary": true,
+      "rolled": false,
+      "row": 5006
+    },
+    {
+      "digest": "91bf4f7de108531a5d40e3e8aced1067c4d78b6a4b7c88aea7e81d7d9d46bcbd",
+      "direct": "91bf4f7de108531a5d40e3e8aced1067c4d78b6a4b7c88aea7e81d7d9d46bcbd",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2808,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14156
+    },
+    {
+      "digest": "e787809210a83a586f36ccb40ba46b610885b173bcfcf393a35469f514ec9506",
+      "direct": "e787809210a83a586f36ccb40ba46b610885b173bcfcf393a35469f514ec9506",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5053,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15865
+    },
+    {
+      "digest": "a20b6bffe1680aa0555761d2288dc84f2374a4a613a3a0e410adf8fd9eef410f",
+      "direct": "a20b6bffe1680aa0555761d2288dc84f2374a4a613a3a0e410adf8fd9eef410f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2319,
+      "ordinary": true,
+      "rolled": false,
+      "row": 5234
+    },
+    {
+      "digest": "89cd6b3cea918aec152f2ac3b000f15d82367efd77ed3897b1051a46a1c24799",
+      "direct": "89cd6b3cea918aec152f2ac3b000f15d82367efd77ed3897b1051a46a1c24799",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2783,
+      "ordinary": true,
+      "rolled": false,
+      "row": 10367
+    },
+    {
+      "digest": "59c6c5fc8843a9d5666cb6d78c04bf5cafbff51eb9d3e3fd0fba1a8b4a6bd838",
+      "direct": "59c6c5fc8843a9d5666cb6d78c04bf5cafbff51eb9d3e3fd0fba1a8b4a6bd838",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 8130,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15845
+    },
+    {
+      "digest": "6158b213adb596f729e703440817871ef82133a4902f2f774924ee930d9a9035",
+      "direct": "6158b213adb596f729e703440817871ef82133a4902f2f774924ee930d9a9035",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2637,
+      "ordinary": true,
+      "rolled": false,
+      "row": 12630
+    },
+    {
+      "digest": "66ec2ecb67747f5da36432aa9278e9c833dce242f1b4ce7e64b72fcf6184efbf",
+      "direct": "66ec2ecb67747f5da36432aa9278e9c833dce242f1b4ce7e64b72fcf6184efbf",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2392,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15878
+    },
+    {
+      "digest": "ea04d3caaaed0bddd984034d5075ceb297d953f47206e4f4c0592d58d1fb70cd",
+      "direct": "ea04d3caaaed0bddd984034d5075ceb297d953f47206e4f4c0592d58d1fb70cd",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2075,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15037
+    },
+    {
+      "digest": "133fa1fc7211529c0f6a58b85b32420865b1d1e3b2b409204b1a49da0f92a6fe",
+      "direct": "133fa1fc7211529c0f6a58b85b32420865b1d1e3b2b409204b1a49da0f92a6fe",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5420,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2312
+    },
+    {
+      "digest": "6256aa63bedbf3ca84c99f532edbf5a7cd10040c509ae966a4b6dec9730c3ccb",
+      "direct": "6256aa63bedbf3ca84c99f532edbf5a7cd10040c509ae966a4b6dec9730c3ccb",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3150,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14346
+    },
+    {
+      "digest": "2f30653e84b7e28bf6cf51f93f23d75f180c0d573c3f602e2b2863ebb5a28d71",
+      "direct": "2f30653e84b7e28bf6cf51f93f23d75f180c0d573c3f602e2b2863ebb5a28d71",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3686,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14899
+    },
+    {
+      "digest": "780d2ad03435495803a3cbef7d5228e934feb649a05492d4a1fa2b2e6471a478",
+      "direct": "780d2ad03435495803a3cbef7d5228e934feb649a05492d4a1fa2b2e6471a478",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3052,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15212
+    },
+    {
+      "digest": "422f298dac4d4960f4bcedd3bf4f2326f871115d4534669f79052c2e7805ca0f",
+      "direct": "422f298dac4d4960f4bcedd3bf4f2326f871115d4534669f79052c2e7805ca0f",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2881,
+      "ordinary": true,
+      "rolled": false,
+      "row": 51
+    },
+    {
+      "digest": "25670a9a9556258d29f8859d31c72ee5f8ee8981b7f1034a09a3a1b40b293679",
+      "direct": "25670a9a9556258d29f8859d31c72ee5f8ee8981b7f1034a09a3a1b40b293679",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3443,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15717
+    },
+    {
+      "digest": "3a4ea73a246d85025c09b9cbd0ed37f430fa79db19535291d83673b6c223e326",
+      "direct": "3a4ea73a246d85025c09b9cbd0ed37f430fa79db19535291d83673b6c223e326",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2637,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15884
+    },
+    {
+      "digest": "0e03bcee76573f249be7b230da4c9c92ec321c0bc6cb22b675fdf2ae74a0e846",
+      "direct": "0e03bcee76573f249be7b230da4c9c92ec321c0bc6cb22b675fdf2ae74a0e846",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3638,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15857
+    },
+    {
+      "digest": "b883a82df0b4e666fe5669038b8085e2b2a913f5350fc289b0b165fbdef9f089",
+      "direct": "b883a82df0b4e666fe5669038b8085e2b2a913f5350fc289b0b165fbdef9f089",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3076,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14011
+    },
+    {
+      "digest": "b9b98804b74df469992c01490568c52a404f772e0dbc4cd9a6314a7a5061447a",
+      "direct": "b9b98804b74df469992c01490568c52a404f772e0dbc4cd9a6314a7a5061447a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3296,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14170
+    },
+    {
+      "digest": "09acef66a3f7783ef5d17252436984b8ddef53449b06fa5de8d5b5a1af7c6f98",
+      "direct": "09acef66a3f7783ef5d17252436984b8ddef53449b06fa5de8d5b5a1af7c6f98",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3271,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15014
+    },
+    {
+      "digest": "a28eef5cfb29403a8097c981a7b23c12951ae0f2bed4d1fb8a82644040d011bd",
+      "direct": "a28eef5cfb29403a8097c981a7b23c12951ae0f2bed4d1fb8a82644040d011bd",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2319,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14810
+    },
+    {
+      "digest": "2de53d5a38b7b1c79e57d82aefab28cff87fa3b5cf1f28da4a5471e5edff4855",
+      "direct": "2de53d5a38b7b1c79e57d82aefab28cff87fa3b5cf1f28da4a5471e5edff4855",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2710,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3158
+    },
+    {
+      "digest": "db46481a6754c2bc00cbcbdea88761a4b6f8ee1edad5d66c2666b5cb25b81b28",
+      "direct": "db46481a6754c2bc00cbcbdea88761a4b6f8ee1edad5d66c2666b5cb25b81b28",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5005,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3572
+    },
+    {
+      "digest": "5339b792ba01e5c2b0f551ce35eebf6278f432d1ed581403a0580ba0dfbe7915",
+      "direct": "5339b792ba01e5c2b0f551ce35eebf6278f432d1ed581403a0580ba0dfbe7915",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 4956,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14351
+    },
+    {
+      "digest": "d22e996273f54b44a59cd83f01e445de852056be7c7ed184bd7bb39d884fff01",
+      "direct": "d22e996273f54b44a59cd83f01e445de852056be7c7ed184bd7bb39d884fff01",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3638,
+      "ordinary": true,
+      "rolled": false,
+      "row": 12454
+    },
+    {
+      "digest": "72b0d8521d5830cd373526b3747ae9a09a90d46dd8a6a79f3ecd367186114aae",
+      "direct": "72b0d8521d5830cd373526b3747ae9a09a90d46dd8a6a79f3ecd367186114aae",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3320,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15458
+    },
+    {
+      "digest": "b61fb2d8379ff63af09e0f037701a79667d7fcad26c5020ebebb7d4b120e50f8",
+      "direct": "b61fb2d8379ff63af09e0f037701a79667d7fcad26c5020ebebb7d4b120e50f8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2685,
+      "ordinary": true,
+      "rolled": false,
+      "row": 523
+    },
+    {
+      "digest": "45b2bf5dcdec962742bc8606cd35e80fec19065cd1f5683628bc6d849eec5e3c",
+      "direct": "45b2bf5dcdec962742bc8606cd35e80fec19065cd1f5683628bc6d849eec5e3c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3662,
+      "ordinary": true,
+      "rolled": false,
+      "row": 12272
+    },
+    {
+      "digest": "c994ce94e8a905fecad66651bbf5d5d2af27d15373b329af596fed1f1bf75dcc",
+      "direct": "c994ce94e8a905fecad66651bbf5d5d2af27d15373b329af596fed1f1bf75dcc",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1880,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15882
+    },
+    {
+      "digest": "866bfe7eeeeebbf9ec686202667566dbf376fad488059376d38036d0c3591119",
+      "direct": "866bfe7eeeeebbf9ec686202667566dbf376fad488059376d38036d0c3591119",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2466,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15457
+    },
+    {
+      "digest": "06bf4074d62a727a08102adada22921aa657dc28c748b2f949af63d67e83e09e",
+      "direct": "06bf4074d62a727a08102adada22921aa657dc28c748b2f949af63d67e83e09e",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1978,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15046
+    },
+    {
+      "digest": "a95169c8411701fa4b1edb922f347adbd7ea59f31c88b940d547e8cda5fb17a8",
+      "direct": "a95169c8411701fa4b1edb922f347adbd7ea59f31c88b940d547e8cda5fb17a8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3711,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3204
+    },
+    {
+      "digest": "ef8dd3a900c0a53f5e64498508fcb3a9bfd3c052a1ccf25cffcddd0649bab220",
+      "direct": "ef8dd3a900c0a53f5e64498508fcb3a9bfd3c052a1ccf25cffcddd0649bab220",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2612,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15057
+    },
+    {
+      "digest": "42ebc29e4820abf15e6bedad06d77ceef5eb4566939feb3630cbab01eb8dd0d5",
+      "direct": "42ebc29e4820abf15e6bedad06d77ceef5eb4566939feb3630cbab01eb8dd0d5",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3540,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14341
+    },
+    {
+      "digest": "ba3bb923ba7dc9342070352f268cc658031d45ab182cd2ad6192ccbd0513e3af",
+      "direct": "ba3bb923ba7dc9342070352f268cc658031d45ab182cd2ad6192ccbd0513e3af",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2442,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15084
+    },
+    {
+      "digest": "da269f417af225df20dff20131cad0daf04a3a83611558a694a021749e9c0baa",
+      "direct": "da269f417af225df20dff20131cad0daf04a3a83611558a694a021749e9c0baa",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2808,
+      "ordinary": true,
+      "rolled": false,
+      "row": 33395
+    },
+    {
+      "digest": "99fca92993e50e77aaa59db3a8cb79345c55f2d36d9feceecfb9a102fcf92f1b",
+      "direct": "99fca92993e50e77aaa59db3a8cb79345c55f2d36d9feceecfb9a102fcf92f1b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3100,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14343
+    },
+    {
+      "digest": "cc92917369e7dc802e8009c04f7511dd9568d75171fd26a6e210698308b8c874",
+      "direct": "cc92917369e7dc802e8009c04f7511dd9568d75171fd26a6e210698308b8c874",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3491,
+      "ordinary": true,
+      "rolled": false,
+      "row": 33436
+    },
+    {
+      "digest": "18f9620ca5611efca1b65206ed0cdaf86788fcc5736caf79f55fc2531aeb30eb",
+      "direct": "18f9620ca5611efca1b65206ed0cdaf86788fcc5736caf79f55fc2531aeb30eb",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2539,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15906
+    },
+    {
+      "digest": "bac48f5d5830271f2da74851ef427985423d23742e2d112d817b024a702c3c5a",
+      "direct": "bac48f5d5830271f2da74851ef427985423d23742e2d112d817b024a702c3c5a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3174,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3670
+    },
+    {
+      "digest": "ef29df9eb1d08050afaa2b7dbdf30c41a55f10ad6bd2b430b0ca99a2df24a162",
+      "direct": "ef29df9eb1d08050afaa2b7dbdf30c41a55f10ad6bd2b430b0ca99a2df24a162",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2075,
+      "ordinary": true,
+      "rolled": false,
+      "row": 484
+    },
+    {
+      "digest": "e7d422a779f23b7e80a9ae841a603ddfc052d3830e8acba0419d249d36d89880",
+      "direct": "e7d422a779f23b7e80a9ae841a603ddfc052d3830e8acba0419d249d36d89880",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 8667,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15885
+    },
+    {
+      "digest": "838b5dfc4939a3a74ff7c81129741821f3e1aada8793d1bacdd7e6bf733c1e86",
+      "direct": "838b5dfc4939a3a74ff7c81129741821f3e1aada8793d1bacdd7e6bf733c1e86",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5444,
+      "ordinary": true,
+      "rolled": false,
+      "row": 459
+    },
+    {
+      "digest": "76c920ea23100b7b92ad4abad9e9bd6a2b2d1107b260c6124d57643dabfca113",
+      "direct": "76c920ea23100b7b92ad4abad9e9bd6a2b2d1107b260c6124d57643dabfca113",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3076,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14149
+    },
+    {
+      "digest": "85dd87b54ee2c85cf8a2407a664987861bef14ee60a0c4f9015848c0c296046b",
+      "direct": "85dd87b54ee2c85cf8a2407a664987861bef14ee60a0c4f9015848c0c296046b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 7447,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15859
+    },
+    {
+      "digest": "647b30670023c2181fbf4a6643f9a95a930f66804669a67c1b8854dcfd2f05aa",
+      "direct": "647b30670023c2181fbf4a6643f9a95a930f66804669a67c1b8854dcfd2f05aa",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 7177,
+      "ordinary": false,
+      "rolled": false,
+      "row": 33324
+    },
+    {
+      "digest": "3356db29ec95ae9170e65e004797f9bb83df8f0fe14bfbb156b47aae6d987ae7",
+      "direct": "3356db29ec95ae9170e65e004797f9bb83df8f0fe14bfbb156b47aae6d987ae7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2295,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15452
+    },
+    {
+      "digest": "1ac99ed97432f4d0fffa78ab67a7fe83bdbeade1850b5e0beda7043606e140dd",
+      "direct": "1ac99ed97432f4d0fffa78ab67a7fe83bdbeade1850b5e0beda7043606e140dd",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3125,
+      "ordinary": true,
+      "rolled": false,
+      "row": 3946
+    },
+    {
+      "digest": "5648c316ef858db681c1bd645e1f60b15d4db126c5d88e9101ed35bf2f328367",
+      "direct": "5648c316ef858db681c1bd645e1f60b15d4db126c5d88e9101ed35bf2f328367",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2588,
+      "ordinary": true,
+      "rolled": false,
+      "row": 5005
+    },
+    {
+      "digest": "0ecfea9308286a9d0b5ad43611c269e77f09f97b3d2e237e1fca9187d1ec70c9",
+      "direct": "0ecfea9308286a9d0b5ad43611c269e77f09f97b3d2e237e1fca9187d1ec70c9",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3370,
+      "ordinary": false,
+      "rolled": false,
+      "row": 14362
+    },
+    {
+      "digest": "95ab1329946fa69c2fb9f261c3821c36c48096d51cc1c26a72a9c682b5b0dcbc",
+      "direct": "95ab1329946fa69c2fb9f261c3821c36c48096d51cc1c26a72a9c682b5b0dcbc",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2905,
+      "ordinary": true,
+      "rolled": false,
+      "row": 33576
+    },
+    {
+      "digest": "8395a50c39eb2ad2e1dd78285ecba17c52bd9aa944fbd006855c9f1c76dcb180",
+      "direct": "8395a50c39eb2ad2e1dd78285ecba17c52bd9aa944fbd006855c9f1c76dcb180",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3198,
+      "ordinary": true,
+      "rolled": false,
+      "row": 301
+    },
+    {
+      "digest": "f333ec60eb1db400706b11f90e927e9158a398b210c1c0a810f46eb08f1f2059",
+      "direct": "f333ec60eb1db400706b11f90e927e9158a398b210c1c0a810f46eb08f1f2059",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2051,
+      "ordinary": true,
+      "rolled": false,
+      "row": 11976
+    },
+    {
+      "digest": "0b6320ebd740281c18533a57bc47555081f077764421084ca199ff5e3f111fea",
+      "direct": "0b6320ebd740281c18533a57bc47555081f077764421084ca199ff5e3f111fea",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2344,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15050
+    },
+    {
+      "digest": "b9536325a1820c016b7a82df8ae59538a40c7f62ac28fa803132b176ae326802",
+      "direct": "b9536325a1820c016b7a82df8ae59538a40c7f62ac28fa803132b176ae326802",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2905,
+      "ordinary": true,
+      "rolled": false,
+      "row": 4107
+    },
+    {
+      "digest": "9b0738cc2a807123a278b7c81f761f6b08944a8a58e0905cbfb776ab50a26c5d",
+      "direct": "9b0738cc2a807123a278b7c81f761f6b08944a8a58e0905cbfb776ab50a26c5d",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2002,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1176
+    },
+    {
+      "digest": "91384510e5c394698aaa21bdf7dc106537a3b0378f7b179a90cd17ab262f071b",
+      "direct": "91384510e5c394698aaa21bdf7dc106537a3b0378f7b179a90cd17ab262f071b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2759,
+      "ordinary": false,
+      "rolled": false,
+      "row": 3947
+    },
+    {
+      "digest": "ff99ee3518b8f70945964d0bc8915adbd8d46a3359f4bd399227e72e332c7e25",
+      "direct": "ff99ee3518b8f70945964d0bc8915adbd8d46a3359f4bd399227e72e332c7e25",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2661,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15719
+    },
+    {
+      "digest": "a1e2aa5e91bd447e7087246e6e03548bc2087d273cd27853d2666e08832981d3",
+      "direct": "a1e2aa5e91bd447e7087246e6e03548bc2087d273cd27853d2666e08832981d3",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3760,
+      "ordinary": true,
+      "rolled": false,
+      "row": 304
+    },
+    {
+      "digest": "93d009804c03a278101e1996808c85f9c7ad0cc88c8a922a7f630831484c0abd",
+      "direct": "93d009804c03a278101e1996808c85f9c7ad0cc88c8a922a7f630831484c0abd",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2441,
+      "ordinary": true,
+      "rolled": false,
+      "row": 4080
+    },
+    {
+      "digest": "7c82f7a375c2778530bffb27c4e7af7c2f19ee9c7e9231e8a7dce810dc2b4221",
+      "direct": "7c82f7a375c2778530bffb27c4e7af7c2f19ee9c7e9231e8a7dce810dc2b4221",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2539,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15846
+    },
+    {
+      "digest": "61e0f44c9ac937ca9a595bc9ef3c9e38cbbcd11c1a1769a72280df3d39e85742",
+      "direct": "61e0f44c9ac937ca9a595bc9ef3c9e38cbbcd11c1a1769a72280df3d39e85742",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2051,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15873
+    },
+    {
+      "digest": "23efb88110acac244bd23a3e7ca60633341d49b70079568753f57a3a5fa91bd7",
+      "direct": "23efb88110acac244bd23a3e7ca60633341d49b70079568753f57a3a5fa91bd7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5005,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15841
+    },
+    {
+      "digest": "1c4d53943a48c75861ee356e02a3f96eea8534fa8dba81e15b5ae7ebfc1ed2d8",
+      "direct": "1c4d53943a48c75861ee356e02a3f96eea8534fa8dba81e15b5ae7ebfc1ed2d8",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 5908,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14324
+    },
+    {
+      "digest": "a0ea5dd25fb532fca24356ffa9aa9d39bbcfc27c9d7708ffdcf342100af3c758",
+      "direct": "a0ea5dd25fb532fca24356ffa9aa9d39bbcfc27c9d7708ffdcf342100af3c758",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 15600,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15243
+    },
+    {
+      "digest": "83d322739fde73b30e0bde5540e94389b38683227d816249dfd240a4ad5bdbcb",
+      "direct": "83d322739fde73b30e0bde5540e94389b38683227d816249dfd240a4ad5bdbcb",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3173,
+      "ordinary": false,
+      "rolled": false,
+      "row": 3574
+    },
+    {
+      "digest": "14e03233955eb0ca4496138e21f0abd85242fb6b6e4942b96373452d33a63b2d",
+      "direct": "14e03233955eb0ca4496138e21f0abd85242fb6b6e4942b96373452d33a63b2d",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3198,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13335
+    },
+    {
+      "digest": "9c622689900175fd5c7c14c03455cca04878ea1e7b5606a879b47f0bcdc8b5e7",
+      "direct": "9c622689900175fd5c7c14c03455cca04878ea1e7b5606a879b47f0bcdc8b5e7",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 15673,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15045
+    },
+    {
+      "digest": "b42601b1e1ed70b8ab152bddab9ddb6b45c2d771e7db7483d328592f175b8306",
+      "direct": "b42601b1e1ed70b8ab152bddab9ddb6b45c2d771e7db7483d328592f175b8306",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2929,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15880
+    },
+    {
+      "digest": "85ebb59e6e564d131dd74ba5f771732a9bf355ea82d105b796338c9971e53eff",
+      "direct": "85ebb59e6e564d131dd74ba5f771732a9bf355ea82d105b796338c9971e53eff",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2685,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15088
+    },
+    {
+      "digest": "be6e41dadf2e10d1fe57af8624ac9f55c0dd5cb8c4060d0a2c82bd2fe7a8764a",
+      "direct": "be6e41dadf2e10d1fe57af8624ac9f55c0dd5cb8c4060d0a2c82bd2fe7a8764a",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3125,
+      "ordinary": true,
+      "rolled": false,
+      "row": 520
+    },
+    {
+      "digest": "206e01a42b2675425879668823c9320660e4686665c8f3ff7638bd48f159436c",
+      "direct": "206e01a42b2675425879668823c9320660e4686665c8f3ff7638bd48f159436c",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2173,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15462
+    },
+    {
+      "digest": "8743f7094be7ce7d98e1b7e2af7ddddc6f5a593f6ae582e24a642d2f5fdbdbfe",
+      "direct": "8743f7094be7ce7d98e1b7e2af7ddddc6f5a593f6ae582e24a642d2f5fdbdbfe",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 1928,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13094
+    },
+    {
+      "digest": "dcc5ba216cb8ea5fbafd1a74a667020563c73c294972c9e7e82012a111271ac4",
+      "direct": "dcc5ba216cb8ea5fbafd1a74a667020563c73c294972c9e7e82012a111271ac4",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2881,
+      "ordinary": true,
+      "rolled": false,
+      "row": 1231
+    },
+    {
+      "digest": "69165efb735e3166652ca22d73dc102067784eba4f270f749eda4e3773a228f6",
+      "direct": "69165efb735e3166652ca22d73dc102067784eba4f270f749eda4e3773a228f6",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2124,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14812
+    },
+    {
+      "digest": "863b6e610baef8dbe502ef22dd3fc0a5863f5106dbe3370a6139b0a557104334",
+      "direct": "863b6e610baef8dbe502ef22dd3fc0a5863f5106dbe3370a6139b0a557104334",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2148,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15215
+    },
+    {
+      "digest": "f7ea0c9fe4329605fc649b6aabc73e16eb6cab9bc1c879b60f13d5dbb75ac050",
+      "direct": "f7ea0c9fe4329605fc649b6aabc73e16eb6cab9bc1c879b60f13d5dbb75ac050",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2466,
+      "ordinary": true,
+      "rolled": false,
+      "row": 13971
+    },
+    {
+      "digest": "794ddd52674e47fd5411cee8356cd6ae1d449a8f07c95dbda8ca21b1456fd50b",
+      "direct": "794ddd52674e47fd5411cee8356cd6ae1d449a8f07c95dbda8ca21b1456fd50b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2564,
+      "ordinary": false,
+      "rolled": false,
+      "row": 2927
+    },
+    {
+      "digest": "e34e197ac86709239ee92b9aeeec13cf5da7242a728665506705e97397534fec",
+      "direct": "e34e197ac86709239ee92b9aeeec13cf5da7242a728665506705e97397534fec",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2661,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15459
+    },
+    {
+      "digest": "5e1d07c21284aa3eff65b320a9e77a0b9af320e0d4b914deeabbc7ceefd54b7e",
+      "direct": "5e1d07c21284aa3eff65b320a9e77a0b9af320e0d4b914deeabbc7ceefd54b7e",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3125,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15239
+    },
+    {
+      "digest": "98b041fd1bcce748cfa1b69a8efb3b7bc5a9d4b8512c50ae0bf31119551bdaca",
+      "direct": "98b041fd1bcce748cfa1b69a8efb3b7bc5a9d4b8512c50ae0bf31119551bdaca",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3418,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2306
+    },
+    {
+      "digest": "0eb007bd39ef7c7eb1e2a2ebea3dbbff75dda254e4a16b4b8760b89383709ff6",
+      "direct": "0eb007bd39ef7c7eb1e2a2ebea3dbbff75dda254e4a16b4b8760b89383709ff6",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 3418,
+      "ordinary": true,
+      "rolled": false,
+      "row": 2932
+    },
+    {
+      "digest": "539cd86c7f3bbcc20d4f07f9d75beb41b236053b0bda2a8dc07dcaa3323cd81b",
+      "direct": "539cd86c7f3bbcc20d4f07f9d75beb41b236053b0bda2a8dc07dcaa3323cd81b",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2930,
+      "ordinary": true,
+      "rolled": false,
+      "row": 14187
+    },
+    {
+      "digest": "736d8dc69d034a9f9e19ef3dbaaa5ee975162ecb4fefb1ecf7bd3832682fc9fb",
+      "direct": "736d8dc69d034a9f9e19ef3dbaaa5ee975162ecb4fefb1ecf7bd3832682fc9fb",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2247,
+      "ordinary": false,
+      "rolled": false,
+      "row": 15844
+    },
+    {
+      "digest": "c15d26a5e27184d756155f64cb5993e4c0fcfeece771380ed1dc7261702d2692",
+      "direct": "c15d26a5e27184d756155f64cb5993e4c0fcfeece771380ed1dc7261702d2692",
+      "group": "juvExpBP01",
+      "match": true,
+      "n": 2857,
+      "ordinary": false,
+      "rolled": false,
+      "row": 3131
+    },
+    {
+      "digest": "6008fc2c166ce6473b40e19113c384d30270bcd6e826ba5b32a25517180c5856",
+      "direct": "6008fc2c166ce6473b40e19113c384d30270bcd6e826ba5b32a25517180c5856",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 8863,
+      "ordinary": true,
+      "rolled": false,
+      "row": 22594
+    },
+    {
+      "digest": "4122b42f417597e81823c01e3f83025c662ce7786a1947ac4f60e592157f4e0f",
+      "direct": "4122b42f417597e81823c01e3f83025c662ce7786a1947ac4f60e592157f4e0f",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3174,
+      "ordinary": true,
+      "rolled": false,
+      "row": 22081
+    },
+    {
+      "digest": "dc015b1b67f41f0c97b5af85ea43c199a41bbc961d38a245b8791ee4b0b6ee64",
+      "direct": "dc015b1b67f41f0c97b5af85ea43c199a41bbc961d38a245b8791ee4b0b6ee64",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 5859,
+      "ordinary": true,
+      "rolled": false,
+      "row": 18243
+    },
+    {
+      "digest": "df9c1bbcf0ba300368ba8e3084ec3193f7fe4c6aa2fcb1eca096bd15c02a48a2",
+      "direct": "df9c1bbcf0ba300368ba8e3084ec3193f7fe4c6aa2fcb1eca096bd15c02a48a2",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2002,
+      "ordinary": true,
+      "rolled": false,
+      "row": 24628
+    },
+    {
+      "digest": "99d858b1a458adc7143f8f053899c7c07c72882dce8a79eb2114079091c2580c",
+      "direct": "99d858b1a458adc7143f8f053899c7c07c72882dce8a79eb2114079091c2580c",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1758,
+      "ordinary": true,
+      "rolled": false,
+      "row": 20377
+    },
+    {
+      "digest": "a5b238577eb63c015fd8f06f93c847f2632b6095a405cfe83f08fb6ee74dd029",
+      "direct": "a5b238577eb63c015fd8f06f93c847f2632b6095a405cfe83f08fb6ee74dd029",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1465,
+      "ordinary": true,
+      "rolled": false,
+      "row": 25935
+    },
+    {
+      "digest": "9a7e558bd12d3dafb21ede8360c65a126a51506632f3a3c69d0fa396212c5df2",
+      "direct": "9a7e558bd12d3dafb21ede8360c65a126a51506632f3a3c69d0fa396212c5df2",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3492,
+      "ordinary": false,
+      "rolled": false,
+      "row": 18632
+    },
+    {
+      "digest": "2a5d853cb295129056c94c4bc716138e6f96cbe998080490f371fb1c5431d514",
+      "direct": "2a5d853cb295129056c94c4bc716138e6f96cbe998080490f371fb1c5431d514",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 13111,
+      "ordinary": false,
+      "rolled": false,
+      "row": 18065
+    },
+    {
+      "digest": "b5df955f23fa99ecfadf4554becb16e6b75999fdcdbf63600e1a31c0eaf6ac5f",
+      "direct": "b5df955f23fa99ecfadf4554becb16e6b75999fdcdbf63600e1a31c0eaf6ac5f",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 14111,
+      "ordinary": true,
+      "rolled": false,
+      "row": 16878
+    },
+    {
+      "digest": "f431d2e94985b5dc9f12a32d49f45623a365117ae9e1152086c2063b50070aba",
+      "direct": "f431d2e94985b5dc9f12a32d49f45623a365117ae9e1152086c2063b50070aba",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 9277,
+      "ordinary": true,
+      "rolled": false,
+      "row": 16198
+    },
+    {
+      "digest": "72ac71b76dc5c752eec9f5dfe02527627345aa66fefe46f2aa83fb34fe0463ae",
+      "direct": "72ac71b76dc5c752eec9f5dfe02527627345aa66fefe46f2aa83fb34fe0463ae",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1660,
+      "ordinary": true,
+      "rolled": false,
+      "row": 26463
+    },
+    {
+      "digest": "768e39d82c08216321d634cb9f8d766621b0a28a3410e31d89fe17b58bd7877f",
+      "direct": "768e39d82c08216321d634cb9f8d766621b0a28a3410e31d89fe17b58bd7877f",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2490,
+      "ordinary": true,
+      "rolled": false,
+      "row": 19306
+    },
+    {
+      "digest": "637136c9502ff91ea7e2f8c7bd7c0926f11d2f37df77a5a237ba47d6880d3182",
+      "direct": "637136c9502ff91ea7e2f8c7bd7c0926f11d2f37df77a5a237ba47d6880d3182",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3296,
+      "ordinary": true,
+      "rolled": false,
+      "row": 24943
+    },
+    {
+      "digest": "e580a9831e029e63160c6c5608f6f9113b969b0e8c4683da166adebeaa573036",
+      "direct": "e580a9831e029e63160c6c5608f6f9113b969b0e8c4683da166adebeaa573036",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1709,
+      "ordinary": true,
+      "rolled": false,
+      "row": 23282
+    },
+    {
+      "digest": "8790ecc47fa7fd0b94025c4caa0d1baf16a77f3c0a28db58dca2db705b0f34bd",
+      "direct": "8790ecc47fa7fd0b94025c4caa0d1baf16a77f3c0a28db58dca2db705b0f34bd",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3125,
+      "ordinary": true,
+      "rolled": false,
+      "row": 21515
+    },
+    {
+      "digest": "a40a94b0f3fa3e18df0d46a1dea9015a1ad9a0ad884c283116de8a78977632c4",
+      "direct": "a40a94b0f3fa3e18df0d46a1dea9015a1ad9a0ad884c283116de8a78977632c4",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2588,
+      "ordinary": true,
+      "rolled": false,
+      "row": 19552
+    },
+    {
+      "digest": "430de44d3d732ea9bdcf72631f15f9cd2a51544bb592bee50c7787b299716945",
+      "direct": "430de44d3d732ea9bdcf72631f15f9cd2a51544bb592bee50c7787b299716945",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1416,
+      "ordinary": true,
+      "rolled": false,
+      "row": 20724
+    },
+    {
+      "digest": "afe24cc62d1e9d2253b6fda9036d30494689139f6dd615c2490a64c4debe85b7",
+      "direct": "afe24cc62d1e9d2253b6fda9036d30494689139f6dd615c2490a64c4debe85b7",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2636,
+      "ordinary": false,
+      "rolled": false,
+      "row": 25761
+    },
+    {
+      "digest": "c673d244d22927d5c0a5bccfecaaced211f63effd435ff93b0b297a50c52eb5f",
+      "direct": "c673d244d22927d5c0a5bccfecaaced211f63effd435ff93b0b297a50c52eb5f",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 6103,
+      "ordinary": true,
+      "rolled": false,
+      "row": 27252
+    },
+    {
+      "digest": "0fb26734aad9b27cace0e068b0a2a6ad25cfd49c6ed7b9562ec6ec9613379d99",
+      "direct": "0fb26734aad9b27cace0e068b0a2a6ad25cfd49c6ed7b9562ec6ec9613379d99",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1514,
+      "ordinary": false,
+      "rolled": false,
+      "row": 22814
+    },
+    {
+      "digest": "60c35df4fd8326d6d76f3d5c3da0d2e17df58484635e6848005074e3b2ee6a9f",
+      "direct": "60c35df4fd8326d6d76f3d5c3da0d2e17df58484635e6848005074e3b2ee6a9f",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2906,
+      "ordinary": false,
+      "rolled": false,
+      "row": 20791
+    },
+    {
+      "digest": "c0ee77490c3f8e689e8e7866ef4648c02efd82b851b0c07644c2ffee3e5db524",
+      "direct": "c0ee77490c3f8e689e8e7866ef4648c02efd82b851b0c07644c2ffee3e5db524",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 9155,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15995
+    },
+    {
+      "digest": "87fe7387118e62f54393b36ad2ccd357e41fdf014914b98a1bcf5ba2769b9b8a",
+      "direct": "87fe7387118e62f54393b36ad2ccd357e41fdf014914b98a1bcf5ba2769b9b8a",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3858,
+      "ordinary": false,
+      "rolled": false,
+      "row": 25070
+    },
+    {
+      "digest": "5934d0e99faaf314107ffe6711e67cdfcf1fe6455f5b805c499ef0b5f43bc5f2",
+      "direct": "5934d0e99faaf314107ffe6711e67cdfcf1fe6455f5b805c499ef0b5f43bc5f2",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1465,
+      "ordinary": false,
+      "rolled": false,
+      "row": 26974
+    },
+    {
+      "digest": "bf219bdd5a842c8896233f2f8972d48e45659fdf2dc0f15143412860f0599874",
+      "direct": "bf219bdd5a842c8896233f2f8972d48e45659fdf2dc0f15143412860f0599874",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2466,
+      "ordinary": false,
+      "rolled": false,
+      "row": 17113
+    },
+    {
+      "digest": "cb7be334677e44f708cd8b0624ac08e60410de6fead22eb85db38d70c00435a4",
+      "direct": "cb7be334677e44f708cd8b0624ac08e60410de6fead22eb85db38d70c00435a4",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 5102,
+      "ordinary": true,
+      "rolled": false,
+      "row": 21844
+    },
+    {
+      "digest": "285390e6fe795f20725b7c101d2dc43de6fe330247f6bf76d31e85289a3465c3",
+      "direct": "285390e6fe795f20725b7c101d2dc43de6fe330247f6bf76d31e85289a3465c3",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2515,
+      "ordinary": false,
+      "rolled": false,
+      "row": 19767
+    },
+    {
+      "digest": "cdfa982ae5c9773a3640d12e77ecc71271856569e2dff89915f6d580df2d5547",
+      "direct": "cdfa982ae5c9773a3640d12e77ecc71271856569e2dff89915f6d580df2d5547",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3955,
+      "ordinary": true,
+      "rolled": false,
+      "row": 21706
+    },
+    {
+      "digest": "3919130fd2174979156304df0a0fce6df1930fd7fc192d965deff2d999e2d95e",
+      "direct": "3919130fd2174979156304df0a0fce6df1930fd7fc192d965deff2d999e2d95e",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1514,
+      "ordinary": true,
+      "rolled": false,
+      "row": 22121
+    },
+    {
+      "digest": "7e18162947c9bed35a619b04acfa123a69c2f71ddb00bed789507d9e5fe7fc4a",
+      "direct": "7e18162947c9bed35a619b04acfa123a69c2f71ddb00bed789507d9e5fe7fc4a",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2857,
+      "ordinary": false,
+      "rolled": false,
+      "row": 23861
+    },
+    {
+      "digest": "1d21a9a9f5ca0e46b3c74603f1128542c40ebfc19552d0df898e32b41415fca2",
+      "direct": "1d21a9a9f5ca0e46b3c74603f1128542c40ebfc19552d0df898e32b41415fca2",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3052,
+      "ordinary": true,
+      "rolled": false,
+      "row": 19089
+    },
+    {
+      "digest": "2b7c2a1c61201b1c8eaa1a5cb3d9df9d56f84c88ce15859ccfbce2058702a5ce",
+      "direct": "2b7c2a1c61201b1c8eaa1a5cb3d9df9d56f84c88ce15859ccfbce2058702a5ce",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1587,
+      "ordinary": false,
+      "rolled": false,
+      "row": 21355
+    },
+    {
+      "digest": "7d338fa53ff5910f9c42e621db5ec448604d507c617e1162559f41cdfb8f844d",
+      "direct": "7d338fa53ff5910f9c42e621db5ec448604d507c617e1162559f41cdfb8f844d",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3760,
+      "ordinary": true,
+      "rolled": false,
+      "row": 17718
+    },
+    {
+      "digest": "60a0b50c673311fda9284cb8740986380fd51aef538556856473f2850a963c13",
+      "direct": "60a0b50c673311fda9284cb8740986380fd51aef538556856473f2850a963c13",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1636,
+      "ordinary": true,
+      "rolled": false,
+      "row": 18757
+    },
+    {
+      "digest": "f67d09f1816bdbdd6da4470a36bb7f1820f521eb8479ae2766f46e0e6607c69b",
+      "direct": "f67d09f1816bdbdd6da4470a36bb7f1820f521eb8479ae2766f46e0e6607c69b",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1514,
+      "ordinary": true,
+      "rolled": false,
+      "row": 25590
+    },
+    {
+      "digest": "d4e1357433962ccd462d65f7a9b3bba0c2772f0c4021a7fb59a76b4305c13133",
+      "direct": "d4e1357433962ccd462d65f7a9b3bba0c2772f0c4021a7fb59a76b4305c13133",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3760,
+      "ordinary": true,
+      "rolled": false,
+      "row": 22559
+    },
+    {
+      "digest": "6707db7e4bf862a973d673a546e5b24dba59d34aba9c2a39f9acef0fb8d29f80",
+      "direct": "6707db7e4bf862a973d673a546e5b24dba59d34aba9c2a39f9acef0fb8d29f80",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 8301,
+      "ordinary": true,
+      "rolled": false,
+      "row": 26337
+    },
+    {
+      "digest": "ee8c105e00256c5c978fbc4e2ddb8296b313be858c9d78a3f53a15a1499f892b",
+      "direct": "ee8c105e00256c5c978fbc4e2ddb8296b313be858c9d78a3f53a15a1499f892b",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 8911,
+      "ordinary": true,
+      "rolled": false,
+      "row": 27058
+    },
+    {
+      "digest": "72a88f93935352f2bffd829eadf95d5ead3d166e2beb4b44f831337500ecd608",
+      "direct": "72a88f93935352f2bffd829eadf95d5ead3d166e2beb4b44f831337500ecd608",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1831,
+      "ordinary": true,
+      "rolled": false,
+      "row": 18143
+    },
+    {
+      "digest": "7e13af281c1f901f7089cd952d26e9b62a78283c570ab1f82805ab89cf38572c",
+      "direct": "7e13af281c1f901f7089cd952d26e9b62a78283c570ab1f82805ab89cf38572c",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2198,
+      "ordinary": false,
+      "rolled": false,
+      "row": 24120
+    },
+    {
+      "digest": "d11ea66a1d64d34b341e57202fe1dd06131ceaed72243d17d9f94bf0b7ec09da",
+      "direct": "d11ea66a1d64d34b341e57202fe1dd06131ceaed72243d17d9f94bf0b7ec09da",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 4516,
+      "ordinary": true,
+      "rolled": false,
+      "row": 27191
+    },
+    {
+      "digest": "a4d115c7f013e7c1fefcf99f0e60812a6474f0aee722cd741ffd301e298e7a72",
+      "direct": "a4d115c7f013e7c1fefcf99f0e60812a6474f0aee722cd741ffd301e298e7a72",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 8179,
+      "ordinary": true,
+      "rolled": false,
+      "row": 17469
+    },
+    {
+      "digest": "2ea33dc82118e817a069e44fa377b0e074b693e08bbc389cb81e4e4c80be3fb4",
+      "direct": "2ea33dc82118e817a069e44fa377b0e074b693e08bbc389cb81e4e4c80be3fb4",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3125,
+      "ordinary": true,
+      "rolled": false,
+      "row": 17057
+    },
+    {
+      "digest": "4b9d7dbd0af957f90374ce88422f2eb7eacb3568ddf48214d310e83136cf962a",
+      "direct": "4b9d7dbd0af957f90374ce88422f2eb7eacb3568ddf48214d310e83136cf962a",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2539,
+      "ordinary": true,
+      "rolled": false,
+      "row": 20427
+    },
+    {
+      "digest": "fa89e1ebee8985889faec52593d08dc0f07b6279103c354f6cd7ec75c85ad927",
+      "direct": "fa89e1ebee8985889faec52593d08dc0f07b6279103c354f6cd7ec75c85ad927",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 5982,
+      "ordinary": false,
+      "rolled": false,
+      "row": 18211
+    },
+    {
+      "digest": "d9a95a54d1b4c4717bf038e8f6b12f4cf802591cb8319d88aaf246b67b445900",
+      "direct": "d9a95a54d1b4c4717bf038e8f6b12f4cf802591cb8319d88aaf246b67b445900",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 5786,
+      "ordinary": true,
+      "rolled": false,
+      "row": 25143
+    },
+    {
+      "digest": "1376d24eb17af68ca6a6e45e86369dabaf12c21b51bddff27d06375ec76d461e",
+      "direct": "1376d24eb17af68ca6a6e45e86369dabaf12c21b51bddff27d06375ec76d461e",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 4248,
+      "ordinary": true,
+      "rolled": false,
+      "row": 23716
+    },
+    {
+      "digest": "bc3443c950a6ac05cc06dad7c9a48d36241541f675231e31614f3bfd792a2630",
+      "direct": "bc3443c950a6ac05cc06dad7c9a48d36241541f675231e31614f3bfd792a2630",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3662,
+      "ordinary": true,
+      "rolled": false,
+      "row": 26179
+    },
+    {
+      "digest": "0dab0516ef724b5471c51ae086b3dd62bbec63eb111d14e6e5c2d97e063eec45",
+      "direct": "0dab0516ef724b5471c51ae086b3dd62bbec63eb111d14e6e5c2d97e063eec45",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3857,
+      "ordinary": true,
+      "rolled": false,
+      "row": 18440
+    },
+    {
+      "digest": "32b329790544a893ebbb8d992fe75121ca6ae7696de372a60591ad9a9cb76c7e",
+      "direct": "32b329790544a893ebbb8d992fe75121ca6ae7696de372a60591ad9a9cb76c7e",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3906,
+      "ordinary": false,
+      "rolled": false,
+      "row": 24438
+    },
+    {
+      "digest": "f3c11fb9b817355a80b1639907b3f4a1beab5ba20e2ba54b0bf034a7cb00f404",
+      "direct": "f3c11fb9b817355a80b1639907b3f4a1beab5ba20e2ba54b0bf034a7cb00f404",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 5859,
+      "ordinary": true,
+      "rolled": false,
+      "row": 19537
+    },
+    {
+      "digest": "019625a3aaee5703e15497617222dc6b2c61673270f23fbfd17f76342687cd9b",
+      "direct": "019625a3aaee5703e15497617222dc6b2c61673270f23fbfd17f76342687cd9b",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3466,
+      "ordinary": false,
+      "rolled": false,
+      "row": 20966
+    },
+    {
+      "digest": "75812a6200ab77c3fdfd3f334bb0e55a56fcfa589fca324af021971d1ae8f698",
+      "direct": "75812a6200ab77c3fdfd3f334bb0e55a56fcfa589fca324af021971d1ae8f698",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1709,
+      "ordinary": true,
+      "rolled": false,
+      "row": 19199
+    },
+    {
+      "digest": "de5f0f1933b0ac854b1ed0cab118a08313ff9df3920032c8d928fa8afe84e917",
+      "direct": "de5f0f1933b0ac854b1ed0cab118a08313ff9df3920032c8d928fa8afe84e917",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1513,
+      "ordinary": false,
+      "rolled": false,
+      "row": 19580
+    },
+    {
+      "digest": "095719335bd9b3c20194e69ed12f8a56307831b939a4cb6ebff3c36b85cbfa42",
+      "direct": "095719335bd9b3c20194e69ed12f8a56307831b939a4cb6ebff3c36b85cbfa42",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1660,
+      "ordinary": false,
+      "rolled": false,
+      "row": 26090
+    },
+    {
+      "digest": "0bfb6a0622deb5ab97026d379d29aa7ff7a6901a87e91e72e1ce8f305093d4d5",
+      "direct": "0bfb6a0622deb5ab97026d379d29aa7ff7a6901a87e91e72e1ce8f305093d4d5",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 13061,
+      "ordinary": true,
+      "rolled": false,
+      "row": 27005
+    },
+    {
+      "digest": "9d23ef7d7684bb4325bb590edbbb3086150f32719a484602d4bde01185e24536",
+      "direct": "9d23ef7d7684bb4325bb590edbbb3086150f32719a484602d4bde01185e24536",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2686,
+      "ordinary": false,
+      "rolled": false,
+      "row": 20163
+    },
+    {
+      "digest": "ab2231e7593f9cc24bbd772a7e5f82c3b887aefbcc5831da695855b68e464a46",
+      "direct": "ab2231e7593f9cc24bbd772a7e5f82c3b887aefbcc5831da695855b68e464a46",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3857,
+      "ordinary": true,
+      "rolled": false,
+      "row": 16759
+    },
+    {
+      "digest": "426633f6095fb4963d46ade007681f330e66a1ae3a389cc5fa4df115590a5c5f",
+      "direct": "426633f6095fb4963d46ade007681f330e66a1ae3a389cc5fa4df115590a5c5f",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2197,
+      "ordinary": true,
+      "rolled": false,
+      "row": 24545
+    },
+    {
+      "digest": "872f995378ae2a694f3a00154e3591be7644f75b474e5700af74c616986b017c",
+      "direct": "872f995378ae2a694f3a00154e3591be7644f75b474e5700af74c616986b017c",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1489,
+      "ordinary": true,
+      "rolled": false,
+      "row": 18313
+    },
+    {
+      "digest": "6169ed1363d053319e41082a1241f07e0e0ec2d70e7490c4a83b1c33e04b5885",
+      "direct": "6169ed1363d053319e41082a1241f07e0e0ec2d70e7490c4a83b1c33e04b5885",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 13794,
+      "ordinary": true,
+      "rolled": false,
+      "row": 16709
+    },
+    {
+      "digest": "1387bcdd334e6f5e179070298bc6c63d9a20753c453cc6c867e02d8413c442ae",
+      "direct": "1387bcdd334e6f5e179070298bc6c63d9a20753c453cc6c867e02d8413c442ae",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2588,
+      "ordinary": true,
+      "rolled": false,
+      "row": 19846
+    },
+    {
+      "digest": "492385af2cce4200ca9f22d658ae562f4712e07fabdfa5384bfb4f12e5ac73a0",
+      "direct": "492385af2cce4200ca9f22d658ae562f4712e07fabdfa5384bfb4f12e5ac73a0",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1954,
+      "ordinary": false,
+      "rolled": false,
+      "row": 25974
+    },
+    {
+      "digest": "4b90e602244a33bdc3c7a29128249bf379598dd16e4b0d10b9bb4feca9ad6560",
+      "direct": "4b90e602244a33bdc3c7a29128249bf379598dd16e4b0d10b9bb4feca9ad6560",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2832,
+      "ordinary": false,
+      "rolled": false,
+      "row": 22435
+    },
+    {
+      "digest": "0f0c163b61a8a6733873b087f443c3bf0891470f9b47ef8b91b7e9ec6cc5b839",
+      "direct": "0f0c163b61a8a6733873b087f443c3bf0891470f9b47ef8b91b7e9ec6cc5b839",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 5835,
+      "ordinary": true,
+      "rolled": false,
+      "row": 26746
+    },
+    {
+      "digest": "50d0dcc7849a4376e329fb69d580174a6fb7e193d570c5c03801f84efef862b5",
+      "direct": "50d0dcc7849a4376e329fb69d580174a6fb7e193d570c5c03801f84efef862b5",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 4102,
+      "ordinary": true,
+      "rolled": false,
+      "row": 24708
+    },
+    {
+      "digest": "481d01798834b15ee84aef19f712efdf448860e57579ac2eeebe208a5c99cabe",
+      "direct": "481d01798834b15ee84aef19f712efdf448860e57579ac2eeebe208a5c99cabe",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3174,
+      "ordinary": false,
+      "rolled": false,
+      "row": 18007
+    },
+    {
+      "digest": "c100e6792e9053f38cecb8c48436b3e416db634cd5f6163f968426c712c174ae",
+      "direct": "c100e6792e9053f38cecb8c48436b3e416db634cd5f6163f968426c712c174ae",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3418,
+      "ordinary": true,
+      "rolled": false,
+      "row": 19637
+    },
+    {
+      "digest": "7cf9684d98fabf1ce63de3f697e384a62faa809eb84a60d1809c4a1db5585667",
+      "direct": "7cf9684d98fabf1ce63de3f697e384a62faa809eb84a60d1809c4a1db5585667",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2197,
+      "ordinary": true,
+      "rolled": false,
+      "row": 15941
+    },
+    {
+      "digest": "83a6407b1caa3814ceafaa4000a5907ef5ced8ed27ef345304b7c4cfe618c35e",
+      "direct": "83a6407b1caa3814ceafaa4000a5907ef5ced8ed27ef345304b7c4cfe618c35e",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3784,
+      "ordinary": true,
+      "rolled": false,
+      "row": 22465
+    },
+    {
+      "digest": "825b2d66c4c6310c82ecce9b9854bc7951dd5d091f4cc22f1f39ff62f7ea3ad4",
+      "direct": "825b2d66c4c6310c82ecce9b9854bc7951dd5d091f4cc22f1f39ff62f7ea3ad4",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 4248,
+      "ordinary": true,
+      "rolled": false,
+      "row": 25312
+    },
+    {
+      "digest": "2cf48f3c4680c74ae8cd1f3abbb22c4ef4eb6690150bfdba7ed8dcfc616eb17e",
+      "direct": "2cf48f3c4680c74ae8cd1f3abbb22c4ef4eb6690150bfdba7ed8dcfc616eb17e",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1587,
+      "ordinary": true,
+      "rolled": false,
+      "row": 17331
+    },
+    {
+      "digest": "c91eefe9c35b8c64d6c1e48fba97a39ba87b318b471490ea44394adaa834fc9c",
+      "direct": "c91eefe9c35b8c64d6c1e48fba97a39ba87b318b471490ea44394adaa834fc9c",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 4028,
+      "ordinary": true,
+      "rolled": false,
+      "row": 23058
+    },
+    {
+      "digest": "c62900e8ad46cfee8dfd202d3365cce883c78fa48441e94d54f7beefd97b3029",
+      "direct": "c62900e8ad46cfee8dfd202d3365cce883c78fa48441e94d54f7beefd97b3029",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1538,
+      "ordinary": true,
+      "rolled": false,
+      "row": 24235
+    },
+    {
+      "digest": "fca9d6e5194f04bcf03092dac07bb5e982606a36e4ef1a9d39c28058b4d03cfe",
+      "direct": "fca9d6e5194f04bcf03092dac07bb5e982606a36e4ef1a9d39c28058b4d03cfe",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 4590,
+      "ordinary": true,
+      "rolled": false,
+      "row": 27301
+    },
+    {
+      "digest": "8d51725c47a1904ae254e4c323c3e8960d750a314129e1e8065cfb512398273f",
+      "direct": "8d51725c47a1904ae254e4c323c3e8960d750a314129e1e8065cfb512398273f",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 4126,
+      "ordinary": true,
+      "rolled": false,
+      "row": 25196
+    },
+    {
+      "digest": "afa993ade9a19d781129831bad935c83e94ac0270496463bc7ce0ae02fb6a582",
+      "direct": "afa993ade9a19d781129831bad935c83e94ac0270496463bc7ce0ae02fb6a582",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 4688,
+      "ordinary": false,
+      "rolled": false,
+      "row": 17493
+    },
+    {
+      "digest": "1596f7374853f2fa7d6d72da3d6e2bb467ee9e52b44b947f55c53d31191586e3",
+      "direct": "1596f7374853f2fa7d6d72da3d6e2bb467ee9e52b44b947f55c53d31191586e3",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3174,
+      "ordinary": true,
+      "rolled": false,
+      "row": 21006
+    },
+    {
+      "digest": "4d81c68d83e47347fe08e2db8c4329700c37284ddd578df4b80fafe98f5fed34",
+      "direct": "4d81c68d83e47347fe08e2db8c4329700c37284ddd578df4b80fafe98f5fed34",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1416,
+      "ordinary": true,
+      "rolled": false,
+      "row": 21190
+    },
+    {
+      "digest": "e6546514d2854abfa871d06ecd29c1dfe266892acafe93cb87f22eefafc2fed2",
+      "direct": "e6546514d2854abfa871d06ecd29c1dfe266892acafe93cb87f22eefafc2fed2",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3759,
+      "ordinary": false,
+      "rolled": false,
+      "row": 16446
+    },
+    {
+      "digest": "e9ee088b4f8a28b029e14fc48b77731228cd2ff19766832fbe878c241d0cf27b",
+      "direct": "e9ee088b4f8a28b029e14fc48b77731228cd2ff19766832fbe878c241d0cf27b",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2929,
+      "ordinary": false,
+      "rolled": false,
+      "row": 17634
+    },
+    {
+      "digest": "3bc8d14d900d518a6cb1f464c93cd4f7db4299f1eb4f75542195e561f8768451",
+      "direct": "3bc8d14d900d518a6cb1f464c93cd4f7db4299f1eb4f75542195e561f8768451",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2564,
+      "ordinary": false,
+      "rolled": false,
+      "row": 16716
+    },
+    {
+      "digest": "bb7e69fe8dba2752288a046a49293a455a100264d8557ba31b1ec0a5bdef192b",
+      "direct": "bb7e69fe8dba2752288a046a49293a455a100264d8557ba31b1ec0a5bdef192b",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2172,
+      "ordinary": false,
+      "rolled": false,
+      "row": 21656
+    },
+    {
+      "digest": "23b9e9614c0a185fa6a914e1538f682094b61971da6dae42c3fd978758e5942c",
+      "direct": "23b9e9614c0a185fa6a914e1538f682094b61971da6dae42c3fd978758e5942c",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3174,
+      "ordinary": true,
+      "rolled": false,
+      "row": 22106
+    },
+    {
+      "digest": "10e93f176f1eb12ecd9c3091ad062bc08c6308b4ee158205b95574e30d0d3272",
+      "direct": "10e93f176f1eb12ecd9c3091ad062bc08c6308b4ee158205b95574e30d0d3272",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 4370,
+      "ordinary": true,
+      "rolled": false,
+      "row": 26148
+    },
+    {
+      "digest": "b9c23c9412a9c1ab8d34c82eff75fdad55c6a209fb2c5cbc62150f5c2aba4b05",
+      "direct": "b9c23c9412a9c1ab8d34c82eff75fdad55c6a209fb2c5cbc62150f5c2aba4b05",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2222,
+      "ordinary": true,
+      "rolled": false,
+      "row": 25803
+    },
+    {
+      "digest": "0a32cc1e66a5433a62c00d9508cbf64efa9ddf4cdf619d7a0349208605d9dbe5",
+      "direct": "0a32cc1e66a5433a62c00d9508cbf64efa9ddf4cdf619d7a0349208605d9dbe5",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 4297,
+      "ordinary": true,
+      "rolled": false,
+      "row": 22279
+    },
+    {
+      "digest": "532604460eb1cf36167cb4c67c1da1c74151bae255b2bcb19693583eefc5ec0d",
+      "direct": "532604460eb1cf36167cb4c67c1da1c74151bae255b2bcb19693583eefc5ec0d",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2490,
+      "ordinary": true,
+      "rolled": false,
+      "row": 26775
+    },
+    {
+      "digest": "f24b272ad1973483df8fa337038394ced7dc909685e6b414818178674fccd5bf",
+      "direct": "f24b272ad1973483df8fa337038394ced7dc909685e6b414818178674fccd5bf",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2539,
+      "ordinary": true,
+      "rolled": false,
+      "row": 19690
+    },
+    {
+      "digest": "e5e513a50be5bdeb2d5d5e23659286e9c3fc129841440b231295c4dc83f03f4f",
+      "direct": "e5e513a50be5bdeb2d5d5e23659286e9c3fc129841440b231295c4dc83f03f4f",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 4517,
+      "ordinary": true,
+      "rolled": false,
+      "row": 22615
+    },
+    {
+      "digest": "c46cdf1c320a0ec39df8f8763b09dfce2af53266c6378ba47e13d17147c24f8a",
+      "direct": "c46cdf1c320a0ec39df8f8763b09dfce2af53266c6378ba47e13d17147c24f8a",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2222,
+      "ordinary": true,
+      "rolled": false,
+      "row": 21919
+    },
+    {
+      "digest": "fa5b862f10368c5edcfaf024b5d60dda8a6def8bf60953343929415f203a8144",
+      "direct": "fa5b862f10368c5edcfaf024b5d60dda8a6def8bf60953343929415f203a8144",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 9521,
+      "ordinary": false,
+      "rolled": false,
+      "row": 25463
+    },
+    {
+      "digest": "3e0246b0d7a529bdf2e76451493597f99d4bbc073c9833611e7258df5bb8d752",
+      "direct": "3e0246b0d7a529bdf2e76451493597f99d4bbc073c9833611e7258df5bb8d752",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 6910,
+      "ordinary": false,
+      "rolled": false,
+      "row": 18550
+    },
+    {
+      "digest": "bb1ea39ac4af1127a71929f31a0c29f883a4659b770d22c199de73b1c17c32dc",
+      "direct": "bb1ea39ac4af1127a71929f31a0c29f883a4659b770d22c199de73b1c17c32dc",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2539,
+      "ordinary": true,
+      "rolled": false,
+      "row": 20846
+    },
+    {
+      "digest": "4c12e4158602d98298f03bdce10c032f8917a8c6c70d440420f02a171de03e3e",
+      "direct": "4c12e4158602d98298f03bdce10c032f8917a8c6c70d440420f02a171de03e3e",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3174,
+      "ordinary": true,
+      "rolled": false,
+      "row": 21233
+    },
+    {
+      "digest": "98804b62fc9eb7d37398547da9be77083afb1411b3a8ee8034e416250e6bcc56",
+      "direct": "98804b62fc9eb7d37398547da9be77083afb1411b3a8ee8034e416250e6bcc56",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 8593,
+      "ordinary": false,
+      "rolled": false,
+      "row": 20891
+    },
+    {
+      "digest": "d7cd2323132ac14072adf1ea60d3c6bf515b919f5804570f2d0c74ddf554e6fd",
+      "direct": "d7cd2323132ac14072adf1ea60d3c6bf515b919f5804570f2d0c74ddf554e6fd",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 4443,
+      "ordinary": true,
+      "rolled": false,
+      "row": 26797
+    },
+    {
+      "digest": "464c7d8d60ef7ffdaee8e393be3dffdd67a8f99170b21b67b097c9488472f59e",
+      "direct": "464c7d8d60ef7ffdaee8e393be3dffdd67a8f99170b21b67b097c9488472f59e",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 3930,
+      "ordinary": false,
+      "rolled": false,
+      "row": 25850
+    },
+    {
+      "digest": "fdb0f4f006c8a8080af89957f0f8927b65f64d62ff5833c4194948ea9dfd7e7f",
+      "direct": "fdb0f4f006c8a8080af89957f0f8927b65f64d62ff5833c4194948ea9dfd7e7f",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 2271,
+      "ordinary": false,
+      "rolled": false,
+      "row": 26420
+    },
+    {
+      "digest": "9c82e8cd85abc52ec7b09445125074651f14e6dc8955005ea123ed9e14a2b26c",
+      "direct": "9c82e8cd85abc52ec7b09445125074651f14e6dc8955005ea123ed9e14a2b26c",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1489,
+      "ordinary": true,
+      "rolled": false,
+      "row": 24488
+    },
+    {
+      "digest": "df05fc4cda36502cc18aafdd37048b19f982f699f53019982b5ebbef08f0aa0d",
+      "direct": "df05fc4cda36502cc18aafdd37048b19f982f699f53019982b5ebbef08f0aa0d",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 5200,
+      "ordinary": true,
+      "rolled": false,
+      "row": 26163
+    },
+    {
+      "digest": "b502fccbd008d4aa3f1cea6ad86179b17609ea8775eafdaefec151f16a6a399c",
+      "direct": "b502fccbd008d4aa3f1cea6ad86179b17609ea8775eafdaefec151f16a6a399c",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 9155,
+      "ordinary": true,
+      "rolled": false,
+      "row": 26256
+    },
+    {
+      "digest": "fca99eaa7e200b52fce0232d9895db470d78b4d164aa71cdb2e2cd05c14fe790",
+      "direct": "fca99eaa7e200b52fce0232d9895db470d78b4d164aa71cdb2e2cd05c14fe790",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 4517,
+      "ordinary": false,
+      "rolled": false,
+      "row": 25682
+    },
+    {
+      "digest": "a56aff2a8b9e0a57fe42748ed51f8d32073753c24c55475b085d36b785b5e053",
+      "direct": "a56aff2a8b9e0a57fe42748ed51f8d32073753c24c55475b085d36b785b5e053",
+      "group": "juvExpBP02",
+      "match": true,
+      "n": 1709,
+      "ordinary": true,
+      "rolled": false,
+      "row": 25504
+    },
+    {
+      "digest": "5c6ea1381d6ff2324b099746eb15f47fcce70ec844f39eb4dc0fe1eab3b00cfd",
+      "direct": "5c6ea1381d6ff2324b099746eb15f47fcce70ec844f39eb4dc0fe1eab3b00cfd",
+      "group": "juvExpBP05",
+      "match": true,
+      "n": 3418,
+      "ordinary": true,
+      "rolled": false,
+      "row": 31409
+    },
+    {
+      "digest": "f6a5ad25f559249d4a23dc12c265442de286e24bf14fe66c99cf03fe7bc1682e",
+      "direct": "f6a5ad25f559249d4a23dc12c265442de286e24bf14fe66c99cf03fe7bc1682e",
+      "group": "juvExpBP05",
+      "match": true,
+      "n": 2198,
+      "ordinary": false,
+      "rolled": false,
+      "row": 29375
+    },
+    {
+      "digest": "555f9ce3a57794af694ed6172b43fe6ea5d191d843ec2355005df68cdce31355",
+      "direct": "555f9ce3a57794af694ed6172b43fe6ea5d191d843ec2355005df68cdce31355",
+      "group": "juvExpBP05",
+      "match": true,
+      "n": 4932,
+      "ordinary": true,
+      "rolled": false,
+      "row": 28342
+    },
+    {
+      "digest": "7fde71979907b9dec72dc345a359b75c6e668b614303c5bc3e6e798ef8ae2e0d",
+      "direct": "7fde71979907b9dec72dc345a359b75c6e668b614303c5bc3e6e798ef8ae2e0d",
+      "group": "juvExpBP05",
+      "match": true,
+      "n": 3247,
+      "ordinary": true,
+      "rolled": false,
+      "row": 29099
+    },
+    {
+      "digest": "97b0669a57fda863755930da937493962ea1c481eaf3a2a98b34c4c2bf0f5bd7",
+      "direct": "97b0669a57fda863755930da937493962ea1c481eaf3a2a98b34c4c2bf0f5bd7",
+      "group": "juvExpBP05",
+      "match": true,
+      "n": 2124,
+      "ordinary": true,
+      "rolled": false,
+      "row": 30303
+    },
+    {
+      "digest": "990571eb8e6fc735eb39fec4fc73f43d03d2744efda2d1012e9cb371f735bad2",
+      "direct": "990571eb8e6fc735eb39fec4fc73f43d03d2744efda2d1012e9cb371f735bad2",
+      "group": "juvExpBP05",
+      "match": true,
+      "n": 3589,
+      "ordinary": true,
+      "rolled": false,
+      "row": 29307
+    },
+    {
+      "digest": "0b68872381c8142a9f8a17fdf0d03b6db891fa3753e43694d69334a4f481a1a6",
+      "direct": "0b68872381c8142a9f8a17fdf0d03b6db891fa3753e43694d69334a4f481a1a6",
+      "group": "juvExpBP05",
+      "match": true,
+      "n": 4688,
+      "ordinary": false,
+      "rolled": false,
+      "row": 31765
+    },
+    {
+      "digest": "c962959b3e07ada6666a7b5f91e4fb531ad72a9d3aaea35d4d269dbd0b6ba800",
+      "direct": "c962959b3e07ada6666a7b5f91e4fb531ad72a9d3aaea35d4d269dbd0b6ba800",
+      "group": "juvExpBP05",
+      "match": true,
+      "n": 2026,
+      "ordinary": true,
+      "rolled": false,
+      "row": 27851
+    },
+    {
+      "digest": "0aaa992abc52b726ec0e2a3362203e989ecb90589fb80c314fd66c3940e3cf1d",
+      "direct": "0aaa992abc52b726ec0e2a3362203e989ecb90589fb80c314fd66c3940e3cf1d",
+      "group": "juvExpBP05",
+      "match": true,
+      "n": 2392,
+      "ordinary": false,
+      "rolled": false,
+      "row": 31630
+    },
+    {
+      "digest": "c35106cc5386bd9c70c423e6e8141d94e111b18029ff3221c7867fd7773c461d",
+      "direct": "c35106cc5386bd9c70c423e6e8141d94e111b18029ff3221c7867fd7773c461d",
+      "group": "juvExpBP05",
+      "match": true,
+      "n": 3296,
+      "ordinary": true,
+      "rolled": false,
+      "row": 32253
+    },
+    {
+      "digest": "a0da5b8dbce2dd6f1679e1bf4379301e3a375290a9cc5626fadc6b580c0baab8",
+      "direct": "a0da5b8dbce2dd6f1679e1bf4379301e3a375290a9cc5626fadc6b580c0baab8",
+      "group": "juvExpBP05",
+      "match": true,
+      "n": 2051,
+      "ordinary": true,
+      "rolled": false,
+      "row": 30149
+    }
+  ],
+  "cohorts": {
+    "juvExpBP01": {
+      "match": 488,
+      "n": 488,
+      "ordinary": 351,
+      "rolled": 0
+    },
+    "juvExpBP02": {
+      "match": 104,
+      "n": 104,
+      "ordinary": 72,
+      "rolled": 0
+    },
+    "juvExpBP05": {
+      "match": 11,
+      "n": 11,
+      "ordinary": 8,
+      "rolled": 0
+    }
+  },
+  "decision": "GO",
+  "overall": {
+    "match": 603,
+    "n": 603,
+    "ordinary": 431,
+    "rolled": 0
+  }
+}
