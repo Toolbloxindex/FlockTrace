@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T10:12:30+00:00",
+  "sha256": "d9ddd0efc3a40099516c8b551d4d0a2e7f37d441a811232b4bf9e8547f83427b",
+  "snapshot": {
+    "run": "finch-solo",
+    "created_utc": "2026-12-21T10:12:30+00:00",
+    "stage": "confirmation",
+    "parent_run": "finch-cross",
+    "question": "Does the BP01-only scorer trained on overlapping vocalizations transfer to single-caller decisions in two different flocks, on untouched recording files?",
+    "user_and_decision": "An analyst with supplied single-caller detections and reliable 3D poses. Test the frozen scorer without body or identity inputs before a broader deployment.",
+    "closest_work_and_urls": "Basha and coauthors https://arxiv.org/abs/2610.38109, eqs 4 to 6 and table 18. Different training cohorts, subset and objective. No original leaderboard claim.",
+    "novel_difference": "No overlap recording available to this task. All clips on the two target flocks that meet the inventory rule, no acoustics or label tuning. Compare additional phase-only controls including paper-style candidate maxima.",
+    "data_version_access_and_rights": "V33DA release d8c4d256864474d1d58810c25ac9c9c4b01d8db2 https://huggingface.co/datasets/songbirdini/v33da and V33DA++ at bfbd233f0e83a1dbb7159f0b830f2e3bda16c3d7 CC BY 4.0.",
+    "ground_truth_and_limitations": "Published slot index for a body-verified single-vocalizer clip. Same birds and apparatus as earlier transfer, new source files. No identity claim for BP05, whose other dataset has contradictory timing colors. Inputs loaded only after registration except BP01 probes and sealed byte acquisition.",
+    "independent_unit_and_split": "Exclude every stem in V33DA++ overlap. All 1363 available BP02 events across 76 recordings and all 4248 available BP05 across 198 recordings. No substitution for 203 absent BP02 clips. Dates and file metadata only before lock. Score groups separately and require both pass for a global claim.",
+    "baselines_and_budget": "Each constant slot, two learned boosted scorers, pose-only forest, four phase and five additional peak phase controls. Reselect best in 20000 whole-recording resamples, 413241.",
+    "primary_metric_and_minimum_effect": "Top-one floors 75% BP02, 65% BP05, macro recall >=60% each. Five points ahead of strongest baseline, positive 95% lower bound weighting calls and recordings. At least two date wins. Three consistent identities. See single/PROTOCOL.md.",
+    "stop_condition": "Any numerical miss stops that group. Joint claim requires both. Missing or inconsistent labels or predictions inconclusive. No retuning.",
+    "negative_control": "Recording-disjoint microphone derangement must cut accuracy by 15 points per group. Reverse geometry as a second check. Exact waveform disjointness with overlapping data.",
+    "cost_ceiling_and_time_limit": "CPU only, 0 CU. Microphone bytes 525 MB request ceiling. 3 hours including CPU scoring and offline replay.",
+    "command": "cd ../FlockTrace && python -B source.py --fetch && python -B single/waves.py && python -B single/test.py check  # SHA256 308bfbc196df60840003c2867b27d26147fe1ce1d1686bc4906e54816c54d519"
+  }
+}

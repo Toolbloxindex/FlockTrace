@@ -1,0 +1,10 @@
+{
+  "pilot/manifest.json": "f1bdfa6e84953dc27bda19928f003ae7e322a14ca1ea4fcdf00e04bf8bc83542",
+  "single/PROTOCOL.md": "a54f0e3854b55bf3921c34721dc940ce7315f139311ce67788dc79a86844c187",
+  "single/files.json": "d8d109f60cbf80289f4f3e48042a7b622e8a875de496b15574c3faec764eb843",
+  "single/sample.py": "08a55eb309f46453d306546adf50b38ae62c1fc39c32b69e2bc9de83370206fb",
+  "single/test.py": "f05db386ad83f12665da245d8af8a426eee05efea8cbd749fb8f6c1529590570",
+  "single/waves.py": "2759de38489345e52336a2600f9e582d5782beb7aa5e37403f2adee89078c6d4",
+  "stream/main.json": "7773d74836672e1e117666f3a3736ab17d3537ea41f27ce8d81b9502ce9121f0",
+  "stream/ordinary.py": "0376a8e6e9e35a6c7be79938e4bbac7d58e3fef2fb4f198bfb8dd7a2035ab261"
+}

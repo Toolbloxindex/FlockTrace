@@ -1,8 +1,8 @@
 # Change of flock
 
-**Go for attributing a supplied interval in BP02. Inconclusive in BP05.** The joint run stopped on an annotation check in BP05. The distinction between the two decisions was specified before evaluation. No claim follows about transfer to every flock, new rooms, finding the intervals, or inferring a conversation.
+**Go for attributing a supplied interval in BP02. Inconclusive in BP05.** The joint run stopped on an annotation check in BP05. The protocol treats focal-label inconsistency as inconclusive and explicitly states “BP05 does not change the BP02 decision.” No claim follows about transfer to every flock, new rooms, finding the intervals, or inferring a conversation.
 
-The [original design](PROTOCOL.md) used the scorer trained in BP01. The [first run](plan.lock.json) encountered four tracked positions in BP05 where it expected three and stopped before looking at labels. [The amendment](SHAPES.md) included all four and was frozen at commit `6741372a70af68c3f289976695e09a9b02390d2e`. Predictions for all 1,700 rows were saved in `76d6b9c1450f52a0b6838901050a42e14bacd827` before reading the outcomes. There was no target-side fit. All positions, even an apparently silent one, compete. The additional Colab training replica plays no part here.
+The [original design](PROTOCOL.md) used the scorer trained in BP01. The [first run](plan.lock.json) encountered four tracked positions in BP05 where it expected three and stopped before looking at labels. [The amendment](SHAPES.md) included all four and was frozen at commit `6741372a70af68c3f289976695e09a9b02390d2e`. Predictions for all 1,700 rows were saved in `76d6b9c1450f52a0b6838901050a42e14bacd827` before reading the outcomes. There was no target-side fit. All positions compete, including a slot with no focal label in the 33 BP05 rows. The additional Colab training replica plays no part here.
 
 ## BP02
 
