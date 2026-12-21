@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T14:37:35+00:00",
+  "sha256": "20d74ed8bb5b5975dbc730dfe93ff49489905b884e3cd0e0aaf017218924e81c",
+  "snapshot": {
+    "run": "finch-consensus",
+    "created_utc": "2026-12-21T14:37:35+00:00",
+    "stage": "confirmation",
+    "parent_run": "finch-agree",
+    "question": "Does the selective optical reference meet the same criteria on the last three reserved dates?",
+    "user_and_decision": "Select an optical reference for a demonstration of returning to a scene after camera gaps. Use only if coverage and accuracy pass on two disjoint sets of recordings.",
+    "closest_work_and_urls": "Basha et al. https://arxiv.org/abs/2610.38109. finch-marker failed the 10-point advantage over brightness. Its color-only hypothesis remains closed. Learned readers trained from the same 480 frames can share errors.",
+    "novel_difference": "Evaluate selective agreement between a 19 by 19 location-blind color classifier at anonymous brightness detections and full-image readers. No claim of superiority over luma. On the Aug 2 development set 62/72 passed and all 62 matched.",
+    "data_version_access_and_rights": "V33DA at d8c4d256864474d1d58810c25ac9c9c4b01d8db2, Maris Basha and coauthors, CC BY 4.0. Earlier radio studies used released poses on these dates. The selected MP4s have been reserved.",
+    "ground_truth_and_limitations": "Compare against the released top-view coordinates by identity. No radio, camera pose or caller at inference. This checks an automatic reference in trimmed clips only.",
+    "independent_unit_and_split": "All remaining 126 BP01 frames in the locked selection, 42 per date Aug 6, 7 and 8 2021. Forecasts were committed before pilot scoring and remain fixed. Pilot Aug 4 and 5 passed. No training or threshold changes.",
+    "baselines_and_budget": "Use frozen color1, color2, shade and gray readers. ExtraTrees 192 trees, seed 124567, 3 offsets per training marker, no spatial or radio features. Keep the prior clear filter plus local vs color maximum disagreement <=24 pixels, log assignment lead >=1.5 and minimum local confidence >=0.28. Report color, shade and an anonymous luma assignment.",
+    "primary_metric_and_minimum_effect": "At least 45% of input frames admitted and at least 30 different admitted recordings. Among admissions require >=97% all four assignments within 28 native pixels each and >=98.5% of all tag centers within 28.",
+    "stop_condition": "Any threshold or negative control failure stops the selective proxy claim. Timing, shape or integrity errors are inconclusive. The two tests are both required.",
+    "negative_control": "Apply wrong track names by one-slot rotation and rotate the predictions by half the sample within date. Each must have <=10% exact scenes among the original admissions.",
+    "cost_ceiling_and_time_limit": "0 CU. Existing 460 MB total MP4 cap across 762 clips. 15 minutes compute beyond transfer.",
+    "command": "cd ../FlockTrace && python -B continuous/agreement.py score confirm # agreement.sources.json sha256 b2b78a4bfd35297c117192239334f4e23b856f0ab49a8e2948707ea2dfd39c3f prediction a97a9ec1e41878efd1051f41b4345e96f658bed1ded287b62cdbc1af29b7fba6"
+  }
+}
