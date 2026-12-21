@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T14:15:27+00:00",
+  "sha256": "e7599ee1b02770bbfc2a35ac99dbe4305c8ccc6e4ca83d7329e8d7ce0b8c73c1",
+  "snapshot": {
+    "run": "finch-marker",
+    "created_utc": "2026-12-21T14:15:27+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can a compact top-camera reader locate and distinguish all four tagged BP01 backpacks without sound, radio or pose at inference?",
+    "user_and_decision": "Establish an explicitly imperfect, independent optical reference before testing continuous radio recovery across visual gaps. Do not equate automatic readings with manual truth.",
+    "closest_work_and_urls": "Basha et al. https://arxiv.org/abs/2610.38109 manual and color review; color and crop studies. First 96 training images used in exploratory local fits. Earlier acoustic and radio studies familiar with dates and source information. One independent BirdPark full video development frame viewed.",
+    "novel_difference": "Direct color landmark maxima without supplied candidates. Train color, anonymous luma keypoints and an identity-aware luma reader at matched compute. Check peak agreement and separability before using outcomes as a proxy.",
+    "data_version_access_and_rights": "Maris Basha and coauthors V33DA d8c4d256864474d1d58810c25ac9c9c4b01d8db2 CC BY 4.0. SHA-verified MP4s, one center frame per video. Selection locked to SHA256 599c3488f59bb5a84dbd164e6a448c917a0f79339934fb3ff5f3f13d6319671e.",
+    "ground_truth_and_limitations": "Released top-view backpack coordinates by visual identity. These can be inaccurate and were derived by an existing tracking system. No manual annotation claim.",
+    "independent_unit_and_split": "Train on 480 clips from 170 recordings July 31 and August 1,3 2021. Tune evaluation on 72 Aug 2 images in 51 other recordings. No camera selection or previous test image access for 210 subsequent clips in 176 sources, reserved for confirmation.",
+    "baselines_and_budget": "1350 AdamW updates each for two identity color nets, a matched luma identity and luma anonymous detector. Use the mean color logits. Benchmark with luma and static prior controls. Training and validation local RTX 3070.",
+    "primary_metric_and_minimum_effect": "Each named marker within 28 native pixels. All frames all 4 >=80%, pooled tag >=92%. Clear subset = color peaks >0, ≥.5 gap to second outside 48px radius, agreement <=24px between both color fits and minimum pair separation >=60px. Require coverage >=40%, within 28px for all 4 on >=96% clear frames. At least 10-point gain in overall exact scenes over luma-only identity and within-day rolled colored guesses.",
+    "stop_condition": "Any missed numerical gate stops current reader as a reliable proxy. Timing, checksum or shape issue inconclusive.",
+    "negative_control": "Color predictions rolled by half within day, and identical architecture using luma only. Compare a location median from training.",
+    "cost_ceiling_and_time_limit": "Local CPU/GPU 15 minutes after acquisition, 0 CU. Download limit 460 MB including retries for 762 clips.",
+    "command": "cd ../FlockTrace && python -B continuous/validate_camera.py score tune"
+  }
+}

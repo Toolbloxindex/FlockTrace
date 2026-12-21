@@ -1,0 +1,21 @@
+{
+  "continuous/agreement.py": "e69943cce598aeacefad121c742a58f2c0494146b88024fa6fbf41d0250e8b2c",
+  "continuous/camera-pilot.lock.json": "5d8ece55e43b25a4d1c07b5a67a6b72937c3439f37165e7f7f105531c4733e32",
+  "continuous/camera.py": "c5ce68eccce68397d4b7e273fab45637272a950c9700f664c683602abb50726e",
+  "continuous/detector/color1.npz": "7c7575354fcb31ab916ba50eca1346d4951ace12dbdfe44d4121978fe2bd5297",
+  "continuous/detector/color2.npz": "d7878b7761a07ba4aea6c135e6b36a4172e699a5cf8367e495f506b8f67fdfa0",
+  "continuous/detector/gray.npz": "b4be32e655729f48300ed3336c579a95bd01fb74d37a0d4426ae284072927eac",
+  "continuous/detector/shade.npz": "33920072873d7545908d86310d6c304a2ee2069dbf428667943f830015c08d6f",
+  "continuous/detector/training.json": "d36e2b837811b79b38834963a3a8642689f390c036a82441dab21d696cbeff22",
+  "continuous/frames.json": "599c3488f59bb5a84dbd164e6a448c917a0f79339934fb3ff5f3f13d6319671e",
+  "continuous/landmark.py": "537ebffff5de27fb424ca1bec034d68e8811152640db6a98b141bc19d24bfc3d",
+  "continuous/learn.images.json": "249d56b56d6e64c4b6773fd8e3f969e88b4d6b2823c56b8d613378f7a3baf706",
+  "continuous/patches.py": "d89f502e9e678ba89c84957ec022b67c84bd628d4bfadb82d5efd467c4541da0",
+  "continuous/reader.py": "be141681921f1d52c02e6ff7edde42eb4a0e8d30bd3c2d90128ed490253a2034",
+  "continuous/select_frames.py": "6eefcba4fad634ab6d0ef541807b6b5a16625c081d57f16a23db4dbbf3f77436",
+  "continuous/train_camera.py": "2fe94f0b65b3be18c4e9ba7d62292c9d08999f74d2e38358b1562b960ad432c6",
+  "continuous/tune.images.json": "a866a7bb4fa450c2b16b4b384870e24ea7587375f5449512862d982c42f5e426",
+  "continuous/validate_camera.py": "d6468c53243487aebc0901e916d0e5c6776dc5a1953e20a69449c176b5c3c861",
+  "meter.py": "86204ebecf8c712279205a3ffea9484ef4cab6e7f52a37a14dee6011dd016dc9",
+  "vision/frames.py": "16d5509dac0e0f32c441ba1ff70134de4ba52a5e3a4a45b4ac3ac10ceb101149"
+}
