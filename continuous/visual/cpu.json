@@ -1,0 +1,32 @@
+{
+  "changed_raw_order": 2,
+  "confirm": {
+    "admitted": 98,
+    "all_counts_equal": true,
+    "scenes": 126
+  },
+  "max_abs": {
+    "admitted": 0.0,
+    "color": 5.494903564453125,
+    "confidence": 0.0,
+    "cpeak": 0.002281785011291504,
+    "displacement": 5.48443623903745,
+    "glevel": 0.004756450653076172,
+    "gray": 648.0,
+    "lead": 0.0,
+    "luma_color": 0.17116022109985352,
+    "luma_gray": 3.752413511276245,
+    "luma_peak": 0.008328914642333984,
+    "order": 0.0,
+    "patch": 0.0,
+    "proposed": 0.0,
+    "secondary": 0.09987998008728027,
+    "shade": 4.306640625,
+    "viewgap": 0.00887298583984375
+  },
+  "pilot": {
+    "admitted": 69,
+    "all_counts_equal": true,
+    "scenes": 84
+  }
+}

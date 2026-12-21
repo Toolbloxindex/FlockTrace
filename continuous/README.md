@@ -1,6 +1,6 @@
 # From trimmed calls to longer recordings
 
-The [relinking experiment](../radio/ASSIGNMENT.md) used the poses already supplied in individual call windows. The [temporal review](../reviewtrack/SUMMARY.md) shows that a simple tracker remains competitive when little has moved between observations. Two questions matter for a more realistic test. Can the camera measure a credible reference without consulting the radio? Can the radio put identities back on anonymous detections after a **known gap**?
+The [relinking experiment](../radio/ASSIGNMENT.md) used the poses already supplied in individual call windows. The [temporal review](../reviewtrack/SUMMARY.md) shows that a simple tracker remains competitive when little has moved between observations. Two questions matter for a more realistic test. Can the camera measure a credible reference without consulting the radio? How much does that reference leave out? This study ends at the instrument check. Continuous tracking across gaps is untested.
 
 ## Two sources
 
@@ -43,3 +43,28 @@ The 72 development frames yielded 62 admissions and 62 complete matches to the r
 A [neural map](gridnet.py) fits a location distribution in the coordinates of the top camera directly from an individual transmitter's relative phases and signal powers. Each device has a fixed identifier. Six days of paired camera and receiver measurements provide 93,888 frames from 369 recording files, excluding August 2. At inference, signal readings are the only observation. For a separate assignment score we provide four anonymous, unordered visual positions, without orientation.
 
 On the centers of 2,101 **development** clips from August 2 the network reached 90.18% of transmitter locations within 120 image pixels. The nearest stored signal reached 82.04%. Median distance was 25.31 vs 41 pixels. Given the four visual centers, the model recovered 2,007 complete assignments vs 1,888 for the best of the [explored kernel lookups](spatial.py). The development fit on an RTX 3070 used 3,200 updates and 721,600 parameters, taking about 38 s with intermediate scoring. This experiment informed the subsequent design. Neither physical accuracy nor an advantage over stronger methods follows from this single development date.
+
+
+## Held-image results
+
+[All 210 proposed readings](visual/agreement.pred.npz) were frozen in [3d3eafc](https://github.com/Toolbloxindex/FlockTrace/commit/3d3eafc1c80b33fc129cabe3a9aa1e505625cea0) before scoring. The last three dates were evaluated after the [confirmation decision](agreement-confirm.lock.json). The conditional optical reading passed both stages.
+
+| Split | Frames | Files | Admitted frames | Admitted files | Whole frames within 28 px | Without abstention | Median / p90 on admissions |
+|:--|--:|--:|--:|--:|--:|--:|:--|
+| [Aug 4–5](visual/agreement.pilot.json) | 84 | 78 | 69 | 64 | 69/69 | 75/84 | 5.11 / 9.02 px |
+| [Aug 6–8](visual/agreement.confirm.json) | 126 | 98 | 98 | 81 | 98/98 | 114/126 | 5.19 / 10.60 px |
+
+The method reads **167/210 frames** and abstains on 43. All 668 admitted marker locations pass. The 21 failures from applying the patch method without abstention fall among the rejected frames. Reassigning names cyclically or rotating forecasts by half the sample within date yields no complete matches in either subset. The brightness-only assignment applied at the same peaks gets 68/69 and 97/98. This narrow comparison reinforces why color superiority was rejected. With two earlier readers trained on the same scenes, agreement does not imply statistical independence.
+
+Use Python with assertions and the repository dependencies. The first three commands need no video. The final commands require the pinned metadata and video decodes using PyAV 19.1.0.
+
+~~~sh
+python -B continuous/validate_camera.py score tune
+python -B continuous/agreement.py score pilot
+python -B continuous/agreement.py score confirm
+python -B stream/ordinary.py --fetch
+python -B continuous/camera.py learn tune held --fetch
+python -B continuous/replay.py
+~~~
+
+The original strict CUDA comparison, `python -B continuous/agreement.py check confirm --device cuda`, passed on the RTX 3070 used for prediction, as did the pilot. On CPU the strict comparison of intermediate floats failed. Two frames changed the ordering by peak strength. After spatial sorting the anonymous locations were identical. A separate [CPU decision replay](replay.py) checks identities, admissions, every count and every proposed position without modifying that original test. [Measured differences](visual/cpu.json) include up to 5.49 pixels in an auxiliary full-color coordinate. All proposed locations, accepted frames, labels and success counts reproduced exactly. To refit the four camera readers into a fresh output directory use `python -B continuous/train_camera.py --device cuda`.
