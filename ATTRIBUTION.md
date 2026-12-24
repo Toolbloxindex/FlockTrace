@@ -21,4 +21,4 @@ The studies select data by date, extract and transform signal features, join nam
 
 ## Reuse
 
-Retain author credit, links to the original data and license, and a description of modifications when sharing the V33DA-derived material. No affiliation or endorsement by the source authors is implied. Source licenses apply to their respective material. This repository makes no additional license grant for its original code.
+Retain author credit, links to the original data and license, and a description of modifications when sharing the V33DA-derived material. No affiliation or endorsement by the source authors is implied. Original code and documentation in this repository are licensed under the [MIT License](LICENSE). Source licenses apply to their respective third-party material.

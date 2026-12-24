@@ -2,7 +2,7 @@
 
 **Can one radio reading tell you where a zebra finch is?** In a familiar aviary, a neural network put 31,642 of 49,918 tag readings within 5 cm of a camera reference. At locations more than 5 cm from every calibration point for that transmitter, it succeeded just **3 times in 1,954 attempts**.
 
-[Download the offline replay](https://github.com/Toolbloxindex/FlockTrace/raw/refs/heads/main/FlockTrace.html) · [Read the five-page note](note/FlockTrace.pdf) · [Reproduce the results](REPRODUCE.md) · [Restore a missing WAV](bench/RESTORE.md)
+[**Open live interactive replay**](https://toolbloxindex.github.io/FlockTrace/) · [Download offline HTML](https://github.com/Toolbloxindex/FlockTrace/raw/refs/heads/main/FlockTrace.html) · [Read the five-page note](note/FlockTrace.pdf) · [Reproduce the results](REPRODUCE.md) · [Restore a missing WAV](bench/RESTORE.md)
 
 ![Two real frames from the same flock. On one day all four radio estimates are within five centimetres of the visual reference. On the next, one misses by 70.6 centimetres.](desk/comparison.png)
 
@@ -48,3 +48,7 @@ python -B reproduce.py
 [Independent inference](reviewwhere/independent.py) reproduced all 54,365 joint hit decisions across the main and overlapping-call samples. One phase-only decision changed at the threshold. [Reproduction instructions](REPRODUCE.md) cover the numerical replay, source data, and studies that failed or remained inconclusive.
 
 Recordings and measurements come from **Maris Basha and coauthors**, [V33DA](https://huggingface.co/datasets/songbirdini/v33da) and [V33DA++](https://huggingface.co/datasets/songbirdini/v33da_pp), under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [source revisions, credits and transformations](ATTRIBUTION.md).
+
+## License
+
+Original code and documentation in this repository are licensed under the [MIT License](LICENSE). Third-party zebra finch datasets (V33DA / V33DA++, CC BY 4.0) and external references retain their original licenses; see [ATTRIBUTION.md](ATTRIBUTION.md).
